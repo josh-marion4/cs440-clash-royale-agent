@@ -1,0 +1,172 @@
+Search
+Sign In
+Create a Free Account
+Home
+
+Explore
+Saved
+Progress
+
+History
+Utilities
+Fandom Four
+
+Settings
+
+More
+Skip to content
+Clash Royale Wiki
+Clash Royale Wiki
+2,009
+pages
+Explore
+Cards
+Battle
+Gameplay
+Merge Tactics
+
+
+in: Blog posts
+Hidden card stats: Area damage radius
+AesDragon
+AesDragon • 2 June 2020 • User blog:AesDragon
+3
+Save
+
+Contents
+1	Introduction
+2	What is area damage/splash damage/AOE damage?
+3	What kinds of area damage are there?
+3.1	360° area damage
+3.2	Non-homing area damage
+3.3	Homing area damage
+3.4	Continuous area damage
+3.5	Collision area damage
+3.6	Area damage radius table
+Introduction
+Hello! This is going to be a little info series detailing stats in Clash Royale that are not easily accessible to the player. Essentially, these are stats that aren't told to the player via the card info screens. This first part will talk about the area damage radius of all non-spell cards (a spell card's effect radius is also its splash radius, if it does damage). But first, we have to understand what area damage is.
+
+What is area damage/splash damage/AOE damage?
+All three terms are used interchangeably in the Clash Royale community, the most common term being "splash damage", but they all mean the same thing; they refer to cards that can deal damage to multiple units with one attack (this is important for later). Take for example, the Valkyrie versus the Knight. Put both of them on top of an enemy Skeleton Army. What will happen? The Knight will be overwhelmed from the swarm and only take out a few Skeletons before dying because he can only hit one unit at a time. The Valkyrie will destroy a majority of the Skeletons after deploying because her attack deals area damage, meaning anything within the axe's radius will be hit, even if she technically only performed one attack. Keep in mind that area damage units still only target one enemy at a time, and their attack just also hits anything that happens to be nearby. This is why you see players pair Baby Dragon or Ice Wizard with Tornado so much; the pulling effect multiples the effectiveness of these cards' area damage effect, as it helps to make sure their attack is hitting as much units as possible.
+
+What kinds of area damage are there?
+"Wait, there's differences?" Yes! There are a few kinds of area attacks in the game. Of course, all of them can deal damage to multiple units at once, but they have a few differences. We'll start with the most common kinds to the least common.
+
+360° area damage
+This refers to an area damage attack that only occurs around the user; the Valkyrie I mentioned earlier is a prime example of this. Naturally, this property only applies to melee troops.
+
+Non-homing area damage
+This refers to area damage that doesn't follow the target and isn't a 360° attack. One obvious example is Mortar. If you distract it with a Fast-moving troop, the Mortar's shell will often be too slow to hit the enemy troop before it leaves the impact area.
+
+Homing area damage
+This refers to ranged area damage attacks that follow the target as it moves. This clip is a good example. In the video, the Ice Spirit jumps onto the Bandit as it dashes towards the back of the tower. But instead of the Ice Spirit simply missing, it follows the Bandit with a huge jump, hitting it as it finishes its dash. There are other units that don't die upon attacking that have homing damage, such as Wizard.
+
+Continuous area damage
+You might've heard this referred to as "directional area damage", but that's a bit of a misnomer, as any area damage card that isn't 360° aims in a direction. Continuous is a better name as these cards' area damage continues to exist on the map for longer than usual; in other words, they provide area denial. Executioner is the most straightforward example. His axe has a hitbox the entire time it spins around in the air for 1.5 seconds.
+
+Collision area damage
+This refers to an area damage attack that disappears upon collision with a target, rather than persisting. Only one card has this kind of area damage: Hunter. You might be inclined to think that Hunter doesn't deal "real" area damage, because a single hit's damage doesn't "splash" onto more than one troop, but let's take a closer look. Despite his bullets disappearing upon contact, they all have a small radius, akin to area damage. Since he shoots multiple bullets at once, by technicality, Hunter can deal damage to multiple units with one blast of his shotgun, which by definition... makes him an area damage card. Admittedly, the way he goes about it is a bit unconventional. There are a few other cards that can also deal damage to multiple units with one attack, but they completely lack an area damage radius. These are the Electro Wizard's split attack, and the Electro Dragon's/Electro Spirit's chain lightning. By definition, these deal area damage, but I'm not sure what kind of category they'd fit into. They'd probably be in their own new category, the name of which is up to debate. Chain damage? But the Electro Wizard's attack isn't really a chain... Electro damage? They are technically all "Electro cards", but the Electro Giant would be left out. Wait... the Electro Giant's stun radius doesn't have a set hit speed. Doesn't that technically mean... he can also do area damage? Well, as long as two units attack him at the same time, but this is starting to get confusing. Let me know what you think.
+
+Now that that's all out of the way, we can finally get to the topic: the area damage radius of all non-spell cards.
+
+Area damage radius table
+Card	Area Damage Radius	Type
+Magic Archer	0.25 tiles	Continuous
+Hunter	0.3 tiles	Collision
+Firecracker (shrapnel)	0.4 tiles	Continuous
+Skeleton Dragons	0.8 tiles	Homing
+Ice Wizard	1 tile	Homing
+Bowler	1 tile	Continuous
+Executioner	1 tile	Continuous
+Royal Ghost	1 tile	Non-homing
+Witch	1 tile	Non-homing
+Dark Prince (regular attack)	1.1 tiles	Non-homing
+Baby Dragon	1.2 tiles	Homing
+Mega Knight (regular attack)	1.3 tiles	Non-homing
+Wall Breakers	1.5 tiles	360°
+Bomber	1.5 tiles	Non-homing
+Bomb Tower	1.5 tiles	Non-homing
+Wizard	1.5 tiles	Homing
+Ice Spirit	1.5 tiles	Homing
+Heal Spirit	1.5 tiles	Homing
+Fire Spirits	1.7 tiles	Homing
+Sparky	1.8 tiles	Homing
+Valkyrie	1.9 tiles	360°
+Golem (death)	2 tiles	360°
+Golemites (death)	2 tiles	360°
+Mortar	2 tiles	Non-homing
+Skeleton Barrel (death)	2 tiles	360°
+Princess	2 tiles	Non-homing
+Ice Golem (death)	2 tiles	360°
+Mega Knight (jump/spawn)	2.2 tiles	360°
+Dark Prince (charge attack)	2.2 tiles	360°
+Electro Wizard (spawn)	2.5 tiles	360°
+Death bombs	3 tiles	360°
+Thanks for reading this far! If you have any questions, or saw that I made a mistake somewhere, please don't hesitate to leave a message on my wall!
+
+Categories
+Community content is available under CC-BY-SA unless otherwise noted.
+More Fandoms
+Fantasy Clash Royale
+3 Comments
+
+Join the conversation
+Sign in to read what others are saying and share your thoughts.
+SIGN IN
+
+Don't have account? Register now
+
+New to Fandom? Let's make it official.
+Create your free account and dive into the worlds you love with fans who love them too.
+
+Continue with Email
+
+Recent Images
+Giant Evolution P2 4K.png
+Giant/Evolution
+11/15/2026
+IMG 4419.png
+Crown Series
+11/14/2026
+IMG 4417.png
+Crown Series
+11/14/2026
+
+Fandom logo
+Explore properties
+Fandom
+Fanatical
+GameSpot
+Metacritic
+TV Guide
+Honest Entertainment
+Follow Us
+Overview
+What is Fandom?
+Essentials
+About
+Careers
+Press
+Contact
+Terms of Use
+Privacy Policy
+Digital Services Act
+Global Sitemap
+Local Sitemap
+Cookie Preferences
+Your Privacy Choices
+Community
+Community Central
+Support
+Help
+Accessibility Statement
+Advertise
+Media Kit
+Contact
+Fandom Apps
+Take your favorite fandoms with you and never miss a beat.
+Fandom App logo
+Store icon
+Store icon
+Clash Royale Wiki is a Fandom Games Community.
+View Mobile Site

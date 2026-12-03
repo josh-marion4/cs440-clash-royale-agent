@@ -1,0 +1,193 @@
+Search
+Sign In
+Create a Free Account
+Home
+
+Explore
+Saved
+Progress
+
+History
+Utilities
+Fandom Four
+
+Settings
+
+More
+Skip to content
+Clash Royale Wiki
+Clash Royale Wiki
+2,006
+pages
+Explore
+Cards
+Battle
+Gameplay
+Merge Tactics
+
+
+in: Blog posts
+Hidden card stats: Mass
+AesDragon
+AesDragon • 23 June 2020 • User blog:AesDragon
+4
+Save
+
+Contents
+1	Introduction
+2	What is mass?
+2.1	Mass table
+Introduction
+Hello! This is a little info series detailing stats in Clash Royale that are not easily accessible to the player. Essentially, these are stats that aren't told to the player via the card info screens. Last week, we looked at the first attack speed of all units. In this blog post, we will be going over the mass of all troops.
+
+What is mass?
+Mass is not often talked about too much in Clash Royale, despite the fact that it can have large effects on the outcome of a match. Mass dictates how a troop's collision interacts when making contact with another troop. For example, lots of Hog Rider players will put a tank in front of it before pushing, such as an Ice Golem. If you put a Goblin behind that Ice Golem instead, it wouldn't be pushed nearly as fast, despite both the Hog Rider and the Goblin having the same Very Fast movespeed. This is because of the disparity in mass between them. Units with lower mass will be more easily pushed around and moved by other units, and will have a harder time doing the same to other units. This goes vice versa for units with high mass. The Tornado's pull strength is also affected by mass.
+
+Mass is not the sole deciding factor in how troops interact with each other's collision. As mentioned before, movespeed also plays a factor. The Ice Golem has more mass than the Hog Rider, but the Hog Rider moves so much faster compared to the Ice Golem, so the Hog Rider doesn't really have issues pushing it forward. In this case, the large disparity in speed makes up for the small disparity in mass.
+
+Having a lower mass is not often a black-and-white weakness. In specific scenarios, troops having trouble pushing each other out of the way can actually be an advantage. Take Ice Golem versus a P.E.K.K.A. played in the back. Usually, there's almost nothing that P.E.K.K.A. can do to avoid being kited to the other lane. However, if you place a Battle Ram staggered on the side of the P.E.K.K.A as it crosses the bridge, something interesting happens. The Battle Ram will quickly charge towards the building at a Very Fast speed, while having a mass of 6. The P.E.K.K.A. will try to walk towards the Ice Golem at a Slow speed, boasting a Mass of 18. These properties will cause the troops to get stuck on each other for a short time, sort of being frozen in place. This interaction actually causes the Ice Golem to walk out of range of the P.E.K.K.A., which will then begin walking towards the tower with the Battle Ram. This is a huge boon for the P.E.K.K.A. player as one of its most annoying counters is out of play, while also being at an Elixir advantage - the 2 Elixir from the Ice Golem is essentially wasted as it gets no defensive value.
+
+Now that you have an idea of how mass works, here's the table for it! Note that for cards that spawn multiple troops, the mass indicated is the mass for each individual unit (i.e Minions each have 2 mass, not 2 mass as a whole).
+
+Mass table
+Troop	Mass
+Minions	2
+Archers	3
+Knight	6
+Mini P.E.K.K.A	4
+Musketeer	5
+Giant	18
+Wall Breakers	4
+Prince	6
+Baby Dragon	5
+Skeletons	1
+Spear Goblins	1
+Goblins	2
+Hog Rider	4
+Hunter	5
+Bomber	4
+Valkyrie	5
+Giant Skeleton	18
+Witch	8
+Barbarians	4
+Battle Ram	6
+Golem	20
+Golemites	6
+Mega Minion	6
+P.E.K.K.A.	18
+Miner	6
+Lava Hound + Pups	5
+Bats	1
+Fire Spirits	1
+Wizard	5
+Magic Archer	3
+Night Witch	4
+Skeleton Barrel	7
+Flying Machine	3
+Balloon	6
+Inferno Dragon	5
+Royal Recruits	5
+Royal Giant	18
+Royal Hogs	2
+Dark Prince	6
+Guards	1
+Mega Knight	18
+Princess	3
+Ice Spirit	1
+Ice Golem	6
+Bowler	18
+Lumberjack	4
+Ice Wizard	5
+Rascal Boy	10
+Rascal Girls	2
+Dart Goblin	3
+Goblin Giant	18
+Bandit	3
+Firecracker	6
+Elite Barbarians	4
+Heal Spirit	1
+Cannon Cart	3
+Fisherman	10
+Ram Rider	4
+Elixir Golem	15
+Elixir Golemites	10
+Elixir Blobs	5
+Zappies	4
+Electro Dragon	7
+Electro Wizard	5
+Sparky	18
+Skeleton Dragons	4
+Goblin Brawler	2
+Battle Healer	6
+Executioner	4
+Royal Ghost	3
+That's it for this week! The main takeaway here is that mass is generally correlated to a unit's collision radius. What is collision radius, you ask? Well... more on that next week!
+
+Thanks for reading this far! If you have any questions, or saw that I made a mistake somewhere, please don't hesitate to leave a message on my wall!
+
+Categories
+Community content is available under CC-BY-SA unless otherwise noted.
+More Fandoms
+Fantasy Clash Royale
+4 Comments
+
+Join the conversation
+Sign in to read what others are saying and share your thoughts.
+SIGN IN
+
+Don't have account? Register now
+
+New to Fandom? Let's make it official.
+Create your free account and dive into the worlds you love with fans who love them too.
+
+Continue with Email
+
+Recent Images
+Giant Evolution P2 4K.png
+Giant/Evolution
+11/15/2026
+IMG 4419.png
+Crown Series
+11/14/2026
+IMG 4417.png
+Crown Series
+11/14/2026
+
+Fandom logo
+Explore properties
+Fandom
+Fanatical
+GameSpot
+Metacritic
+TV Guide
+Honest Entertainment
+Follow Us
+Overview
+What is Fandom?
+Essentials
+About
+Careers
+Press
+Contact
+Terms of Use
+Privacy Policy
+Digital Services Act
+Global Sitemap
+Local Sitemap
+Cookie Preferences
+Your Privacy Choices
+Community
+Community Central
+Support
+Help
+Accessibility Statement
+Advertise
+Media Kit
+Contact
+Fandom Apps
+Take your favorite fandoms with you and never miss a beat.
+Fandom App logo
+Store icon
+Store icon
+Clash Royale Wiki is a Fandom Games Community.
+View Mobile Site

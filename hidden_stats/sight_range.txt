@@ -1,0 +1,204 @@
+Search
+Sign In
+Create a Free Account
+Home
+
+Explore
+Saved
+Progress
+
+History
+Utilities
+Fandom Four
+
+Settings
+
+More
+Skip to content
+Clash Royale Wiki
+Clash Royale Wiki
+2,007
+pages
+Explore
+Cards
+Battle
+Gameplay
+Merge Tactics
+
+
+in: Blog posts
+Hidden card stats: Sight range
+AesDragon
+AesDragon • 9 June 2020 • User blog:AesDragon
+3
+Save
+
+Contents
+1	Introduction
+2	What is sight range/aggro range?
+2.1	Sight range table
+2.1.1	Things of note/takeaways
+Introduction
+Hello! This is a little info series detailing stats in Clash Royale that are not easily accessible to the player. Essentially, these are stats that aren't told to the player via the card info screens. Last week, we looked at the area damage radius of all non-spell cards. In this blog post, we will be going over the sight range of (almost) all cards.
+
+What is sight range/aggro range?
+Sight range may just seem like a troop's attack range, but there's more to it than that. If sight range was identical to attack range, then technically, all Melee: Short cards would only be able to see troops less than a tile away from them, and wouldn't be able to be pulled by... well, almost anything. On the contrary, they'd need to be placed right next to an enemy troop if you wanted them to attack it. So, a troop needs to have a seperate range that lets it know if there is a closer object that it can attack instead, while also not interfering with the range of its actual attack. Thus, the sight range!​​
+
+You might already know that units that target buildings only, such as the Giant or Golem, seem to be pulled from farther away than regular units. This is because their sight range is longer. This is a deliberate design choice, as players can only use buildings to otherwise redirect damage from these troops. Even among building chasers, there are minute differences. I originally thought about giving my own thoughts about why some of these cards have different sight ranges despite it seeming like they should be similar, but I'm no game designer, and it clutters up the page anyways (this is mainly supposed to be a statistics-based series)
+
+So, with that out of the way, here's the sight range table! I decided to include what each card targets, to help with comparisons.
+
+Sight range table
+Card	Sight range	Targets
+Bowler 	4 tiles	Ground
+Giant Skeleton	5 tiles	Ground
+P.E.K.K.A.	5 tiles	Ground
+Zappies	5 tiles	All
+Sparky	5 tiles	Ground
+Goblin Cage (brawler)	5.5 tiles	Ground
+Minions	5.5 tiles	All
+Archers	5.5 tiles	All
+Knight	5.5 tiles	Ground
+Mini P.E.K.K.A.	5.5 tiles	Ground
+Prince	5.5 tiles	Ground
+Baby Dragon	5.5 tiles	All
+Skeletons	5.5 tiles	Ground
+Spear Goblins	5.5 tiles	All
+Goblins	5.5 tiles	Ground
+Hunter	5.5 tiles	All
+Bomber	5.5 tiles	Ground
+Valkyrie	5.5 tiles	Ground
+Witch	5.5 tiles	All
+Cannon	5.5 tiles	Ground
+Barbarians	5.5 tiles	Ground
+Battle Ram	5.5 tiles	Ground
+Mega Minion	5.5 tiles	All
+Miner	5.5 tiles	Ground
+Lava Hound + Pups	5.5 tiles	All
+Bats	5.5 tiles	All
+Fire Spirits	5.5 tiles	All
+Wizard	5.5 tiles	All
+Night Witch	5.5 tiles	Ground
+Inferno Dragon	5.5 tiles	All
+Royal Recruits	5.5 tiles	Ground
+Guards	5.5 tiles	Ground
+Mega Knight	5.5 tiles	Ground
+Ice Spirit	5.5 tiles	All
+Lumberjack	5.5 tiles	Ground
+Ice Wizard	5.5 tiles	All
+Rascal Boy	5.5 tiles	Ground
+Rascal Girls	5.5 tiles	All
+Elite Barbarians	5.5 tiles	Ground
+Heal Spirit	5.5 tiles	All
+Cannon Cart (second form)	5.5 tiles	Ground
+Bomb Tower	5.5 tiles	Ground
+Ram Rider (rider)	5.5 tiles	All troops
+Tesla	5.5 tiles	All
+Electro Dragon	5.5 tiles	All
+Electro Wizard	5.5 tiles	All
+Skeleton Dragons	5.5 tiles	All
+Battle Healer	5.5 tiles	Ground
+Executioner	5.5 tiles	All
+Royal Ghost	5.5 tiles	Ground
+Musketeer	6 tiles	All
+Inferno Tower	6 tiles	All
+Flying Machine	6 tiles	All
+Bandit	6 tiles	Ground
+Cannon Cart (first form)	6 tiles	Ground
+Wall Breakers	7 tiles	Buildings
+Golem + Golemites	7 tiles	Buildings
+Ice Golem	7 tiles	Buildings
+King Tower	7 tiles	All
+Giant	7.5 tiles	Buildings
+Magic Archer	7.5 tiles	All
+Royal Giant	7.5 tiles	Buildings
+Dart Goblin	7.5 tiles	All
+Goblin Giant	7.5 tiles	Buildings
+Ram Rider (ram)	7.5 tiles	Buildings
+Fisherman	7.5 tiles	Ground
+Elixir Golem + Golemites + Blobs	7.5 tiles	Buildings
+Princess Tower	7.5 tiles	All
+Balloon	7.7 tiles	Buildings
+Skeleton Barrel	7.7 tiles	Buildings
+Firecracker	8.5 tiles	All
+Hog Rider	9.5 tiles	Buildings
+Royal Hogs	9.5 tiles	Buildings
+Princess	9.5 tiles	All
+Mortar	11.5 tiles	Ground
+X-Bow	11.5 tiles	Ground
+Things of note/takeaways
+All building targeting cards have a sight range above 6 tiles except for Battle Ram and the Lava Hound.
+5.5 tiles of sight range seems to be the main standard for most cards.
+It's common for most ranged cards to have 0.5 tiles of extra sight range compared to their attack range.
+The sight range of buildings is the same as their attack range. Cannon Cart's first form is classified as a troop.
+Mortar has a 3 tile blindspot close to its center.
+Spawner buildings do not attack, and have an effective sight range of 0 tiles. As such, I decided to omit them from the table.
+ 
+Thanks for reading this far! If you have any questions, or saw that I made a mistake somewhere, please don't hesitate to leave a message on my wall!
+
+Categories
+Community content is available under CC-BY-SA unless otherwise noted.
+More Fandoms
+Fantasy Clash Royale
+3 Comments
+
+Join the conversation
+Sign in to read what others are saying and share your thoughts.
+SIGN IN
+
+Don't have account? Register now
+
+New to Fandom? Let's make it official.
+Create your free account and dive into the worlds you love with fans who love them too.
+
+Continue with Email
+
+Recent Images
+Giant Evolution P2 4K.png
+Giant/Evolution
+11/15/2026
+IMG 4419.png
+Crown Series
+11/14/2026
+IMG 4417.png
+Crown Series
+11/14/2026
+
+Fandom logo
+Explore properties
+Fandom
+Fanatical
+GameSpot
+Metacritic
+TV Guide
+Honest Entertainment
+Follow Us
+Overview
+What is Fandom?
+Essentials
+About
+Careers
+Press
+Contact
+Terms of Use
+Privacy Policy
+Digital Services Act
+Global Sitemap
+Local Sitemap
+Cookie Preferences
+Your Privacy Choices
+Community
+Community Central
+Support
+Help
+Accessibility Statement
+Advertise
+Media Kit
+Contact
+Fandom Apps
+Take your favorite fandoms with you and never miss a beat.
+Fandom App logo
+Store icon
+Store icon
+Clash Royale Wiki is a Fandom Games Community.
+View Mobile Site

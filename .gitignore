@@ -1,0 +1,37 @@
+# environment / OS
+.venv/
+__pycache__/
+.DS_Store
+
+# footage and generated data (regenerable or large; kept on disk only)
+footage/
+frames/
+sheets/
+sliced/
+bodies/
+real_cutouts*/
+backgrounds/
+effects/
+synth_ds*/
+models/
+yolo_results*/
+rl_runs/
+live/calib/
+placement_refs/
+tracks/*
+!tracks/movement_stats.json
+!tracks/pathing_gate.json
+real_val/images/
+real_val/review/
+real_val/gate/
+# archives, videos, LaTeX temporaries
+*.zip
+*.tar.gz
+*.mp4
+*.pt
+*.aux
+*.log
+*.out
+
+# local machine setup notes (not part of the project)
+live/WINDOWS_NETWORK_CHANGES.md

@@ -1,0 +1,132 @@
+Search
+Sign In
+Create a Free Account
+Home
+
+Explore
+Saved
+Progress
+
+History
+Utilities
+Fandom Four
+
+Settings
+
+More
+Skip to content
+Clash Royale Wiki
+Clash Royale Wiki
+2,009
+pages
+Explore
+Cards
+Battle
+Gameplay
+Merge Tactics
+
+
+in: Blog posts
+Hidden card stats: Pushback distance
+AesDragon
+AesDragon • 14 July 2020 • User blog:AesDragon
+4
+Save
+
+Contents
+1	Introduction
+2	What is pushback distance?
+2.1	Pushback table
+2.2	Things of note/takeaways
+Introduction
+Hello! This is a little info series detailing stats in Clash Royale that are not easily accessible to the player. Essentially, these are stats that aren't told to the player via the card info screens. Last week, we looked at the travel speeds of all projectile. In this blog post, we will be going over pushback distance. Previously, I also had info on flight height, but since it's purely visual, I removed it from the post to keep it focused on mechanics that have an actual effect on gameplay, even if it is miniscule. If you're still curious, you should be able to check the history of this blog post and find it. This'll be the last blog post on hidden stats for the foreseeable future. I've covered pretty much everything that has an effect on gameplay besides visual effects, and I doubt Supercell will add a whole new mechanic that applies to more than one card. However, Supercell is apparently planning on adding some of these hidden stats to the card pages in the future. I guess that would make my blog posts obsolete, since they would be added to the big comparison table on the Cards page, but it's still been fun going into all these little quirks!
+
+What is pushback distance?
+Pushback is far from a hidden mechanic, despite only occuring on a dozen cards in the game. However, there is one thing the game doesn't explicitly tell you about it; the distance at which troops are pushed back. This is fairly relevant in micro interactions; for example, before Snowball got a pushback nerf from 1.5 tiles, it could force a King activation with a Miner in three different placements. Now, it only works on one placement.
+
+Pushback table
+Card	Pushback (tiles)
+Fireball	1.8
+Giant Skeleton (death bomb)	1.8
+Barbarian Barrel*	0
+Golem (death)	1.8
+Golemite (death)	0.9
+Skeleton Barrel (death)	1
+Rocket	1.8
+The Log	1
+Mega Knight (jump/spawn)	1
+Giant Snowball	1.5
+Bowler	1
+Things of note/takeaways
+Barbarian Barrel for some reason has its pushback labelled as 0 instead of just... not having the flag. It's likely that instead of removing the flag altogether when it was reworked to 2 Elixir, they simply set it to 0, which does technically have the same effect.
+The Lava Hound and Night Witch have a Yes/No pushback label on their death spawns. It's not the same as regular pushback since it doesn't flinch units. Rather, it's probably just referring to the fact that the Lava Pups and Bats respectively have their collision immediately upon spawning. The Golemites and Skeletons from the Skeleton Barrel also have this flag, but you very rarely see it because of the regular pushback their death spawns have.
+
+
+Thanks for reading this far! If you have any questions, or saw that I made a mistake somewhere, please don't hesitate to leave a message on my wall! I hope you found this series interesting!
+
+Categories
+Community content is available under CC-BY-SA unless otherwise noted.
+More Fandoms
+Fantasy Clash Royale
+4 Comments
+
+Join the conversation
+Sign in to read what others are saying and share your thoughts.
+SIGN IN
+
+Don't have account? Register now
+
+New to Fandom? Let's make it official.
+Create your free account and dive into the worlds you love with fans who love them too.
+
+Continue with Email
+
+Recent Images
+Giant Evolution P2 4K.png
+Giant/Evolution
+11/15/2026
+IMG 4419.png
+Crown Series
+11/14/2026
+IMG 4417.png
+Crown Series
+11/14/2026
+
+Fandom logo
+Explore properties
+Fandom
+Fanatical
+GameSpot
+Metacritic
+TV Guide
+Honest Entertainment
+Follow Us
+Overview
+What is Fandom?
+Essentials
+About
+Careers
+Press
+Contact
+Terms of Use
+Privacy Policy
+Digital Services Act
+Global Sitemap
+Local Sitemap
+Cookie Preferences
+Your Privacy Choices
+Community
+Community Central
+Support
+Help
+Accessibility Statement
+Advertise
+Media Kit
+Contact
+Fandom Apps
+Take your favorite fandoms with you and never miss a beat.
+Fandom App logo
+Store icon
+Store icon
+Clash Royale Wiki is a Fandom Games Community.
+View Mobile Site

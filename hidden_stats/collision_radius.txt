@@ -1,0 +1,213 @@
+Search
+Sign In
+Create a Free Account
+Home
+
+Explore
+Saved
+Progress
+
+History
+Utilities
+Fandom Four
+
+Settings
+
+More
+Skip to content
+Clash Royale Wiki
+Clash Royale Wiki
+2,007
+pages
+Explore
+Cards
+Battle
+Gameplay
+Merge Tactics
+
+
+in: Blog posts
+Hidden card stats: Collision radius
+AesDragon
+AesDragon • 1 July 2020 • User blog:AesDragon
+4
+Save
+
+Contents
+1	Introduction
+2	What is collision radius?
+2.1	Collision radius table
+2.1.1	Things of note/takeaways
+Introduction
+Hello! This is a little info series detailing stats in Clash Royale that are not easily accessible to the player. Essentially, these are stats that aren't told to the player via the card info screens. Last week, we looked at the mass of all troops. In this blog post, we will be going over the collision radius of all units.
+
+What is collision radius?
+This is talked about even less than last week's topic, mass, which isn't too unexpected as the effects of collision radius are fairly minute in a match. Collision radius is how large a unit's collision is. Basically, the size of a unit. Having a bigger collision radius means troops will target you slightly earlier, since you'll be into their sight range just a bit faster. This isn't necessarily a bad thing, though. It also means you'll be able to attack units that come into your range slightly earlier. When P.E.K.K.A. had a Melee: Long (1.6 tile) attacking range, it could actually hit large enough troops across the river... like itself! As far as I'm aware, this was unique to the P.E.K.K.A. thanks to a combination of its collision radius and attacking range (Prince has a slightly smaller collision radius, so this isn't possible with him).
+
+Unlike the massively varying amounts of mass troops have, collision radius is quite consistent across the board and doesn't have a very large range of numbers, so get ready to see a lot of the same things. For example, Skeletons, a troop you might expect to have a super tiny collision radius, actually have the same collision radius as the Valkyrie, at 0.5 tiles. The troop with the largest collision radius is the Giant Skeleton at 1 tile.
+
+With those things out of the way, here's the collision radius table!
+
+Collision radius table
+Unit	Collision radius (tiles)
+Minions	0.5
+Archers	0.5
+Knight	0.5
+Mini P.E.K.K.A.	0.45
+Musketeer	0.5
+Giant	0.75
+Wall Breakers	0.4
+Prince	0.65
+Baby Dragon	0.5
+Skeletons	0.5
+Spear Goblins	0.5
+Goblins	0.5
+Goblin Hut	1
+Hog Rider	0.6
+Hunter	0.6
+Bomber	0.5
+Tombstone	1
+Valkyrie	0.5
+Giant Skeleton	1
+Witch	0.5
+Cannon	0.6
+Barbarians	0.5
+Barbarian Hut	1
+Battle Ram	0.75
+Golem	0.75
+Golemites	0.5
+Inferno Tower	0.6
+Mega Minion	0.6
+P.E.K.K.A.	0.75
+Miner	0.5
+Lava Hound	0.75
+Lava Pups	0.45
+Bats	0.5
+Fire Spirits	0.4
+Furnace	1
+Wizard	0.5
+Magic Archer	0.6
+Night Witch	0.5
+Mortar	0.6
+Skeleton Barrel	0.5
+Flying Machine	0.5
+X-Bow	0.6
+Balloon	0.3
+Inferno Dragon	0.5
+Royal Recruits	0.5
+Royal Giant	0.75
+Royal Hogs	0.6
+Dark Prince	0.75
+Guards	0.5
+Mega Knight	0.75
+Princess	0.5
+Ice Spirit	0.4
+Elixir Collector	1
+Ice Golem	0.7
+Bowler	0.75
+Lumberjack	0.5
+Ice Wizard	0.5
+Rascal Boy	0.75
+Rascal Girls	0.5
+Dart Goblin	0.5
+Goblin Giant	0.75
+Bandit	0.6
+Firecracker	0.5
+Elite Barbarians	0.5
+Heal Spirit	0.4
+Bomb Tower	0.6
+Cannon Cart	0.6
+Fisherman	0.5
+Ram Rider	0.6
+Tesla	0.5
+Elixir Golem	0.6
+Elixir Golemites	0.5
+Elixir Blobs	0.4
+Zappies	0.6
+Electro Dragon	0.6
+Electro Wizard	0.5
+Sparky	1
+Skeleton Dragons	0.9
+Goblin Cage	1
+Goblin Brawler	0.5
+Battle Healer	0.5
+Executioner	0.6
+Royal Ghost	0.6
+King's Tower	1.4
+Princess Tower	1
+Death bombs	0.45
+Things of note/takeaways
+Around 0.5 or 0.6 tiles is the typical collision radius.
+All non-spawner buildings have a collision radius of 0.6 tiles, except the Tesla which is 0.5 tiles (likely because of its smaller 2x2 size).
+All spawner buildings have a collision radius of 1 tile.
+The Dark Prince has a larger collision radius than the Prince. Hmm... maybe his training as a Royal Recruit has made him bulkier?
+The Giant Skeleton also has a larger collision radius compared to the other Giant cards. Maybe his pouch counts towards it? But the Goblin Giant has a pouch too, and is only 0.75 tiles. Hmm...
+The Skeleton Dragons have a larger collision radius compared to the other Dragons. This has to be the silliest one. They look the smallest, but have the largest collision radius out of all of them? Very mysterious.
+Well, thanks for reading this far! If you have any questions, or saw that I made a mistake somewhere, please don't hesitate to leave a message on my wall!
+
+Categories
+Community content is available under CC-BY-SA unless otherwise noted.
+More Fandoms
+Fantasy Clash Royale
+4 Comments
+
+Join the conversation
+Sign in to read what others are saying and share your thoughts.
+SIGN IN
+
+Don't have account? Register now
+
+New to Fandom? Let's make it official.
+Create your free account and dive into the worlds you love with fans who love them too.
+
+Continue with Email
+
+Recent Images
+Giant Evolution P2 4K.png
+Giant/Evolution
+11/15/2026
+IMG 4419.png
+Crown Series
+11/14/2026
+IMG 4417.png
+Crown Series
+11/14/2026
+
+Fandom logo
+Explore properties
+Fandom
+Fanatical
+GameSpot
+Metacritic
+TV Guide
+Honest Entertainment
+Follow Us
+Overview
+What is Fandom?
+Essentials
+About
+Careers
+Press
+Contact
+Terms of Use
+Privacy Policy
+Digital Services Act
+Global Sitemap
+Local Sitemap
+Cookie Preferences
+Your Privacy Choices
+Community
+Community Central
+Support
+Help
+Accessibility Statement
+Advertise
+Media Kit
+Contact
+Fandom Apps
+Take your favorite fandoms with you and never miss a beat.
+Fandom App logo
+Store icon
+Store icon
+Clash Royale Wiki is a Fandom Games Community.
+View Mobile Site

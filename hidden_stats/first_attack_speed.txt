@@ -1,0 +1,279 @@
+Search
+Sign In
+Create a Free Account
+Home
+
+Explore
+Saved
+Progress
+
+History
+Utilities
+Fandom Four
+
+Settings
+
+More
+Skip to content
+Clash Royale Wiki
+Clash Royale Wiki
+2,009
+pages
+Explore
+Cards
+Battle
+Gameplay
+Merge Tactics
+
+
+in: Blog posts
+Hidden card stats: First attack speed
+AesDragon
+AesDragon • 16 June 2020 • User blog:AesDragon
+4
+Save
+
+Contents
+1	Introduction
+2	What is first attack speed?
+3	Load time
+3.1	Load time formula
+3.2	Retargeting time
+3.3	First attack speed table
+3.3.1	Things of note/takeaways
+3.3.2	Sources
+Introduction
+Hello! This is a little info series detailing stats in Clash Royale that are not easily accessible to the player. Essentially, these are stats that aren't told to the player via the card info screens. Last week, we looked at the sight range of almost all cards. In this blog post, we will be going over the first attack speed of all units, and how first attack speed is achieved (load time).
+
+What is first attack speed?
+Most players are actually aware of first attack speed intuitively. Here's an example. Balloon has an attack speed of 3 seconds. So... every 3 seconds, if it's targeted onto a unit, it'll drop its bomb, right? But there's a little caveat. You probably also know that when the Balloon first makes contact with a building, it'll drop its bomb almost instantly (spoilers: it's 0.2 seconds). That is an extreme example of first attack speed in action; a unique delay that occurs with a unit's first attack on a new target after being deployed or after walking. I use the term "walking" for all units, but buildings can have a first attack speed despite not being able to move. I think the concept is easiest to grasp if you imagine them as marching in place, or if you think of "walking" as "sees no enemies".
+
+One thing to note about first attack speed is that if the unit is unsuccessful in executing its first attack (for example, it is reset to 0 by knockback), it will not reapply. Let's go back to the Balloon as an example. It's heading towards your tower, and you're practically all out of Elixir! In a miraculous sort of panic, you manage to interrupt its incredibly quick first attack with, say, a Giant Snowball. The Balloon gets slowed and knocked back as usual, but it's barely scratched. It floats back to your tower, but when it gets back in range to attack, it won't drop its bomb immediately.
+
+Load time
+As a side effect of trying to explain how first attack speed is different from regular attack speed, I may have led you into thinking that they are completely unrelated to each other. Application wise, this is still mostly true, but a unit's regular attack speed actually plays into how fast their first attack speed is. This is where load time comes in. Previously, I wrote that load time doesn't stand for anything in particular, but this is actually false. Load time is the maximum amount time a unit can "skip" from their regular attack before performing their first attack.
+
+You'll notice in the bottom-most table that every unit's load time is lower than their regular attack speed. For a unit's first hit, they act as if they were already part way into their attack animation. Once a unit starts walking, they begin to "load" part of their next attack. However much time has passed is is skipped the next time they attack. Of course, there is a limit on this, which is where the load time stat comes in.
+
+I find that the Musketeer makes for a good mental image; you can imagine her attack as two parts; loading her musket, and then firing it. If the Musketeer wants to attack her next target as soon as possible, she can't simply fire bullets at nothing or speed up. But she can load her musket while she's walking, so that when she sees an enemy unit, all she has to do is shoot (which is faster than only loading up when an enemy is in sight). But what if she spots an enemy while loading her musket? Well, it's simple; she'll just continue what she's doing and load her musket from where she left off before seeing the enemy, and then attack. This means that first attack speed isn't always a constant, and technically isn't a stat at all.
+
+An important thing to note is that after being deployed, all units act as if they have completely loaded their next attack, even if that time exceeds the duration of their deploy time. Well, all units except Sparky. You probably know that Sparky has to charge up her attack every time. So if Sparky wasn't an exception, it'd deploy being fully charged, and blast enemies for twelve hundred a mere second after being deployed.
+
+Load time formula
+H
+i
+t
+ 
+s
+p
+e
+e
+d
+−
+L
+o
+a
+d
+e
+d
+ 
+t
+i
+m
+e
+=
+F
+i
+r
+s
+t
+ 
+a
+t
+t
+a
+c
+k
+ 
+s
+p
+e
+e
+d
+{\displaystyle Hit\ speed-Loaded\ time=First\ attack\ speed}
+
+The maximum load time of the Balloon is 2.8 seconds. Plugging this into our formula, 3 - 2.8 = 0.2, meaning the Balloon's fastest first attack speed is 0.2 seconds (but I already spoiled that for you).
+
+Retargeting time
+Remember like three paragraphs ago where I said "every unit's load time is lower than their regular attack speed"? Whoops, I lied. Inferno Dragon and Inferno Tower have a load time that exceeds their regular attack speed. That means you'd get a negative number when you plug their hit speed and load time into the formula. So... how does this work?
+
+I find the easiest way to explain it is to imagine that after every inferno beam, the Dragon/Tower has to "cool down" before attacking again (...despite the fact that it would be beneficial to stay hot in order to incinerate enemies faster, but Clash Royale and logic never mixed well). Their first attack speed is actually just their regular attack speed, and every attack afterwards has this sort of "penalty" applied to it, making them slower. This is really obvious when you pit them against swarms. Instead of a first attack speed, the Inferno cards have what's essentially a retargeting time.
+
+The Inferno Dragon will take 0.4 seconds for its first attack on a unit, but if there's another unit within its attacking range, its first attack on that unit will take 0.8 seconds (using our analogy from before, you can think of it as taking 0.4 seconds to cool down, and 0.4 seconds to actually attack). And just like how our Musketeer can load her musket when there aren't any enemies around, the Inferno cards can "cool down" when there aren't any enemies around, so their next attack can be a bit faster than usual depending on how soon it sees enemies.
+
+Previously, I had a table here detailing the differences between first attack speed and retargeting time, but two of the three differences were actually false. Those falsehoods were: 1) retargeting time only happens if the unit isn't able to immediately attack after defeating an enemy and 2) retargeting time is a constant number. Retargeting time, functionally, is the opposite of first attack speed, but its attributes, like when it occurs and how the speeds vary, are basically the same.
+
+So, with that out of the way, here's the first attack speed/load time table! It's fairly long this time, so be sure to use the sorting arrows and Ctrl + F to find specific stuff. All figures below are in seconds.
+
+Last updated: Apr. 7, 2021 (updated Mother Witch, Hunter, and Zappies in accordance with Season 22 balances, verified Guards/Goblin Giant load times)
+
+First attack speed table
+Card	First attack speed	Load time	Hit speed
+Minions	0.5	0.5	1
+Archers	0.1	1.1	1.2
+Knight	0.5	0.7	1.2
+Mini P.E.K.K.A.	0.4	1.3	1.7
+Musketeer	0.8	0.3	1.1
+Giant	0.5	1	1.5
+Wall Breakers	0.2	1	1.2
+Prince (uncharged)	0.5	0.9	1.4
+Prince (charged)*	0 (instant)	1.4	1.4
+Baby Dragon	0.3	1.2	1.5
+Spear Goblins	0.5	1.2	1.7
+Goblins	0.2	0.9	1.1
+Hog Rider	0.6	1	1.6
+Hunter	1.1	1.1	2.2
+Bomber	0.2	1.6	1.8
+Skeletons	0.5	0.5	1
+Valkyrie	0.1	1.4	1.5
+Giant Skeleton	0.3	1.2	1.5
+Witch	0.7	0.4	1.1
+Cannon	0.7	0.3	1
+Barbarians	0.4	1	1.4
+Battle Ram (uncharged)	0.35	0.05	0.4
+Battle Ram (charged)*	0 (instant)	0.4	0.4
+Golem + Golemites	1	1.5	2.5
+Inferno Tower	--	1.6	0.4
+Mega Minion	0.4	1.2	1.6
+P.E.K.K.A	0.5	1.3	1.8
+Miner	0.5	0.7	1.2
+Lava Hound	1	0.3	1.3
+Lava Pups	1	0.7	1.7
+Bats	0.6	0.7	1.3
+Fire Spirits	0.2	0.1	0.3
+Wizard	0.4	1	1.4
+Magic Archer	0.5	0.6	1.1
+Night Witch	0.75	0.75	1.5
+Mortar	1	4	5
+Skeleton Barrel	0.1	0.2	0.3
+Flying Machine	0.5	0.6	1.1
+X-Bow	0 (instant)	0.3	0.3
+Balloon	0.2	2.8	3
+Inferno Dragon	--	1.2	0.4
+Royal Recruits	0.5	0.8	1.3
+Royal Giant	0.7	1	1.7
+Royal Hogs	0.35	0.95	1.2
+Dark Prince (uncharged)	0.4	0.9	1.3
+Dark Prince (charged)*	0 (instant)	1.3	1.3
+Guards	0.4	0.6	1.0
+Mega Knight (regular attack)	0.5	1.2	1.7
+Princess	0.5	2.5	3
+Ice Spirit	0.2	0.1	0.3
+Ice Golem	1	1.5	2.5
+Bowler	0.5	2	2.5
+Lumberjack	0.4	0.4	0.8
+Ice Wizard	0.5	1.2	1.7
+Rascal Boy	0.4	1.1	1.5
+Rascal Girls	1	0.1	1.1
+Dart Goblin	0.35	0.35	0.7
+Goblin Giant	0.8	0.7	1.5
+Mother Witch	0.4	0.7	1.1
+Bandit	0.4	0.6	1
+Firecracker	1	2	3
+Electro Spirit	0.2	0.1	0.3
+Elite Barbarians	0.5	1	1.5
+Heal Spirit	0.2	0.1	0.3
+Bomb Tower	0.5	1.1	1.6
+Cannon Cart (both forms)	0.6	0.4	1
+Fisherman (melee)	0.1	1.2	1.3
+Ram Rider (ram, uncharged)	0.6	1.2	1.8
+Ram Rider (ram, charged)*	0 (instant)	1.8	1.8
+Ram Rider (rider)	0.4	0.7	1.1
+Tesla	0.5	0.6	1.1
+Elixir Golem + Golemites + Blobs	1	0.3	1.3
+Zappies	1.1	0.9	2
+Electro Dragon	0.7	1.4	2.1
+Electro Wizard	0.6	1.2	1.8
+Sparky	1	3	4
+Skeleton Dragons	0.6	1.3	1.9
+Goblin Cage (brawler)	0.2	0.9	1.1
+Battle Healer	0.3	1.2	1.5
+Executioner	0.5	0.4	0.9
+Royal Ghost	0.6	1.2	1.8
+King Tower	0.5	0.5	1
+Princess Tower	--	--	0.8
+Things of note/takeaways
+Cards marked with * actually use their first attack speed temporarily for their next regular attack if their charge is interrupted once, such as from a Zap or The Log. For example, if you The Log a Prince and then place Skeletons beside him, you'll notice his regular attack instantly disintegrates one of the Skeletons. If it's a bug, it's been in the game for an awfully long time.
+The Princess Tower doesn't have a load time attached to it, so it doesn't and can't have a first attack speed nor a retargeting time.
+Around 0.4 to 0.6 seconds seems to be the typical first attack speed.
+Sources
+Sheets Royale: Has extremely detailed info on a lot of hidden card stats; I sourced like 95% of the table data from them.
+Secret Stats blog by RoyaleAPI: Clarified some of my own misconceptions about load time, and they have some useful visuals on the topic. I highly recommend reading this as well.
+Thanks for reading this far! If you have any questions, or saw that I made a mistake somewhere, please don't hesitate to leave a message on my wall!
+
+Categories
+Community content is available under CC-BY-SA unless otherwise noted.
+More Fandoms
+Fantasy Clash Royale
+4 Comments
+
+Join the conversation
+Sign in to read what others are saying and share your thoughts.
+SIGN IN
+
+Don't have account? Register now
+
+New to Fandom? Let's make it official.
+Create your free account and dive into the worlds you love with fans who love them too.
+
+Continue with Email
+
+Recent Images
+Giant Evolution P2 4K.png
+Giant/Evolution
+11/15/2026
+IMG 4419.png
+Crown Series
+11/14/2026
+IMG 4417.png
+Crown Series
+11/14/2026
+
+Fandom logo
+Explore properties
+Fandom
+Fanatical
+GameSpot
+Metacritic
+TV Guide
+Honest Entertainment
+Follow Us
+Overview
+What is Fandom?
+Essentials
+About
+Careers
+Press
+Contact
+Terms of Use
+Privacy Policy
+Digital Services Act
+Global Sitemap
+Local Sitemap
+Cookie Preferences
+Your Privacy Choices
+Community
+Community Central
+Support
+Help
+Accessibility Statement
+Advertise
+Media Kit
+Contact
+Fandom Apps
+Take your favorite fandoms with you and never miss a beat.
+Fandom App logo
+Store icon
+Store icon
+Clash Royale Wiki is a Fandom Games Community.
+View Mobile Site

@@ -1,0 +1,11090 @@
+[
+ {
+  "name": "A_k0002.jpg",
+  "team": "blue",
+  "badge": [
+   680,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   666,
+   1246,
+   156,
+   250
+  ],
+  "score": 71819128,
+  "runner": "witch",
+  "margin": 0.806
+ },
+ {
+  "name": "A_k0002.jpg",
+  "team": "red",
+  "badge": [
+   806,
+   546
+  ],
+  "cls": "dark_witch",
+  "box": [
+   804,
+   530,
+   102,
+   236
+  ],
+  "score": 12585140,
+  "runner": "black_knight",
+  "margin": 0.24
+ },
+ {
+  "name": "A_k0002.jpg",
+  "team": "red",
+  "badge": [
+   726,
+   629
+  ],
+  "cls": "black_knight",
+  "box": [
+   766,
+   605,
+   112,
+   186
+  ],
+  "score": 8214616,
+  "runner": "bats",
+  "margin": 0.01
+ },
+ {
+  "name": "A_k0002.jpg",
+  "team": "red",
+  "badge": [
+   803,
+   914
+  ],
+  "cls": "bats",
+  "box": [
+   791,
+   920,
+   52,
+   54
+  ],
+  "score": 1689470,
+  "runner": "firecracker_dl",
+  "margin": 2.44
+ },
+ {
+  "name": "A_k0002.jpg",
+  "team": "red",
+  "badge": [
+   410,
+   978
+  ],
+  "cls": "bats",
+  "box": [
+   402,
+   980,
+   46,
+   48
+  ],
+  "score": 871192,
+  "runner": "black_knight",
+  "margin": 3.301
+ },
+ {
+  "name": "A_k0005.jpg",
+  "team": "red",
+  "badge": [
+   777,
+   1067
+  ],
+  "cls": "balloon",
+  "box": [
+   751,
+   1083,
+   164,
+   152
+  ],
+  "score": 126348096,
+  "runner": "giant",
+  "margin": 0.472
+ },
+ {
+  "name": "A_k0005.jpg",
+  "team": "red",
+  "badge": [
+   704,
+   949
+  ],
+  "cls": "giant",
+  "box": [
+   736,
+   1029,
+   162,
+   230
+  ],
+  "score": 67409408,
+  "runner": "dark_witch",
+  "margin": 0.339
+ },
+ {
+  "name": "A_k0005.jpg",
+  "team": "red",
+  "badge": [
+   918,
+   1119
+  ],
+  "cls": "giant",
+  "box": [
+   776,
+   1095,
+   206,
+   204
+  ],
+  "score": 43006672,
+  "runner": "balloon",
+  "margin": 0.023
+ },
+ {
+  "name": "A_k0005.jpg",
+  "team": "red",
+  "badge": [
+   987,
+   1112
+  ],
+  "cls": "bats",
+  "box": [
+   929,
+   1182,
+   108,
+   66
+  ],
+  "score": 7572130,
+  "runner": "black_knight",
+  "margin": 0.21
+ },
+ {
+  "name": "A_k0005.jpg",
+  "team": "red",
+  "badge": [
+   1045,
+   935
+  ],
+  "cls": "bats",
+  "box": [
+   1011,
+   911,
+   54,
+   62
+  ],
+  "score": 4880582,
+  "runner": "electro_wizard",
+  "margin": 0.317
+ },
+ {
+  "name": "A_k0011.jpg",
+  "team": "blue",
+  "badge": [
+   848,
+   1053
+  ],
+  "cls": "witch",
+  "box": [
+   838,
+   1043,
+   100,
+   204
+  ],
+  "score": 26565216,
+  "runner": "building_inferno_tower",
+  "margin": 0.617
+ },
+ {
+  "name": "A_k0011.jpg",
+  "team": "red",
+  "badge": [
+   612,
+   255
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   566,
+   305,
+   104,
+   116
+  ],
+  "score": 26390572,
+  "runner": "giant",
+  "margin": 0.092
+ },
+ {
+  "name": "A_k0014.jpg",
+  "team": "red",
+  "badge": [
+   892,
+   921
+  ],
+  "cls": "giant",
+  "box": [
+   824,
+   1001,
+   198,
+   188
+  ],
+  "score": 55736968,
+  "runner": "dark_witch",
+  "margin": 0.353
+ },
+ {
+  "name": "A_k0014.jpg",
+  "team": "red",
+  "badge": [
+   784,
+   975
+  ],
+  "cls": "giant",
+  "box": [
+   700,
+   1053,
+   204,
+   204
+  ],
+  "score": 38303392,
+  "runner": "dark_witch",
+  "margin": 0.389
+ },
+ {
+  "name": "A_k0014.jpg",
+  "team": "red",
+  "badge": [
+   863,
+   712
+  ],
+  "cls": "black_knight",
+  "box": [
+   823,
+   770,
+   112,
+   186
+  ],
+  "score": 13152276,
+  "runner": "dark_witch",
+  "margin": 0.162
+ },
+ {
+  "name": "A_k0017.jpg",
+  "team": "red",
+  "badge": [
+   627,
+   1100
+  ],
+  "cls": "balloon",
+  "box": [
+   589,
+   1100,
+   174,
+   162
+  ],
+  "score": 140677488,
+  "runner": "giant",
+  "margin": 0.244
+ },
+ {
+  "name": "A_k0017.jpg",
+  "team": "red",
+  "badge": [
+   650,
+   955
+  ],
+  "cls": "giant",
+  "box": [
+   552,
+   1035,
+   216,
+   236
+  ],
+  "score": 70396144,
+  "runner": "balloon",
+  "margin": 0.415
+ },
+ {
+  "name": "A_k0017.jpg",
+  "team": "red",
+  "badge": [
+   813,
+   1130
+  ],
+  "cls": "giant",
+  "box": [
+   669,
+   1106,
+   228,
+   228
+  ],
+  "score": 65855312,
+  "runner": "balloon",
+  "margin": 0.367
+ },
+ {
+  "name": "A_k0017.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1228
+  ],
+  "cls": "elixir_golem",
+  "box": [
+   624,
+   1292,
+   104,
+   160
+  ],
+  "score": 42121744,
+  "runner": "snowman",
+  "margin": 0.095
+ },
+ {
+  "name": "A_k0017.jpg",
+  "team": "red",
+  "badge": [
+   899,
+   1066
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   809,
+   1146,
+   104,
+   122
+  ],
+  "score": 18664916,
+  "runner": "bats",
+  "margin": 0.385
+ },
+ {
+  "name": "A_k0017.jpg",
+  "team": "red",
+  "badge": [
+   992,
+   1127
+  ],
+  "cls": "bats",
+  "box": [
+   994,
+   1161,
+   82,
+   54
+  ],
+  "score": 15511016,
+  "runner": "electro_wizard",
+  "margin": 0.294
+ },
+ {
+  "name": "A_k0020.jpg",
+  "team": "red",
+  "badge": [
+   544,
+   893
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   504,
+   907,
+   92,
+   110
+  ],
+  "score": 24995052,
+  "runner": "electro_wizard",
+  "margin": 0.451
+ },
+ {
+  "name": "A_k0020.jpg",
+  "team": "red",
+  "badge": [
+   916,
+   920
+  ],
+  "cls": "black_knight",
+  "box": [
+   942,
+   904,
+   120,
+   242
+  ],
+  "score": 23873200,
+  "runner": "dark_witch",
+  "margin": 0.059
+ },
+ {
+  "name": "A_k0020.jpg",
+  "team": "red",
+  "badge": [
+   997,
+   1080
+  ],
+  "cls": "black_knight",
+  "box": [
+   863,
+   1056,
+   194,
+   178
+  ],
+  "score": 18492872,
+  "runner": "firecracker_dl",
+  "margin": 0.37
+ },
+ {
+  "name": "A_k0020.jpg",
+  "team": "red",
+  "badge": [
+   968,
+   978
+  ],
+  "cls": "dark_witch",
+  "box": [
+   972,
+   954,
+   86,
+   190
+  ],
+  "score": 18010552,
+  "runner": "black_knight",
+  "margin": 0.012
+ },
+ {
+  "name": "A_k0020.jpg",
+  "team": "red",
+  "badge": [
+   1076,
+   992
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   986,
+   998,
+   108,
+   102
+  ],
+  "score": 4947834,
+  "runner": "bats",
+  "margin": 0.016
+ },
+ {
+  "name": "A_k0023.jpg",
+  "team": "red",
+  "badge": [
+   826,
+   984
+  ],
+  "cls": "giant",
+  "box": [
+   750,
+   1026,
+   162,
+   230
+  ],
+  "score": 57671376,
+  "runner": "black_knight",
+  "margin": 0.251
+ },
+ {
+  "name": "A_k0023.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1246,
+   156,
+   250
+  ],
+  "score": 57179280,
+  "runner": "witch",
+  "margin": 0.674
+ },
+ {
+  "name": "A_k0023.jpg",
+  "team": "red",
+  "badge": [
+   749,
+   1160
+  ],
+  "cls": "giant",
+  "box": [
+   711,
+   1136,
+   204,
+   226
+  ],
+  "score": 55929488,
+  "runner": "black_knight",
+  "margin": 0.375
+ },
+ {
+  "name": "A_k0023.jpg",
+  "team": "red",
+  "badge": [
+   730,
+   1273
+  ],
+  "cls": "giant",
+  "box": [
+   686,
+   1249,
+   192,
+   192
+  ],
+  "score": 11572096,
+  "runner": "dark_witch",
+  "margin": 0.074
+ },
+ {
+  "name": "A_k0023.jpg",
+  "team": "red",
+  "badge": [
+   605,
+   974
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   583,
+   1026,
+   90,
+   112
+  ],
+  "score": 4246284,
+  "runner": "bats",
+  "margin": 0.026
+ },
+ {
+  "name": "A_k0030.jpg",
+  "team": "red",
+  "badge": [
+   830,
+   603
+  ],
+  "cls": "black_knight",
+  "box": [
+   758,
+   579,
+   142,
+   210
+  ],
+  "score": 42961544,
+  "runner": "dark_witch",
+  "margin": 0.516
+ },
+ {
+  "name": "A_k0030.jpg",
+  "team": "red",
+  "badge": [
+   816,
+   1158
+  ],
+  "cls": "bats",
+  "box": [
+   742,
+   1150,
+   108,
+   66
+  ],
+  "score": 21520578,
+  "runner": "firecracker_dl",
+  "margin": 0.254
+ },
+ {
+  "name": "A_k0030.jpg",
+  "team": "red",
+  "badge": [
+   868,
+   823
+  ],
+  "cls": "black_knight",
+  "box": [
+   830,
+   881,
+   112,
+   186
+  ],
+  "score": 17190664,
+  "runner": "dark_witch",
+  "margin": 0.142
+ },
+ {
+  "name": "A_k0030.jpg",
+  "team": "red",
+  "badge": [
+   895,
+   1131
+  ],
+  "cls": "bats",
+  "box": [
+   975,
+   1161,
+   82,
+   54
+  ],
+  "score": 17041038,
+  "runner": "electro_wizard",
+  "margin": 0.402
+ },
+ {
+  "name": "A_k0030.jpg",
+  "team": "red",
+  "badge": [
+   916,
+   920
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   860,
+   904,
+   100,
+   112
+  ],
+  "score": 10307556,
+  "runner": "bats",
+  "margin": 0.286
+ },
+ {
+  "name": "A_k0035.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1246,
+   156,
+   250
+  ],
+  "score": 75651520,
+  "runner": "elixir_golem",
+  "margin": 0.755
+ },
+ {
+  "name": "A_k0035.jpg",
+  "team": "red",
+  "badge": [
+   1008,
+   872
+  ],
+  "cls": "balloon",
+  "box": [
+   946,
+   888,
+   164,
+   152
+  ],
+  "score": 74631984,
+  "runner": "giant",
+  "margin": 0.792
+ },
+ {
+  "name": "A_k0035.jpg",
+  "team": "red",
+  "badge": [
+   837,
+   1226
+  ],
+  "cls": "giant",
+  "box": [
+   729,
+   1204,
+   186,
+   238
+  ],
+  "score": 55948112,
+  "runner": "dark_witch",
+  "margin": 0.595
+ },
+ {
+  "name": "A_k0035.jpg",
+  "team": "blue",
+  "badge": [
+   830,
+   1335
+  ],
+  "cls": "golemite",
+  "box": [
+   736,
+   1311,
+   112,
+   130
+  ],
+  "score": 38799796,
+  "runner": "elixir_golem",
+  "margin": 0.106
+ },
+ {
+  "name": "A_k0035.jpg",
+  "team": "red",
+  "badge": [
+   875,
+   1079
+  ],
+  "cls": "dark_witch",
+  "box": [
+   747,
+   1159,
+   178,
+   218
+  ],
+  "score": 17845120,
+  "runner": "giant",
+  "margin": 0.03
+ },
+ {
+  "name": "A_k0038.jpg",
+  "team": "red",
+  "badge": [
+   795,
+   1241
+  ],
+  "cls": "balloon",
+  "box": [
+   767,
+   1257,
+   164,
+   152
+  ],
+  "score": 79163008,
+  "runner": "giant",
+  "margin": 0.728
+ },
+ {
+  "name": "A_k0038.jpg",
+  "team": "red",
+  "badge": [
+   935,
+   1069
+  ],
+  "cls": "black_knight",
+  "box": [
+   935,
+   1063,
+   172,
+   188
+  ],
+  "score": 30081176,
+  "runner": "giant",
+  "margin": 0.195
+ },
+ {
+  "name": "A_k0038.jpg",
+  "team": "blue",
+  "badge": [
+   856,
+   1074
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   776,
+   1096,
+   166,
+   266
+  ],
+  "score": 24527872,
+  "runner": "building_xbow",
+  "margin": 0.105
+ },
+ {
+  "name": "A_k0038.jpg",
+  "team": "blue",
+  "badge": [
+   1018,
+   1377
+  ],
+  "cls": "witch",
+  "box": [
+   1034,
+   1393,
+   90,
+   180
+  ],
+  "score": 19007976,
+  "runner": "ice_spirits",
+  "margin": 0.642
+ },
+ {
+  "name": "A_k0038.jpg",
+  "team": "red",
+  "badge": [
+   795,
+   1056
+  ],
+  "cls": "black_knight",
+  "box": [
+   835,
+   1122,
+   162,
+   178
+  ],
+  "score": 17566032,
+  "runner": "giant",
+  "margin": 0.031
+ },
+ {
+  "name": "A_k0041.jpg",
+  "team": "blue",
+  "badge": [
+   932,
+   1114
+  ],
+  "cls": "elixir_golem",
+  "box": [
+   836,
+   1100,
+   126,
+   192
+  ],
+  "score": 27882576,
+  "runner": "witch",
+  "margin": 0.04
+ },
+ {
+  "name": "A_k0041.jpg",
+  "team": "red",
+  "badge": [
+   1103,
+   724
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   1087,
+   746,
+   86,
+   100
+  ],
+  "score": 6604390,
+  "runner": "bats",
+  "margin": 0.632
+ },
+ {
+  "name": "A_k0041.jpg",
+  "team": "red",
+  "badge": [
+   744,
+   682
+  ],
+  "cls": "giant",
+  "box": [
+   652,
+   686,
+   184,
+   178
+  ],
+  "score": 6126452,
+  "runner": "dark_witch",
+  "margin": 0.087
+ },
+ {
+  "name": "A_k0044.jpg",
+  "team": "red",
+  "badge": [
+   828,
+   1019
+  ],
+  "cls": "giant",
+  "box": [
+   684,
+   1051,
+   216,
+   236
+  ],
+  "score": 64470984,
+  "runner": "balloon",
+  "margin": 0.442
+ },
+ {
+  "name": "A_k0044.jpg",
+  "team": "blue",
+  "badge": [
+   618,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   604,
+   1246,
+   156,
+   250
+  ],
+  "score": 50051320,
+  "runner": "witch",
+  "margin": 0.765
+ },
+ {
+  "name": "A_k0044.jpg",
+  "team": "red",
+  "badge": [
+   916,
+   920
+  ],
+  "cls": "giant",
+  "box": [
+   818,
+   990,
+   118,
+   218
+  ],
+  "score": 29684832,
+  "runner": "balloon",
+  "margin": 0.573
+ },
+ {
+  "name": "A_k0044.jpg",
+  "team": "red",
+  "badge": [
+   1133,
+   669
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   1095,
+   693,
+   80,
+   94
+  ],
+  "score": 6921018,
+  "runner": "bats",
+  "margin": 0.61
+ },
+ {
+  "name": "A_k0048.jpg",
+  "team": "red",
+  "badge": [
+   906,
+   965
+  ],
+  "cls": "giant",
+  "box": [
+   852,
+   977,
+   204,
+   226
+  ],
+  "score": 24010360,
+  "runner": "electro_wizard",
+  "margin": 0.42
+ },
+ {
+  "name": "A_k0048.jpg",
+  "team": "red",
+  "badge": [
+   791,
+   422
+  ],
+  "cls": "dark_witch",
+  "box": [
+   763,
+   408,
+   84,
+   190
+  ],
+  "score": 16788280,
+  "runner": "black_knight",
+  "margin": 0.056
+ },
+ {
+  "name": "A_k0048.jpg",
+  "team": "red",
+  "badge": [
+   1033,
+   953
+  ],
+  "cls": "dark_witch",
+  "box": [
+   959,
+   1013,
+   148,
+   182
+  ],
+  "score": 11192972,
+  "runner": "giant",
+  "margin": 0.039
+ },
+ {
+  "name": "A_k0048.jpg",
+  "team": "red",
+  "badge": [
+   480,
+   709
+  ],
+  "cls": "bats",
+  "box": [
+   470,
+   721,
+   56,
+   58
+  ],
+  "score": 3256822,
+  "runner": "firecracker_dl",
+  "margin": 0.848
+ },
+ {
+  "name": "A_k0048.jpg",
+  "team": "red",
+  "badge": [
+   772,
+   641
+  ],
+  "cls": "bats",
+  "box": [
+   762,
+   639,
+   50,
+   50
+  ],
+  "score": 3087404,
+  "runner": "firecracker_dl",
+  "margin": 0.92
+ },
+ {
+  "name": "A_k0052.jpg",
+  "team": "red",
+  "badge": [
+   849,
+   1219
+  ],
+  "cls": "balloon",
+  "box": [
+   829,
+   1223,
+   164,
+   152
+  ],
+  "score": 33740344,
+  "runner": "giant",
+  "margin": 0.01
+ },
+ {
+  "name": "A_k0052.jpg",
+  "team": "red",
+  "badge": [
+   875,
+   1088
+  ],
+  "cls": "black_knight",
+  "box": [
+   813,
+   1104,
+   182,
+   156
+  ],
+  "score": 30779976,
+  "runner": "dark_witch",
+  "margin": 0.266
+ },
+ {
+  "name": "A_k0052.jpg",
+  "team": "red",
+  "badge": [
+   795,
+   727
+  ],
+  "cls": "dark_witch",
+  "box": [
+   843,
+   721,
+   88,
+   198
+  ],
+  "score": 24792840,
+  "runner": "black_knight",
+  "margin": 0.486
+ },
+ {
+  "name": "A_k0052.jpg",
+  "team": "red",
+  "badge": [
+   970,
+   770
+  ],
+  "cls": "balloon",
+  "box": [
+   978,
+   802,
+   174,
+   162
+  ],
+  "score": 12647660,
+  "runner": "bats",
+  "margin": 0.589
+ },
+ {
+  "name": "A_k0052.jpg",
+  "team": "blue",
+  "badge": [
+   1063,
+   1281
+  ],
+  "cls": "witch",
+  "box": [
+   1079,
+   1277,
+   72,
+   176
+  ],
+  "score": 5103222,
+  "runner": "ice_spirits",
+  "margin": 0.173
+ },
+ {
+  "name": "A_k0072.jpg",
+  "team": "blue",
+  "badge": [
+   836,
+   1146
+  ],
+  "cls": "snowman",
+  "box": [
+   824,
+   1166,
+   122,
+   140
+  ],
+  "score": 31555448,
+  "runner": "ice_spirits",
+  "margin": 0.47
+ },
+ {
+  "name": "A_k0072.jpg",
+  "team": "red",
+  "badge": [
+   800,
+   551
+  ],
+  "cls": "black_knight",
+  "box": [
+   736,
+   535,
+   134,
+   198
+  ],
+  "score": 24974468,
+  "runner": "dark_witch",
+  "margin": 0.174
+ },
+ {
+  "name": "A_k0072.jpg",
+  "team": "red",
+  "badge": [
+   834,
+   796
+  ],
+  "cls": "black_knight",
+  "box": [
+   828,
+   852,
+   112,
+   186
+  ],
+  "score": 18043740,
+  "runner": "dark_witch",
+  "margin": 0.042
+ },
+ {
+  "name": "A_k0072.jpg",
+  "team": "red",
+  "badge": [
+   950,
+   896
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   862,
+   874,
+   100,
+   112
+  ],
+  "score": 11199940,
+  "runner": "bats",
+  "margin": 0.328
+ },
+ {
+  "name": "A_k0075.jpg",
+  "team": "blue",
+  "badge": [
+   749,
+   1496
+  ],
+  "cls": "witch",
+  "box": [
+   733,
+   1496,
+   128,
+   190
+  ],
+  "score": 21656180,
+  "runner": "building_xbow",
+  "margin": 0.561
+ },
+ {
+  "name": "A_k0075.jpg",
+  "team": "red",
+  "badge": [
+   868,
+   1185
+  ],
+  "cls": "black_knight",
+  "box": [
+   856,
+   1161,
+   110,
+   216
+  ],
+  "score": 21280708,
+  "runner": "firecracker_dl",
+  "margin": 0.26
+ },
+ {
+  "name": "A_k0075.jpg",
+  "team": "red",
+  "badge": [
+   866,
+   1255
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   860,
+   1239,
+   100,
+   108
+  ],
+  "score": 15960860,
+  "runner": "giant",
+  "margin": 0.253
+ },
+ {
+  "name": "A_k0084.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1246,
+   156,
+   250
+  ],
+  "score": 57937408,
+  "runner": "building_xbow",
+  "margin": 0.705
+ },
+ {
+  "name": "A_k0084.jpg",
+  "team": "red",
+  "badge": [
+   846,
+   1189
+  ],
+  "cls": "giant",
+  "box": [
+   820,
+   1169,
+   96,
+   180
+  ],
+  "score": 15936928,
+  "runner": "bats",
+  "margin": 0.029
+ },
+ {
+  "name": "A_k0084.jpg",
+  "team": "blue",
+  "badge": [
+   812,
+   1249
+  ],
+  "cls": "snowman",
+  "box": [
+   806,
+   1281,
+   108,
+   122
+  ],
+  "score": 12403700,
+  "runner": "ice_spirits",
+  "margin": 0.168
+ },
+ {
+  "name": "A_k0084.jpg",
+  "team": "red",
+  "badge": [
+   780,
+   1230
+  ],
+  "cls": "bats",
+  "box": [
+   832,
+   1236,
+   82,
+   54
+  ],
+  "score": 6922719,
+  "runner": "firecracker_dl",
+  "margin": 0.032
+ },
+ {
+  "name": "A_k0084.jpg",
+  "team": "red",
+  "badge": [
+   966,
+   1242
+  ],
+  "cls": "bats",
+  "box": [
+   876,
+   1232,
+   108,
+   66
+  ],
+  "score": 4284970,
+  "runner": "firecracker_dl",
+  "margin": 0.784
+ },
+ {
+  "name": "A_k0095.jpg",
+  "team": "red",
+  "badge": [
+   702,
+   1214
+  ],
+  "cls": "black_knight",
+  "box": [
+   698,
+   1208,
+   114,
+   186
+  ],
+  "score": 56990728,
+  "runner": "dark_witch",
+  "margin": 0.391
+ },
+ {
+  "name": "A_k0095.jpg",
+  "team": "red",
+  "badge": [
+   927,
+   1191
+  ],
+  "cls": "balloon",
+  "box": [
+   899,
+   1201,
+   164,
+   152
+  ],
+  "score": 51851656,
+  "runner": "black_knight",
+  "margin": 0.863
+ },
+ {
+  "name": "A_k0095.jpg",
+  "team": "blue",
+  "badge": [
+   732,
+   1460
+  ],
+  "cls": "witch",
+  "box": [
+   726,
+   1466,
+   122,
+   176
+  ],
+  "score": 43946912,
+  "runner": "building_inferno_tower",
+  "margin": 0.666
+ },
+ {
+  "name": "A_k0105.jpg",
+  "team": "blue",
+  "badge": [
+   898,
+   768
+  ],
+  "cls": "snowman",
+  "box": [
+   892,
+   794,
+   122,
+   140
+  ],
+  "score": 36293788,
+  "runner": "ice_spirits",
+  "margin": 0.517
+ },
+ {
+  "name": "A_k0105.jpg",
+  "team": "red",
+  "badge": [
+   765,
+   628
+  ],
+  "cls": "giant",
+  "box": [
+   781,
+   670,
+   198,
+   188
+  ],
+  "score": 31176864,
+  "runner": "black_knight",
+  "margin": 0.412
+ },
+ {
+  "name": "A_k0105.jpg",
+  "team": "red",
+  "badge": [
+   853,
+   757
+  ],
+  "cls": "black_knight",
+  "box": [
+   769,
+   775,
+   162,
+   178
+  ],
+  "score": 20424956,
+  "runner": "dark_witch",
+  "margin": 0.253
+ },
+ {
+  "name": "A_k0105.jpg",
+  "team": "red",
+  "badge": [
+   1029,
+   921
+  ],
+  "cls": "black_knight",
+  "box": [
+   987,
+   913,
+   106,
+   154
+  ],
+  "score": 9721474,
+  "runner": "electro_wizard",
+  "margin": 0.138
+ },
+ {
+  "name": "A_k0105.jpg",
+  "team": "red",
+  "badge": [
+   406,
+   993
+  ],
+  "cls": "bats",
+  "box": [
+   398,
+   995,
+   52,
+   54
+  ],
+  "score": 4303607,
+  "runner": "firecracker_dl",
+  "margin": 1.196
+ },
+ {
+  "name": "A_k0110.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1278
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1296,
+   156,
+   250
+  ],
+  "score": 56719016,
+  "runner": "witch",
+  "margin": 0.703
+ },
+ {
+  "name": "A_k0110.jpg",
+  "team": "red",
+  "badge": [
+   899,
+   944
+  ],
+  "cls": "black_knight",
+  "box": [
+   825,
+   976,
+   144,
+   236
+  ],
+  "score": 30002632,
+  "runner": "dark_witch",
+  "margin": 0.12
+ },
+ {
+  "name": "A_k0110.jpg",
+  "team": "red",
+  "badge": [
+   819,
+   1146
+  ],
+  "cls": "giant",
+  "box": [
+   701,
+   1136,
+   192,
+   192
+  ],
+  "score": 22861672,
+  "runner": "electro_wizard",
+  "margin": 0.151
+ },
+ {
+  "name": "A_k0110.jpg",
+  "team": "red",
+  "badge": [
+   703,
+   1198
+  ],
+  "cls": "giant",
+  "box": [
+   697,
+   1174,
+   164,
+   206
+  ],
+  "score": 20845448,
+  "runner": "bats",
+  "margin": 0.153
+ },
+ {
+  "name": "A_k0110.jpg",
+  "team": "red",
+  "badge": [
+   973,
+   999
+  ],
+  "cls": "black_knight",
+  "box": [
+   863,
+   975,
+   144,
+   236
+  ],
+  "score": 19002788,
+  "runner": "dark_witch",
+  "margin": 0.347
+ },
+ {
+  "name": "A_k0110.jpg",
+  "team": "red",
+  "badge": [
+   1041,
+   789
+  ],
+  "cls": "balloon",
+  "box": [
+   983,
+   773,
+   154,
+   144
+  ],
+  "score": 13606696,
+  "runner": "bats",
+  "margin": 0.969
+ },
+ {
+  "name": "A_k0110.jpg",
+  "team": "red",
+  "badge": [
+   971,
+   1145
+  ],
+  "cls": "bats",
+  "box": [
+   979,
+   1153,
+   108,
+   66
+  ],
+  "score": 11404718,
+  "runner": "electro_wizard",
+  "margin": 0.38
+ },
+ {
+  "name": "A_k0115.jpg",
+  "team": "red",
+  "badge": [
+   797,
+   1161
+  ],
+  "cls": "giant",
+  "box": [
+   759,
+   1165,
+   198,
+   188
+  ],
+  "score": 60060912,
+  "runner": "dark_witch",
+  "margin": 0.432
+ },
+ {
+  "name": "A_k0115.jpg",
+  "team": "blue",
+  "badge": [
+   717,
+   1459
+  ],
+  "cls": "witch",
+  "box": [
+   709,
+   1451,
+   130,
+   190
+  ],
+  "score": 40854896,
+  "runner": "golemite",
+  "margin": 0.46
+ },
+ {
+  "name": "A_k0115.jpg",
+  "team": "red",
+  "badge": [
+   966,
+   1049
+  ],
+  "cls": "giant",
+  "box": [
+   886,
+   1081,
+   170,
+   186
+  ],
+  "score": 20138552,
+  "runner": "firecracker_dl",
+  "margin": 0.156
+ },
+ {
+  "name": "A_k0115.jpg",
+  "team": "red",
+  "badge": [
+   965,
+   954
+  ],
+  "cls": "giant",
+  "box": [
+   835,
+   1034,
+   196,
+   250
+  ],
+  "score": 17406320,
+  "runner": "dark_witch",
+  "margin": 0.153
+ },
+ {
+  "name": "A_k0118.jpg",
+  "team": "red",
+  "badge": [
+   893,
+   1117
+  ],
+  "cls": "black_knight",
+  "box": [
+   937,
+   1093,
+   108,
+   216
+  ],
+  "score": 47585412,
+  "runner": "dark_witch",
+  "margin": 0.468
+ },
+ {
+  "name": "A_k0118.jpg",
+  "team": "red",
+  "badge": [
+   812,
+   1326
+  ],
+  "cls": "giant",
+  "box": [
+   774,
+   1350,
+   198,
+   188
+  ],
+  "score": 39244560,
+  "runner": "balloon",
+  "margin": 0.378
+ },
+ {
+  "name": "A_k0124.jpg",
+  "team": "red",
+  "badge": [
+   802,
+   446
+  ],
+  "cls": "giant",
+  "box": [
+   708,
+   452,
+   198,
+   188
+  ],
+  "score": 64779120,
+  "runner": "black_knight",
+  "margin": 0.455
+ },
+ {
+  "name": "A_k0124.jpg",
+  "team": "red",
+  "badge": [
+   863,
+   758
+  ],
+  "cls": "black_knight",
+  "box": [
+   815,
+   782,
+   120,
+   198
+  ],
+  "score": 21189108,
+  "runner": "dark_witch",
+  "margin": 0.108
+ },
+ {
+  "name": "A_k0124.jpg",
+  "team": "red",
+  "badge": [
+   872,
+   882
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   834,
+   858,
+   88,
+   126
+  ],
+  "score": 11892138,
+  "runner": "bats",
+  "margin": 0.138
+ },
+ {
+  "name": "A_k0124.jpg",
+  "team": "red",
+  "badge": [
+   819,
+   915
+  ],
+  "cls": "bats",
+  "box": [
+   845,
+   893,
+   82,
+   54
+  ],
+  "score": 8278602,
+  "runner": "electro_wizard",
+  "margin": 0.408
+ },
+ {
+  "name": "A_k0124.jpg",
+  "team": "red",
+  "badge": [
+   303,
+   1402
+  ],
+  "cls": "bats",
+  "box": [
+   251,
+   1482,
+   78,
+   84
+  ],
+  "score": 7180054,
+  "runner": "black_knight",
+  "margin": 0.038
+ },
+ {
+  "name": "A_k0124.jpg",
+  "team": "red",
+  "badge": [
+   814,
+   1024
+  ],
+  "cls": "bats",
+  "box": [
+   792,
+   1028,
+   86,
+   50
+  ],
+  "score": 5758414,
+  "runner": "firecracker_dl",
+  "margin": 0.73
+ },
+ {
+  "name": "A_k0155.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1246,
+   156,
+   250
+  ],
+  "score": 56111240,
+  "runner": "building_xbow",
+  "margin": 0.68
+ },
+ {
+  "name": "A_k0155.jpg",
+  "team": "red",
+  "badge": [
+   731,
+   344
+  ],
+  "cls": "giant",
+  "box": [
+   657,
+   362,
+   168,
+   174
+  ],
+  "score": 13304176,
+  "runner": "firecracker_dl",
+  "margin": 0.043
+ },
+ {
+  "name": "A_k0162.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1246,
+   156,
+   250
+  ],
+  "score": 69008664,
+  "runner": "witch",
+  "margin": 0.794
+ },
+ {
+  "name": "A_k0162.jpg",
+  "team": "red",
+  "badge": [
+   645,
+   1202
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   695,
+   1200,
+   102,
+   132
+  ],
+  "score": 28153440,
+  "runner": "dark_witch",
+  "margin": 0.15
+ },
+ {
+  "name": "A_k0162.jpg",
+  "team": "red",
+  "badge": [
+   868,
+   852
+  ],
+  "cls": "dark_witch",
+  "box": [
+   828,
+   848,
+   92,
+   206
+  ],
+  "score": 20717224,
+  "runner": "black_knight",
+  "margin": 0.073
+ },
+ {
+  "name": "A_k0162.jpg",
+  "team": "red",
+  "badge": [
+   785,
+   925
+  ],
+  "cls": "black_knight",
+  "box": [
+   833,
+   903,
+   100,
+   164
+  ],
+  "score": 18608812,
+  "runner": "electro_wizard",
+  "margin": 0.221
+ },
+ {
+  "name": "A_k0162.jpg",
+  "team": "red",
+  "badge": [
+   961,
+   923
+  ],
+  "cls": "bats",
+  "box": [
+   869,
+   929,
+   108,
+   66
+  ],
+  "score": 4547554,
+  "runner": "electro_wizard",
+  "margin": 0.233
+ },
+ {
+  "name": "A_k0165.jpg",
+  "team": "red",
+  "badge": [
+   879,
+   827
+  ],
+  "cls": "black_knight",
+  "box": [
+   831,
+   815,
+   128,
+   210
+  ],
+  "score": 58172976,
+  "runner": "dark_witch",
+  "margin": 0.126
+ },
+ {
+  "name": "A_k0165.jpg",
+  "team": "blue",
+  "badge": [
+   898,
+   965
+  ],
+  "cls": "snowman",
+  "box": [
+   904,
+   989,
+   116,
+   132
+  ],
+  "score": 31492924,
+  "runner": "golemite",
+  "margin": 0.398
+ },
+ {
+  "name": "A_k0165.jpg",
+  "team": "blue",
+  "badge": [
+   832,
+   1332
+  ],
+  "cls": "witch",
+  "box": [
+   820,
+   1322,
+   100,
+   204
+  ],
+  "score": 25225824,
+  "runner": "building_xbow",
+  "margin": 0.614
+ },
+ {
+  "name": "A_k0168.jpg",
+  "team": "blue",
+  "badge": [
+   835,
+   1182
+  ],
+  "cls": "witch",
+  "box": [
+   833,
+   1162,
+   128,
+   204
+  ],
+  "score": 28232948,
+  "runner": "building_inferno_tower",
+  "margin": 0.404
+ },
+ {
+  "name": "A_k0168.jpg",
+  "team": "red",
+  "badge": [
+   864,
+   1057
+  ],
+  "cls": "dark_witch",
+  "box": [
+   810,
+   1137,
+   116,
+   264
+  ],
+  "score": 27298240,
+  "runner": "black_knight",
+  "margin": 0.486
+ },
+ {
+  "name": "A_k0173.jpg",
+  "team": "blue",
+  "badge": [
+   618,
+   1178
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   604,
+   1196,
+   156,
+   250
+  ],
+  "score": 53398000,
+  "runner": "witch",
+  "margin": 0.684
+ },
+ {
+  "name": "A_k0173.jpg",
+  "team": "red",
+  "badge": [
+   879,
+   1044
+  ],
+  "cls": "giant",
+  "box": [
+   751,
+   1114,
+   178,
+   178
+  ],
+  "score": 35875248,
+  "runner": "firecracker_dl",
+  "margin": 0.25
+ },
+ {
+  "name": "A_k0173.jpg",
+  "team": "red",
+  "badge": [
+   869,
+   872
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   847,
+   912,
+   100,
+   136
+  ],
+  "score": 15626764,
+  "runner": "firecracker_dl",
+  "margin": 0.059
+ },
+ {
+  "name": "A_k0185.jpg",
+  "team": "red",
+  "badge": [
+   861,
+   690
+  ],
+  "cls": "dark_witch",
+  "box": [
+   829,
+   680,
+   96,
+   218
+  ],
+  "score": 9739614,
+  "runner": "black_knight",
+  "margin": 0.009
+ },
+ {
+  "name": "A_k0185.jpg",
+  "team": "red",
+  "badge": [
+   893,
+   877
+  ],
+  "cls": "bats",
+  "box": [
+   889,
+   853,
+   40,
+   84
+  ],
+  "score": 2547498,
+  "runner": "firecracker_dl",
+  "margin": 1.647
+ },
+ {
+  "name": "A_k0185.jpg",
+  "team": "red",
+  "badge": [
+   795,
+   929
+  ],
+  "cls": "bats",
+  "box": [
+   783,
+   933,
+   52,
+   54
+  ],
+  "score": 2091127,
+  "runner": "firecracker_dl",
+  "margin": 1.846
+ },
+ {
+  "name": "A_k0189.jpg",
+  "team": "red",
+  "badge": [
+   843,
+   671
+  ],
+  "cls": "black_knight",
+  "box": [
+   819,
+   735,
+   218,
+   198
+  ],
+  "score": 45528416,
+  "runner": "dark_witch",
+  "margin": 0.347
+ },
+ {
+  "name": "A_k0189.jpg",
+  "team": "blue",
+  "badge": [
+   836,
+   1149
+  ],
+  "cls": "witch",
+  "box": [
+   820,
+   1149,
+   128,
+   190
+  ],
+  "score": 30961308,
+  "runner": "building_inferno_tower",
+  "margin": 0.59
+ },
+ {
+  "name": "A_k0189.jpg",
+  "team": "blue",
+  "badge": [
+   868,
+   816
+  ],
+  "cls": "building_xbow",
+  "box": [
+   818,
+   792,
+   142,
+   130
+  ],
+  "score": 24222928,
+  "runner": "building_inferno_tower",
+  "margin": 0.327
+ },
+ {
+  "name": "A_k0189.jpg",
+  "team": "red",
+  "badge": [
+   883,
+   973
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   931,
+   1047,
+   108,
+   100
+  ],
+  "score": 17383196,
+  "runner": "giant",
+  "margin": 0.147
+ },
+ {
+  "name": "A_k0189.jpg",
+  "team": "red",
+  "badge": [
+   1019,
+   465
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   993,
+   483,
+   92,
+   108
+  ],
+  "score": 15045542,
+  "runner": "bats",
+  "margin": 0.49
+ },
+ {
+  "name": "A_k0192.jpg",
+  "team": "red",
+  "badge": [
+   837,
+   905
+  ],
+  "cls": "giant",
+  "box": [
+   821,
+   977,
+   216,
+   216
+  ],
+  "score": 29447792,
+  "runner": "firecracker_dl",
+  "margin": 0.595
+ },
+ {
+  "name": "A_k0192.jpg",
+  "team": "red",
+  "badge": [
+   957,
+   729
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   941,
+   751,
+   86,
+   102
+  ],
+  "score": 20444614,
+  "runner": "giant",
+  "margin": 0.209
+ },
+ {
+  "name": "A_k0192.jpg",
+  "team": "blue",
+  "badge": [
+   846,
+   1067
+  ],
+  "cls": "elixir_golem",
+  "box": [
+   842,
+   1063,
+   184,
+   162
+  ],
+  "score": 11009160,
+  "runner": "building_xbow",
+  "margin": 0.121
+ },
+ {
+  "name": "A_k0202.jpg",
+  "team": "red",
+  "badge": [
+   831,
+   769
+  ],
+  "cls": "giant",
+  "box": [
+   813,
+   757,
+   216,
+   216
+  ],
+  "score": 66549648,
+  "runner": "balloon",
+  "margin": 0.386
+ },
+ {
+  "name": "A_k0202.jpg",
+  "team": "red",
+  "badge": [
+   892,
+   923
+  ],
+  "cls": "giant",
+  "box": [
+   820,
+   899,
+   176,
+   216
+  ],
+  "score": 48069008,
+  "runner": "dark_witch",
+  "margin": 0.319
+ },
+ {
+  "name": "A_k0205.jpg",
+  "team": "red",
+  "badge": [
+   724,
+   1083
+  ],
+  "cls": "balloon",
+  "box": [
+   716,
+   1101,
+   164,
+   152
+  ],
+  "score": 124706448,
+  "runner": "giant",
+  "margin": 0.001
+ },
+ {
+  "name": "A_k0205.jpg",
+  "team": "red",
+  "badge": [
+   897,
+   1021
+  ],
+  "cls": "giant",
+  "box": [
+   745,
+   1037,
+   228,
+   228
+  ],
+  "score": 92453184,
+  "runner": "balloon",
+  "margin": 0.133
+ },
+ {
+  "name": "A_k0205.jpg",
+  "team": "red",
+  "badge": [
+   951,
+   701
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   935,
+   723,
+   86,
+   102
+  ],
+  "score": 11350180,
+  "runner": "bats",
+  "margin": 0.331
+ },
+ {
+  "name": "A_k0211.jpg",
+  "team": "red",
+  "badge": [
+   759,
+   1364
+  ],
+  "cls": "balloon",
+  "box": [
+   731,
+   1376,
+   164,
+   152
+  ],
+  "score": 83995256,
+  "runner": "giant",
+  "margin": 0.212
+ },
+ {
+  "name": "A_k0211.jpg",
+  "team": "red",
+  "badge": [
+   732,
+   1528
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   794,
+   1504,
+   114,
+   92
+  ],
+  "score": 11644930,
+  "runner": "giant",
+  "margin": 0.275
+ },
+ {
+  "name": "A_k0211.jpg",
+  "team": "red",
+  "badge": [
+   580,
+   1560
+  ],
+  "cls": "dark_witch",
+  "box": [
+   508,
+   1628,
+   168,
+   238
+  ],
+  "score": 11540004,
+  "runner": "bats",
+  "margin": 0.371
+ },
+ {
+  "name": "A_k0211.jpg",
+  "team": "red",
+  "badge": [
+   693,
+   1577
+  ],
+  "cls": "bats",
+  "box": [
+   649,
+   1553,
+   74,
+   78
+  ],
+  "score": 6358154,
+  "runner": "firecracker_dl",
+  "margin": 0.334
+ },
+ {
+  "name": "A_k0221.jpg",
+  "team": "red",
+  "badge": [
+   1041,
+   789
+  ],
+  "cls": "balloon",
+  "box": [
+   971,
+   803,
+   174,
+   162
+  ],
+  "score": 14645628,
+  "runner": "bats",
+  "margin": 0.947
+ },
+ {
+  "name": "A_k0221.jpg",
+  "team": "red",
+  "badge": [
+   866,
+   773
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   852,
+   791,
+   90,
+   108
+  ],
+  "score": 8325602,
+  "runner": "bats",
+  "margin": 0.237
+ },
+ {
+  "name": "A_k0224.jpg",
+  "team": "red",
+  "badge": [
+   912,
+   1262
+  ],
+  "cls": "balloon",
+  "box": [
+   882,
+   1282,
+   164,
+   152
+  ],
+  "score": 72346200,
+  "runner": "giant",
+  "margin": 0.631
+ },
+ {
+  "name": "A_k0224.jpg",
+  "team": "blue",
+  "badge": [
+   619,
+   1278
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   605,
+   1296,
+   156,
+   250
+  ],
+  "score": 55988760,
+  "runner": "witch",
+  "margin": 0.801
+ },
+ {
+  "name": "A_k0224.jpg",
+  "team": "red",
+  "badge": [
+   903,
+   1107
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   863,
+   1125,
+   92,
+   108
+  ],
+  "score": 22747906,
+  "runner": "electro_wizard",
+  "margin": 0.45
+ },
+ {
+  "name": "A_k0229.jpg",
+  "team": "blue",
+  "badge": [
+   618,
+   1278
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   604,
+   1296,
+   156,
+   250
+  ],
+  "score": 67312224,
+  "runner": "witch",
+  "margin": 0.822
+ },
+ {
+  "name": "A_k0229.jpg",
+  "team": "red",
+  "badge": [
+   787,
+   1112
+  ],
+  "cls": "giant",
+  "box": [
+   685,
+   1088,
+   170,
+   186
+  ],
+  "score": 53587016,
+  "runner": "balloon",
+  "margin": 0.229
+ },
+ {
+  "name": "A_k0229.jpg",
+  "team": "red",
+  "badge": [
+   374,
+   1171
+  ],
+  "cls": "bats",
+  "box": [
+   382,
+   1151,
+   108,
+   66
+  ],
+  "score": 18561172,
+  "runner": "firecracker_dl",
+  "margin": 0.274
+ },
+ {
+  "name": "A_k0229.jpg",
+  "team": "red",
+  "badge": [
+   850,
+   638
+  ],
+  "cls": "bats",
+  "box": [
+   838,
+   672,
+   62,
+   84
+  ],
+  "score": 5516027,
+  "runner": "black_knight",
+  "margin": 0.467
+ },
+ {
+  "name": "A_k0229.jpg",
+  "team": "red",
+  "badge": [
+   891,
+   770
+  ],
+  "cls": "bats",
+  "box": [
+   879,
+   776,
+   52,
+   54
+  ],
+  "score": 5126020,
+  "runner": "electro_wizard",
+  "margin": 0.327
+ },
+ {
+  "name": "A_k0229.jpg",
+  "team": "red",
+  "badge": [
+   759,
+   827
+  ],
+  "cls": "bats",
+  "box": [
+   745,
+   827,
+   52,
+   54
+  ],
+  "score": 1920845,
+  "runner": "firecracker_dl",
+  "margin": 1.973
+ },
+ {
+  "name": "A_k0233.jpg",
+  "team": "blue",
+  "badge": [
+   907,
+   1141
+  ],
+  "cls": "snowman",
+  "box": [
+   875,
+   1159,
+   138,
+   158
+  ],
+  "score": 29424280,
+  "runner": "ice_spirits",
+  "margin": 0.47
+ },
+ {
+  "name": "A_k0233.jpg",
+  "team": "red",
+  "badge": [
+   820,
+   1251
+  ],
+  "cls": "giant",
+  "box": [
+   784,
+   1277,
+   222,
+   214
+  ],
+  "score": 28102000,
+  "runner": "firecracker_dl",
+  "margin": 0.448
+ },
+ {
+  "name": "A_k0233.jpg",
+  "team": "red",
+  "badge": [
+   865,
+   1082
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   915,
+   1144,
+   84,
+   108
+  ],
+  "score": 16951232,
+  "runner": "dark_witch",
+  "margin": 0.119
+ },
+ {
+  "name": "A_k0249.jpg",
+  "team": "red",
+  "badge": [
+   734,
+   374
+  ],
+  "cls": "dark_witch",
+  "box": [
+   704,
+   388,
+   96,
+   218
+  ],
+  "score": 19755992,
+  "runner": "black_knight",
+  "margin": 0.049
+ },
+ {
+  "name": "A_k0249.jpg",
+  "team": "red",
+  "badge": [
+   756,
+   507
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   704,
+   483,
+   94,
+   108
+  ],
+  "score": 16161376,
+  "runner": "bats",
+  "margin": 0.218
+ },
+ {
+  "name": "A_k0249.jpg",
+  "team": "red",
+  "badge": [
+   514,
+   578
+  ],
+  "cls": "bats",
+  "box": [
+   508,
+   570,
+   50,
+   54
+  ],
+  "score": 3803265,
+  "runner": "electro_wizard",
+  "margin": 1.078
+ },
+ {
+  "name": "A_k0253.jpg",
+  "team": "blue",
+  "badge": [
+   866,
+   913
+  ],
+  "cls": "witch",
+  "box": [
+   856,
+   903,
+   100,
+   204
+  ],
+  "score": 30257632,
+  "runner": "building_inferno_tower",
+  "margin": 0.148
+ },
+ {
+  "name": "A_k0253.jpg",
+  "team": "red",
+  "badge": [
+   834,
+   618
+  ],
+  "cls": "dark_witch",
+  "box": [
+   838,
+   616,
+   176,
+   152
+  ],
+  "score": 14447864,
+  "runner": "firecracker_dl",
+  "margin": 0.049
+ },
+ {
+  "name": "A_k0260.jpg",
+  "team": "blue",
+  "badge": [
+   992,
+   1278
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   978,
+   1296,
+   156,
+   250
+  ],
+  "score": 51559376,
+  "runner": "witch",
+  "margin": 0.872
+ },
+ {
+  "name": "A_k0260.jpg",
+  "team": "red",
+  "badge": [
+   831,
+   837
+  ],
+  "cls": "balloon",
+  "box": [
+   787,
+   863,
+   164,
+   152
+  ],
+  "score": 47617080,
+  "runner": "giant",
+  "margin": 0.275
+ },
+ {
+  "name": "A_k0269.jpg",
+  "team": "red",
+  "badge": [
+   816,
+   1025
+  ],
+  "cls": "giant",
+  "box": [
+   670,
+   1053,
+   216,
+   236
+  ],
+  "score": 69083328,
+  "runner": "firecracker_dl",
+  "margin": 0.395
+ },
+ {
+  "name": "A_k0269.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1246,
+   156,
+   250
+  ],
+  "score": 67087744,
+  "runner": "witch",
+  "margin": 0.776
+ },
+ {
+  "name": "A_k0269.jpg",
+  "team": "red",
+  "badge": [
+   415,
+   1082
+  ],
+  "cls": "black_knight",
+  "box": [
+   403,
+   1078,
+   144,
+   158
+  ],
+  "score": 15570356,
+  "runner": "bats",
+  "margin": 0.023
+ },
+ {
+  "name": "A_k0269.jpg",
+  "team": "red",
+  "badge": [
+   1033,
+   935
+  ],
+  "cls": "black_knight",
+  "box": [
+   983,
+   911,
+   114,
+   230
+  ],
+  "score": 14420864,
+  "runner": "dark_witch",
+  "margin": 0.416
+ },
+ {
+  "name": "A_k0269.jpg",
+  "team": "red",
+  "badge": [
+   828,
+   598
+  ],
+  "cls": "bats",
+  "box": [
+   824,
+   628,
+   62,
+   84
+  ],
+  "score": 12219166,
+  "runner": "electro_wizard",
+  "margin": 0.266
+ },
+ {
+  "name": "A_k0269.jpg",
+  "team": "red",
+  "badge": [
+   744,
+   739
+  ],
+  "cls": "bats",
+  "box": [
+   732,
+   741,
+   52,
+   54
+  ],
+  "score": 2100624,
+  "runner": "firecracker_dl",
+  "margin": 1.926
+ },
+ {
+  "name": "A_k0272.jpg",
+  "team": "blue",
+  "badge": [
+   234,
+   1077
+  ],
+  "cls": "elixir_golem",
+  "box": [
+   130,
+   1053,
+   130,
+   190
+  ],
+  "score": 44302840,
+  "runner": "golemite",
+  "margin": 0.243
+ },
+ {
+  "name": "A_k0272.jpg",
+  "team": "red",
+  "badge": [
+   775,
+   1098
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   797,
+   1124,
+   106,
+   108
+  ],
+  "score": 21835292,
+  "runner": "black_knight",
+  "margin": 0.002
+ },
+ {
+  "name": "A_k0272.jpg",
+  "team": "red",
+  "badge": [
+   620,
+   940
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   576,
+   954,
+   92,
+   110
+  ],
+  "score": 15144726,
+  "runner": "electro_wizard",
+  "margin": 0.317
+ },
+ {
+  "name": "A_k0272.jpg",
+  "team": "blue",
+  "badge": [
+   191,
+   1171
+  ],
+  "cls": "elixir_blob",
+  "box": [
+   158,
+   1207,
+   50,
+   50
+  ],
+  "score": 9493224,
+  "runner": "building_xbow",
+  "margin": 0.024
+ },
+ {
+  "name": "A_k0282.jpg",
+  "team": "red",
+  "badge": [
+   912,
+   1324
+  ],
+  "cls": "balloon",
+  "box": [
+   904,
+   1340,
+   154,
+   144
+  ],
+  "score": 34494672,
+  "runner": "giant",
+  "margin": 0.252
+ },
+ {
+  "name": "A_k0282.jpg",
+  "team": "blue",
+  "badge": [
+   634,
+   1389
+  ],
+  "cls": "witch",
+  "box": [
+   636,
+   1365,
+   104,
+   206
+  ],
+  "score": 25597132,
+  "runner": "building_xbow",
+  "margin": 0.585
+ },
+ {
+  "name": "A_k0282.jpg",
+  "team": "red",
+  "badge": [
+   900,
+   1131
+  ],
+  "cls": "dark_witch",
+  "box": [
+   796,
+   1179,
+   178,
+   218
+  ],
+  "score": 25397992,
+  "runner": "black_knight",
+  "margin": 0.186
+ },
+ {
+  "name": "A_k0282.jpg",
+  "team": "red",
+  "badge": [
+   976,
+   1205
+  ],
+  "cls": "black_knight",
+  "box": [
+   896,
+   1187,
+   106,
+   154
+  ],
+  "score": 17905396,
+  "runner": "electro_wizard",
+  "margin": 0.089
+ },
+ {
+  "name": "A_k0333.jpg",
+  "team": "red",
+  "badge": [
+   300,
+   600
+  ],
+  "cls": "giant",
+  "box": [
+   216,
+   598,
+   210,
+   204
+  ],
+  "score": 41439160,
+  "runner": "black_knight",
+  "margin": 0.564
+ },
+ {
+  "name": "A_k0333.jpg",
+  "team": "red",
+  "badge": [
+   921,
+   636
+  ],
+  "cls": "dark_witch",
+  "box": [
+   847,
+   710,
+   178,
+   218
+  ],
+  "score": 14254216,
+  "runner": "black_knight",
+  "margin": 0.443
+ },
+ {
+  "name": "A_k0336.jpg",
+  "team": "blue",
+  "badge": [
+   493,
+   1278
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   479,
+   1296,
+   156,
+   250
+  ],
+  "score": 85887392,
+  "runner": "building_xbow",
+  "margin": 0.797
+ },
+ {
+  "name": "A_k0336.jpg",
+  "team": "red",
+  "badge": [
+   262,
+   1003
+  ],
+  "cls": "giant",
+  "box": [
+   182,
+   1033,
+   186,
+   176
+  ],
+  "score": 16207588,
+  "runner": "dark_witch",
+  "margin": 0.325
+ },
+ {
+  "name": "A_k0336.jpg",
+  "team": "red",
+  "badge": [
+   923,
+   611
+  ],
+  "cls": "black_knight",
+  "box": [
+   905,
+   609,
+   100,
+   164
+  ],
+  "score": 13358472,
+  "runner": "firecracker_dl",
+  "margin": 0.267
+ },
+ {
+  "name": "A_k0336.jpg",
+  "team": "red",
+  "badge": [
+   428,
+   658
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   400,
+   658,
+   90,
+   84
+  ],
+  "score": 6122826,
+  "runner": "bats",
+  "margin": 0.376
+ },
+ {
+  "name": "A_k0339.jpg",
+  "team": "red",
+  "badge": [
+   949,
+   1084
+  ],
+  "cls": "balloon",
+  "box": [
+   921,
+   1098,
+   164,
+   152
+  ],
+  "score": 95308720,
+  "runner": "giant",
+  "margin": 0.461
+ },
+ {
+  "name": "A_k0339.jpg",
+  "team": "blue",
+  "badge": [
+   493,
+   1278
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   479,
+   1296,
+   156,
+   250
+  ],
+  "score": 67111536,
+  "runner": "building_xbow",
+  "margin": 0.655
+ },
+ {
+  "name": "A_k0339.jpg",
+  "team": "red",
+  "badge": [
+   779,
+   1102
+  ],
+  "cls": "giant",
+  "box": [
+   795,
+   1078,
+   154,
+   196
+  ],
+  "score": 34711312,
+  "runner": "firecracker_dl",
+  "margin": 0.298
+ },
+ {
+  "name": "A_k0339.jpg",
+  "team": "red",
+  "badge": [
+   269,
+   1088
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   271,
+   1106,
+   90,
+   108
+  ],
+  "score": 21257794,
+  "runner": "bats",
+  "margin": 0.665
+ },
+ {
+  "name": "A_k0356.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1246,
+   156,
+   250
+  ],
+  "score": 50522912,
+  "runner": "snowman",
+  "margin": 0.501
+ },
+ {
+  "name": "A_k0356.jpg",
+  "team": "red",
+  "badge": [
+   932,
+   921
+  ],
+  "cls": "balloon",
+  "box": [
+   872,
+   937,
+   164,
+   152
+  ],
+  "score": 44441108,
+  "runner": "black_knight",
+  "margin": 0.818
+ },
+ {
+  "name": "A_k0356.jpg",
+  "team": "red",
+  "badge": [
+   682,
+   1165
+  ],
+  "cls": "giant",
+  "box": [
+   630,
+   1141,
+   166,
+   182
+  ],
+  "score": 44435824,
+  "runner": "black_knight",
+  "margin": 0.42
+ },
+ {
+  "name": "A_k0356.jpg",
+  "team": "blue",
+  "badge": [
+   814,
+   1363
+  ],
+  "cls": "witch",
+  "box": [
+   810,
+   1357,
+   104,
+   182
+  ],
+  "score": 13927448,
+  "runner": "skeleton",
+  "margin": 0.806
+ },
+ {
+  "name": "A_k0360.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1246,
+   156,
+   250
+  ],
+  "score": 84004320,
+  "runner": "witch",
+  "margin": 0.831
+ },
+ {
+  "name": "A_k0360.jpg",
+  "team": "blue",
+  "badge": [
+   809,
+   631
+  ],
+  "cls": "snowman",
+  "box": [
+   795,
+   655,
+   124,
+   140
+  ],
+  "score": 54643328,
+  "runner": "building_xbow",
+  "margin": 0.55
+ },
+ {
+  "name": "A_k0360.jpg",
+  "team": "blue",
+  "badge": [
+   856,
+   1032
+  ],
+  "cls": "witch",
+  "box": [
+   842,
+   1032,
+   128,
+   190
+  ],
+  "score": 24992012,
+  "runner": "building_inferno_tower",
+  "margin": 0.639
+ },
+ {
+  "name": "A_k0363.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1246,
+   156,
+   250
+  ],
+  "score": 89192976,
+  "runner": "witch",
+  "margin": 0.812
+ },
+ {
+  "name": "A_k0363.jpg",
+  "team": "red",
+  "badge": [
+   809,
+   516
+  ],
+  "cls": "giant",
+  "box": [
+   837,
+   536,
+   186,
+   176
+  ],
+  "score": 40782496,
+  "runner": "firecracker_dl",
+  "margin": 0.196
+ },
+ {
+  "name": "A_k0363.jpg",
+  "team": "red",
+  "badge": [
+   755,
+   544
+  ],
+  "cls": "giant",
+  "box": [
+   787,
+   592,
+   124,
+   230
+  ],
+  "score": 40120512,
+  "runner": "firecracker_dl",
+  "margin": 0.143
+ },
+ {
+  "name": "A_k0363.jpg",
+  "team": "red",
+  "badge": [
+   771,
+   443
+  ],
+  "cls": "giant",
+  "box": [
+   765,
+   443,
+   216,
+   236
+  ],
+  "score": 39726400,
+  "runner": "firecracker_dl",
+  "margin": 0.457
+ },
+ {
+  "name": "A_k0366.jpg",
+  "team": "red",
+  "badge": [
+   835,
+   925
+  ],
+  "cls": "black_knight",
+  "box": [
+   839,
+   927,
+   130,
+   210
+  ],
+  "score": 59195232,
+  "runner": "giant",
+  "margin": 0.207
+ },
+ {
+  "name": "A_k0366.jpg",
+  "team": "red",
+  "badge": [
+   847,
+   504
+  ],
+  "cls": "giant",
+  "box": [
+   819,
+   502,
+   200,
+   238
+  ],
+  "score": 45639640,
+  "runner": "black_knight",
+  "margin": 0.267
+ },
+ {
+  "name": "A_k0366.jpg",
+  "team": "red",
+  "badge": [
+   790,
+   765
+  ],
+  "cls": "dark_witch",
+  "box": [
+   858,
+   845,
+   104,
+   234
+  ],
+  "score": 40067928,
+  "runner": "black_knight",
+  "margin": 0.326
+ },
+ {
+  "name": "A_k0366.jpg",
+  "team": "red",
+  "badge": [
+   756,
+   806
+  ],
+  "cls": "dark_witch",
+  "box": [
+   822,
+   864,
+   110,
+   248
+  ],
+  "score": 29616364,
+  "runner": "black_knight",
+  "margin": 0.185
+ },
+ {
+  "name": "A_k0366.jpg",
+  "team": "red",
+  "badge": [
+   757,
+   642
+  ],
+  "cls": "black_knight",
+  "box": [
+   803,
+   618,
+   112,
+   186
+  ],
+  "score": 14511544,
+  "runner": "bats",
+  "margin": 0.121
+ },
+ {
+  "name": "A_k0366.jpg",
+  "team": "red",
+  "badge": [
+   730,
+   745
+  ],
+  "cls": "bats",
+  "box": [
+   794,
+   739,
+   96,
+   58
+  ],
+  "score": 3933542,
+  "runner": "firecracker_dl",
+  "margin": 0.361
+ },
+ {
+  "name": "A_k0366.jpg",
+  "team": "red",
+  "badge": [
+   696,
+   816
+  ],
+  "cls": "bats",
+  "box": [
+   682,
+   802,
+   108,
+   66
+  ],
+  "score": 2693024,
+  "runner": "firecracker_dl",
+  "margin": 1.378
+ },
+ {
+  "name": "A_k0369.jpg",
+  "team": "blue",
+  "badge": [
+   574,
+   1298
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   604,
+   1296,
+   156,
+   250
+  ],
+  "score": 80782432,
+  "runner": "building_xbow",
+  "margin": 0.615
+ },
+ {
+  "name": "A_k0369.jpg",
+  "team": "red",
+  "badge": [
+   802,
+   1130
+  ],
+  "cls": "giant",
+  "box": [
+   780,
+   1106,
+   186,
+   176
+  ],
+  "score": 41054456,
+  "runner": "black_knight",
+  "margin": 0.44
+ },
+ {
+  "name": "A_k0369.jpg",
+  "team": "blue",
+  "badge": [
+   895,
+   1167
+  ],
+  "cls": "ice_spirits",
+  "box": [
+   939,
+   1217,
+   78,
+   80
+  ],
+  "score": 18943786,
+  "runner": "snowman",
+  "margin": 0.134
+ },
+ {
+  "name": "A_k0369.jpg",
+  "team": "red",
+  "badge": [
+   955,
+   1101
+  ],
+  "cls": "black_knight",
+  "box": [
+   827,
+   1105,
+   180,
+   156
+  ],
+  "score": 15600400,
+  "runner": "giant",
+  "margin": 0.061
+ },
+ {
+  "name": "A_k0379.jpg",
+  "team": "blue",
+  "badge": [
+   618,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   604,
+   1246,
+   156,
+   250
+  ],
+  "score": 74111360,
+  "runner": "witch",
+  "margin": 0.739
+ },
+ {
+  "name": "A_k0379.jpg",
+  "team": "red",
+  "badge": [
+   996,
+   883
+  ],
+  "cls": "balloon",
+  "box": [
+   934,
+   899,
+   164,
+   152
+  ],
+  "score": 57185464,
+  "runner": "giant",
+  "margin": 0.88
+ },
+ {
+  "name": "A_k0379.jpg",
+  "team": "red",
+  "badge": [
+   791,
+   1086
+  ],
+  "cls": "balloon",
+  "box": [
+   785,
+   1088,
+   156,
+   144
+  ],
+  "score": 54569608,
+  "runner": "giant",
+  "margin": 0.052
+ },
+ {
+  "name": "A_k0379.jpg",
+  "team": "red",
+  "badge": [
+   923,
+   1040
+  ],
+  "cls": "giant",
+  "box": [
+   787,
+   1050,
+   194,
+   212
+  ],
+  "score": 48202392,
+  "runner": "balloon",
+  "margin": 0.138
+ },
+ {
+  "name": "A_k0379.jpg",
+  "team": "blue",
+  "badge": [
+   831,
+   1260
+  ],
+  "cls": "witch",
+  "box": [
+   817,
+   1258,
+   128,
+   190
+  ],
+  "score": 25822592,
+  "runner": "building_inferno_tower",
+  "margin": 0.311
+ },
+ {
+  "name": "A_k0384.jpg",
+  "team": "blue",
+  "badge": [
+   617,
+   1231
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   603,
+   1251,
+   156,
+   250
+  ],
+  "score": 82443504,
+  "runner": "witch",
+  "margin": 0.8
+ },
+ {
+  "name": "A_k0384.jpg",
+  "team": "blue",
+  "badge": [
+   378,
+   1082
+  ],
+  "cls": "elixir_golem",
+  "box": [
+   268,
+   1162,
+   142,
+   184
+  ],
+  "score": 64376288,
+  "runner": "building_xbow",
+  "margin": 0.28
+ },
+ {
+  "name": "A_k0384.jpg",
+  "team": "red",
+  "badge": [
+   224,
+   930
+  ],
+  "cls": "giant",
+  "box": [
+   246,
+   1010,
+   198,
+   250
+  ],
+  "score": 42738608,
+  "runner": "firecracker_dl",
+  "margin": 0.403
+ },
+ {
+  "name": "A_k0387.jpg",
+  "team": "red",
+  "badge": [
+   236,
+   760
+  ],
+  "cls": "black_knight",
+  "box": [
+   214,
+   742,
+   134,
+   244
+  ],
+  "score": 43695264,
+  "runner": "dark_witch",
+  "margin": 0.004
+ },
+ {
+  "name": "A_k0387.jpg",
+  "team": "red",
+  "badge": [
+   226,
+   1201
+  ],
+  "cls": "dark_witch",
+  "box": [
+   238,
+   1177,
+   84,
+   190
+  ],
+  "score": 8346522,
+  "runner": "bats",
+  "margin": 0.165
+ },
+ {
+  "name": "A_k0404.jpg",
+  "team": "blue",
+  "badge": [
+   493,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   479,
+   1246,
+   156,
+   250
+  ],
+  "score": 66731648,
+  "runner": "witch",
+  "margin": 0.635
+ },
+ {
+  "name": "A_k0404.jpg",
+  "team": "red",
+  "badge": [
+   224,
+   988
+  ],
+  "cls": "giant",
+  "box": [
+   132,
+   1000,
+   198,
+   188
+  ],
+  "score": 37042344,
+  "runner": "black_knight",
+  "margin": 0.498
+ },
+ {
+  "name": "A_k0404.jpg",
+  "team": "red",
+  "badge": [
+   340,
+   1051
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   244,
+   1037,
+   114,
+   108
+  ],
+  "score": 7841762,
+  "runner": "bats",
+  "margin": 0.465
+ },
+ {
+  "name": "A_k0407.jpg",
+  "team": "red",
+  "badge": [
+   239,
+   1068
+  ],
+  "cls": "balloon",
+  "box": [
+   268,
+   1044,
+   184,
+   170
+  ],
+  "score": 81552704,
+  "runner": "giant",
+  "margin": 0.119
+ },
+ {
+  "name": "A_k0407.jpg",
+  "team": "red",
+  "badge": [
+   331,
+   995
+  ],
+  "cls": "giant",
+  "box": [
+   265,
+   1075,
+   204,
+   226
+  ],
+  "score": 67340256,
+  "runner": "balloon",
+  "margin": 0.116
+ },
+ {
+  "name": "A_k0407.jpg",
+  "team": "blue",
+  "badge": [
+   493,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   479,
+   1246,
+   156,
+   250
+  ],
+  "score": 63337304,
+  "runner": "witch",
+  "margin": 0.703
+ },
+ {
+  "name": "A_k0419.jpg",
+  "team": "blue",
+  "badge": [
+   493,
+   1328
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   479,
+   1346,
+   156,
+   250
+  ],
+  "score": 46575928,
+  "runner": "witch",
+  "margin": 0.815
+ },
+ {
+  "name": "A_k0419.jpg",
+  "team": "red",
+  "badge": [
+   251,
+   1178
+  ],
+  "cls": "balloon",
+  "box": [
+   250,
+   1182,
+   164,
+   152
+  ],
+  "score": 41884224,
+  "runner": "giant",
+  "margin": 0.223
+ },
+ {
+  "name": "A_k0419.jpg",
+  "team": "blue",
+  "badge": [
+   440,
+   1114
+  ],
+  "cls": "snowman",
+  "box": [
+   460,
+   1132,
+   86,
+   140
+  ],
+  "score": 32421656,
+  "runner": "ice_spirits",
+  "margin": 0.555
+ },
+ {
+  "name": "A_k0419.jpg",
+  "team": "red",
+  "badge": [
+   231,
+   947
+  ],
+  "cls": "bats",
+  "box": [
+   220,
+   971,
+   62,
+   84
+  ],
+  "score": 10690716,
+  "runner": "electro_wizard",
+  "margin": 0.266
+ },
+ {
+  "name": "A_k0422.jpg",
+  "team": "blue",
+  "badge": [
+   493,
+   1328
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   479,
+   1346,
+   156,
+   250
+  ],
+  "score": 54020176,
+  "runner": "elixir_golem",
+  "margin": 0.484
+ },
+ {
+  "name": "A_k0422.jpg",
+  "team": "red",
+  "badge": [
+   380,
+   1281
+  ],
+  "cls": "giant",
+  "box": [
+   400,
+   1353,
+   202,
+   238
+  ],
+  "score": 34383320,
+  "runner": "balloon",
+  "margin": 0.771
+ },
+ {
+  "name": "A_k0422.jpg",
+  "team": "red",
+  "badge": [
+   213,
+   1333
+  ],
+  "cls": "giant",
+  "box": [
+   160,
+   1345,
+   178,
+   178
+  ],
+  "score": 20192256,
+  "runner": "black_knight",
+  "margin": 0.048
+ },
+ {
+  "name": "A_k0422.jpg",
+  "team": "red",
+  "badge": [
+   185,
+   1425
+  ],
+  "cls": "black_knight",
+  "box": [
+   196,
+   1403,
+   112,
+   152
+  ],
+  "score": 19789116,
+  "runner": "electro_wizard",
+  "margin": 0.194
+ },
+ {
+  "name": "A_k0431.jpg",
+  "team": "blue",
+  "badge": [
+   248,
+   1237
+  ],
+  "cls": "witch",
+  "box": [
+   238,
+   1237,
+   122,
+   178
+  ],
+  "score": 20839708,
+  "runner": "building_xbow",
+  "margin": 0.599
+ },
+ {
+  "name": "A_k0431.jpg",
+  "team": "red",
+  "badge": [
+   529,
+   252
+  ],
+  "cls": "black_knight",
+  "box": [
+   501,
+   264,
+   100,
+   146
+  ],
+  "score": 11086768,
+  "runner": "electro_wizard",
+  "margin": 0.135
+ },
+ {
+  "name": "A_k0431.jpg",
+  "team": "blue",
+  "badge": [
+   318,
+   1340
+  ],
+  "cls": "witch",
+  "box": [
+   252,
+   1320,
+   106,
+   108
+  ],
+  "score": 9675168,
+  "runner": "building_xbow",
+  "margin": 0.274
+ },
+ {
+  "name": "A_k0431.jpg",
+  "team": "red",
+  "badge": [
+   278,
+   851
+  ],
+  "cls": "bats",
+  "box": [
+   232,
+   907,
+   74,
+   106
+  ],
+  "score": 8076901,
+  "runner": "electro_wizard",
+  "margin": 0.071
+ },
+ {
+  "name": "A_k0431.jpg",
+  "team": "blue",
+  "badge": [
+   273,
+   1384
+  ],
+  "cls": "skeleton",
+  "box": [
+   285,
+   1360,
+   70,
+   74
+  ],
+  "score": 5779765,
+  "runner": "ice_spirits",
+  "margin": 0.093
+ },
+ {
+  "name": "A_k0434.jpg",
+  "team": "red",
+  "badge": [
+   253,
+   882
+  ],
+  "cls": "black_knight",
+  "box": [
+   220,
+   884,
+   128,
+   184
+  ],
+  "score": 33973632,
+  "runner": "giant",
+  "margin": 0.186
+ },
+ {
+  "name": "A_k0434.jpg",
+  "team": "red",
+  "badge": [
+   178,
+   935
+  ],
+  "cls": "black_knight",
+  "box": [
+   192,
+   911,
+   142,
+   122
+  ],
+  "score": 27939152,
+  "runner": "dark_witch",
+  "margin": 0.201
+ },
+ {
+  "name": "A_k0440.jpg",
+  "team": "red",
+  "badge": [
+   282,
+   702
+  ],
+  "cls": "giant",
+  "box": [
+   196,
+   700,
+   210,
+   198
+  ],
+  "score": 40220216,
+  "runner": "dark_witch",
+  "margin": 0.56
+ },
+ {
+  "name": "A_k0440.jpg",
+  "team": "red",
+  "badge": [
+   971,
+   943
+  ],
+  "cls": "balloon",
+  "box": [
+   909,
+   959,
+   164,
+   152
+  ],
+  "score": 35206256,
+  "runner": "black_knight",
+  "margin": 0.792
+ },
+ {
+  "name": "A_k0440.jpg",
+  "team": "red",
+  "badge": [
+   350,
+   864
+  ],
+  "cls": "black_knight",
+  "box": [
+   226,
+   844,
+   172,
+   156
+  ],
+  "score": 18184336,
+  "runner": "bats",
+  "margin": 0.838
+ },
+ {
+  "name": "A_k0440.jpg",
+  "team": "red",
+  "badge": [
+   336,
+   521
+  ],
+  "cls": "dark_witch",
+  "box": [
+   304,
+   515,
+   90,
+   204
+  ],
+  "score": 8697358,
+  "runner": "bats",
+  "margin": 0.26
+ },
+ {
+  "name": "A_k0440.jpg",
+  "team": "red",
+  "badge": [
+   724,
+   929
+  ],
+  "cls": "bats",
+  "box": [
+   716,
+   931,
+   46,
+   48
+  ],
+  "score": 1022556,
+  "runner": "firecracker_dl",
+  "margin": 2.582
+ },
+ {
+  "name": "A_k0444.jpg",
+  "team": "blue",
+  "badge": [
+   493,
+   1278
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   479,
+   1296,
+   156,
+   250
+  ],
+  "score": 57870416,
+  "runner": "witch",
+  "margin": 0.685
+ },
+ {
+  "name": "A_k0444.jpg",
+  "team": "blue",
+  "badge": [
+   257,
+   1147
+  ],
+  "cls": "snowman",
+  "box": [
+   248,
+   1171,
+   122,
+   140
+  ],
+  "score": 31253620,
+  "runner": "ice_spirits",
+  "margin": 0.493
+ },
+ {
+  "name": "A_k0444.jpg",
+  "team": "red",
+  "badge": [
+   392,
+   1187
+  ],
+  "cls": "giant",
+  "box": [
+   386,
+   1189,
+   118,
+   174
+  ],
+  "score": 25114564,
+  "runner": "bats",
+  "margin": 0.464
+ },
+ {
+  "name": "A_k0444.jpg",
+  "team": "red",
+  "badge": [
+   191,
+   1160
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   212,
+   1142,
+   92,
+   102
+  ],
+  "score": 12651210,
+  "runner": "bats",
+  "margin": 0.244
+ },
+ {
+  "name": "A_k0444.jpg",
+  "team": "red",
+  "badge": [
+   185,
+   1402
+  ],
+  "cls": "bats",
+  "box": [
+   252,
+   1482,
+   74,
+   104
+  ],
+  "score": 6261968,
+  "runner": "firecracker_dl",
+  "margin": 0.907
+ },
+ {
+  "name": "A_k0448.jpg",
+  "team": "red",
+  "badge": [
+   109,
+   805
+  ],
+  "cls": "balloon",
+  "box": [
+   48,
+   821,
+   164,
+   152
+  ],
+  "score": 78143104,
+  "runner": "giant",
+  "margin": 0.804
+ },
+ {
+  "name": "A_k0448.jpg",
+  "team": "blue",
+  "badge": [
+   493,
+   1278
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   479,
+   1296,
+   156,
+   250
+  ],
+  "score": 70754536,
+  "runner": "witch",
+  "margin": 0.718
+ },
+ {
+  "name": "A_k0448.jpg",
+  "team": "red",
+  "badge": [
+   240,
+   1076
+  ],
+  "cls": "giant",
+  "box": [
+   268,
+   1116,
+   170,
+   186
+  ],
+  "score": 39556104,
+  "runner": "firecracker_dl",
+  "margin": 0.503
+ },
+ {
+  "name": "A_k0448.jpg",
+  "team": "red",
+  "badge": [
+   463,
+   688
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   405,
+   692,
+   94,
+   98
+  ],
+  "score": 11007682,
+  "runner": "bats",
+  "margin": 0.185
+ },
+ {
+  "name": "A_k0452.jpg",
+  "team": "red",
+  "badge": [
+   286,
+   1299
+  ],
+  "cls": "balloon",
+  "box": [
+   166,
+   1279,
+   164,
+   152
+  ],
+  "score": 51935944,
+  "runner": "black_knight",
+  "margin": 0.593
+ },
+ {
+  "name": "A_k0452.jpg",
+  "team": "red",
+  "badge": [
+   918,
+   1076
+  ],
+  "cls": "black_knight",
+  "box": [
+   862,
+   1086,
+   128,
+   184
+  ],
+  "score": 48923736,
+  "runner": "dark_witch",
+  "margin": 0.261
+ },
+ {
+  "name": "A_k0452.jpg",
+  "team": "blue",
+  "badge": [
+   451,
+   1423
+  ],
+  "cls": "witch",
+  "box": [
+   451,
+   1413,
+   92,
+   182
+  ],
+  "score": 29526276,
+  "runner": "building_inferno_tower",
+  "margin": 0.844
+ },
+ {
+  "name": "A_k0452.jpg",
+  "team": "blue",
+  "badge": [
+   264,
+   1343
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   180,
+   1369,
+   148,
+   236
+  ],
+  "score": 24156088,
+  "runner": "witch",
+  "margin": 0.297
+ },
+ {
+  "name": "A_k0452.jpg",
+  "team": "red",
+  "badge": [
+   352,
+   1300
+  ],
+  "cls": "bats",
+  "box": [
+   290,
+   1320,
+   46,
+   84
+  ],
+  "score": 3916012,
+  "runner": "firecracker_dl",
+  "margin": 0.312
+ },
+ {
+  "name": "A_k0511.jpg",
+  "team": "red",
+  "badge": [
+   834,
+   976
+  ],
+  "cls": "dark_witch",
+  "box": [
+   822,
+   1016,
+   116,
+   264
+  ],
+  "score": 36393920,
+  "runner": "giant",
+  "margin": 0.117
+ },
+ {
+  "name": "A_k0511.jpg",
+  "team": "blue",
+  "badge": [
+   796,
+   1184
+  ],
+  "cls": "witch",
+  "box": [
+   784,
+   1190,
+   126,
+   182
+  ],
+  "score": 26615984,
+  "runner": "building_inferno_tower",
+  "margin": 0.153
+ },
+ {
+  "name": "A_k0511.jpg",
+  "team": "red",
+  "badge": [
+   866,
+   742
+  ],
+  "cls": "dark_witch",
+  "box": [
+   816,
+   726,
+   86,
+   196
+  ],
+  "score": 10790584,
+  "runner": "firecracker_dl",
+  "margin": 0.128
+ },
+ {
+  "name": "A_k0514.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1178
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1196,
+   156,
+   250
+  ],
+  "score": 66787664,
+  "runner": "building_xbow",
+  "margin": 0.742
+ },
+ {
+  "name": "A_k0514.jpg",
+  "team": "red",
+  "badge": [
+   994,
+   942
+  ],
+  "cls": "balloon",
+  "box": [
+   934,
+   958,
+   164,
+   152
+  ],
+  "score": 31898872,
+  "runner": "black_knight",
+  "margin": 0.932
+ },
+ {
+  "name": "A_k0514.jpg",
+  "team": "red",
+  "badge": [
+   879,
+   1133
+  ],
+  "cls": "black_knight",
+  "box": [
+   871,
+   1169,
+   206,
+   188
+  ],
+  "score": 14278752,
+  "runner": "bats",
+  "margin": 0.127
+ },
+ {
+  "name": "A_k0514.jpg",
+  "team": "red",
+  "badge": [
+   817,
+   1325
+  ],
+  "cls": "giant",
+  "box": [
+   761,
+   1325,
+   198,
+   192
+  ],
+  "score": 11902108,
+  "runner": "electro_wizard",
+  "margin": 0.267
+ },
+ {
+  "name": "A_k0523.jpg",
+  "team": "red",
+  "badge": [
+   930,
+   1064
+  ],
+  "cls": "giant",
+  "box": [
+   834,
+   1062,
+   210,
+   198
+  ],
+  "score": 79131488,
+  "runner": "black_knight",
+  "margin": 0.575
+ },
+ {
+  "name": "A_k0523.jpg",
+  "team": "red",
+  "badge": [
+   864,
+   718
+  ],
+  "cls": "black_knight",
+  "box": [
+   824,
+   774,
+   112,
+   186
+  ],
+  "score": 21754840,
+  "runner": "dark_witch",
+  "margin": 0.079
+ },
+ {
+  "name": "A_k0523.jpg",
+  "team": "red",
+  "badge": [
+   667,
+   974
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   653,
+   960,
+   80,
+   94
+  ],
+  "score": 11529364,
+  "runner": "bats",
+  "margin": 0.43
+ },
+ {
+  "name": "A_k0528.jpg",
+  "team": "blue",
+  "badge": [
+   814,
+   1335
+  ],
+  "cls": "witch",
+  "box": [
+   800,
+   1329,
+   122,
+   178
+  ],
+  "score": 31082596,
+  "runner": "building_xbow",
+  "margin": 0.804
+ },
+ {
+  "name": "A_k0528.jpg",
+  "team": "red",
+  "badge": [
+   929,
+   676
+  ],
+  "cls": "dark_witch",
+  "box": [
+   879,
+   748,
+   168,
+   206
+  ],
+  "score": 23427112,
+  "runner": "black_knight",
+  "margin": 0.234
+ },
+ {
+  "name": "A_k0528.jpg",
+  "team": "red",
+  "badge": [
+   901,
+   1051
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   965,
+   1093,
+   110,
+   124
+  ],
+  "score": 18398540,
+  "runner": "electro_wizard",
+  "margin": 0.329
+ },
+ {
+  "name": "A_k0528.jpg",
+  "team": "red",
+  "badge": [
+   785,
+   904
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   807,
+   948,
+   104,
+   122
+  ],
+  "score": 14329584,
+  "runner": "dark_witch",
+  "margin": 0.262
+ },
+ {
+  "name": "A_k0535.jpg",
+  "team": "blue",
+  "badge": [
+   930,
+   1082
+  ],
+  "cls": "snowman",
+  "box": [
+   914,
+   1112,
+   116,
+   132
+  ],
+  "score": 29061660,
+  "runner": "witch",
+  "margin": 0.265
+ },
+ {
+  "name": "A_k0535.jpg",
+  "team": "red",
+  "badge": [
+   920,
+   1200
+  ],
+  "cls": "black_knight",
+  "box": [
+   902,
+   1200,
+   114,
+   186
+  ],
+  "score": 28916576,
+  "runner": "dark_witch",
+  "margin": 0.009
+ },
+ {
+  "name": "A_k0540.jpg",
+  "team": "red",
+  "badge": [
+   922,
+   947
+  ],
+  "cls": "giant",
+  "box": [
+   832,
+   947,
+   210,
+   198
+  ],
+  "score": 37936600,
+  "runner": "dark_witch",
+  "margin": 0.404
+ },
+ {
+  "name": "A_k0540.jpg",
+  "team": "red",
+  "badge": [
+   338,
+   1154
+  ],
+  "cls": "bats",
+  "box": [
+   340,
+   1160,
+   108,
+   66
+  ],
+  "score": 9412994,
+  "runner": "electro_wizard",
+  "margin": 0.474
+ },
+ {
+  "name": "A_k0540.jpg",
+  "team": "red",
+  "badge": [
+   891,
+   785
+  ],
+  "cls": "bats",
+  "box": [
+   859,
+   793,
+   76,
+   50
+  ],
+  "score": 4714125,
+  "runner": "electro_wizard",
+  "margin": 0.43
+ },
+ {
+  "name": "A_k0540.jpg",
+  "team": "red",
+  "badge": [
+   852,
+   645
+  ],
+  "cls": "bats",
+  "box": [
+   824,
+   651,
+   66,
+   94
+  ],
+  "score": 3940308,
+  "runner": "dark_witch",
+  "margin": 0.192
+ },
+ {
+  "name": "A_k0540.jpg",
+  "team": "red",
+  "badge": [
+   761,
+   842
+  ],
+  "cls": "bats",
+  "box": [
+   757,
+   842,
+   46,
+   48
+  ],
+  "score": 2912868,
+  "runner": "giant",
+  "margin": 0.135
+ },
+ {
+  "name": "A_k0543.jpg",
+  "team": "blue",
+  "badge": [
+   618,
+   1278
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   604,
+   1296,
+   156,
+   250
+  ],
+  "score": 57574808,
+  "runner": "witch",
+  "margin": 0.726
+ },
+ {
+  "name": "A_k0543.jpg",
+  "team": "red",
+  "badge": [
+   222,
+   1068
+  ],
+  "cls": "black_knight",
+  "box": [
+   218,
+   1066,
+   112,
+   204
+  ],
+  "score": 33357956,
+  "runner": "dark_witch",
+  "margin": 0.513
+ },
+ {
+  "name": "A_k0543.jpg",
+  "team": "red",
+  "badge": [
+   755,
+   1224
+  ],
+  "cls": "giant",
+  "box": [
+   631,
+   1304,
+   190,
+   224
+  ],
+  "score": 30931000,
+  "runner": "dark_witch",
+  "margin": 0.509
+ },
+ {
+  "name": "A_k0543.jpg",
+  "team": "red",
+  "badge": [
+   691,
+   1207
+  ],
+  "cls": "giant",
+  "box": [
+   701,
+   1211,
+   154,
+   196
+  ],
+  "score": 24864240,
+  "runner": "dark_witch",
+  "margin": 0.202
+ },
+ {
+  "name": "A_k0543.jpg",
+  "team": "red",
+  "badge": [
+   838,
+   1270
+  ],
+  "cls": "giant",
+  "box": [
+   736,
+   1246,
+   166,
+   154
+  ],
+  "score": 16232792,
+  "runner": "firecracker_dl",
+  "margin": 0.434
+ },
+ {
+  "name": "A_k0549.jpg",
+  "team": "red",
+  "badge": [
+   959,
+   1026
+  ],
+  "cls": "balloon",
+  "box": [
+   937,
+   1052,
+   174,
+   162
+  ],
+  "score": 70005344,
+  "runner": "giant",
+  "margin": 0.33
+ },
+ {
+  "name": "A_k0549.jpg",
+  "team": "blue",
+  "badge": [
+   753,
+   1544
+  ],
+  "cls": "witch",
+  "box": [
+   739,
+   1544,
+   128,
+   190
+  ],
+  "score": 5547124,
+  "runner": "elixir_blob",
+  "margin": 0.378
+ },
+ {
+  "name": "A_k0549.jpg",
+  "team": "red",
+  "badge": [
+   857,
+   872
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   837,
+   940,
+   80,
+   94
+  ],
+  "score": 4828598,
+  "runner": "electro_wizard",
+  "margin": 0.254
+ },
+ {
+  "name": "A_k0554.jpg",
+  "team": "blue",
+  "badge": [
+   845,
+   1069
+  ],
+  "cls": "witch",
+  "box": [
+   829,
+   1071,
+   136,
+   200
+  ],
+  "score": 28796424,
+  "runner": "building_xbow",
+  "margin": 0.202
+ },
+ {
+  "name": "A_k0554.jpg",
+  "team": "blue",
+  "badge": [
+   926,
+   1141
+  ],
+  "cls": "building_xbow",
+  "box": [
+   822,
+   1121,
+   178,
+   170
+  ],
+  "score": 22468776,
+  "runner": "witch",
+  "margin": 0.074
+ },
+ {
+  "name": "A_k0554.jpg",
+  "team": "red",
+  "badge": [
+   385,
+   1072
+  ],
+  "cls": "black_knight",
+  "box": [
+   379,
+   1070,
+   152,
+   168
+  ],
+  "score": 18228184,
+  "runner": "bats",
+  "margin": 0.192
+ },
+ {
+  "name": "A_k0554.jpg",
+  "team": "red",
+  "badge": [
+   824,
+   591
+  ],
+  "cls": "bats",
+  "box": [
+   804,
+   627,
+   62,
+   82
+  ],
+  "score": 10928334,
+  "runner": "electro_wizard",
+  "margin": 0.133
+ },
+ {
+  "name": "A_k0554.jpg",
+  "team": "red",
+  "badge": [
+   735,
+   809
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   739,
+   833,
+   86,
+   100
+  ],
+  "score": 9887024,
+  "runner": "bats",
+  "margin": 0.639
+ },
+ {
+  "name": "A_k0554.jpg",
+  "team": "red",
+  "badge": [
+   710,
+   724
+  ],
+  "cls": "dark_witch",
+  "box": [
+   734,
+   788,
+   86,
+   196
+  ],
+  "score": 3236816,
+  "runner": "firecracker_dl",
+  "margin": 0.188
+ },
+ {
+  "name": "A_k0559.jpg",
+  "team": "red",
+  "badge": [
+   903,
+   1382
+  ],
+  "cls": "giant",
+  "box": [
+   831,
+   1426,
+   206,
+   226
+  ],
+  "score": 63058720,
+  "runner": "black_knight",
+  "margin": 0.236
+ },
+ {
+  "name": "A_k0559.jpg",
+  "team": "red",
+  "badge": [
+   151,
+   1022
+  ],
+  "cls": "balloon",
+  "box": [
+   90,
+   1034,
+   164,
+   152
+  ],
+  "score": 37056960,
+  "runner": "black_knight",
+  "margin": 0.771
+ },
+ {
+  "name": "A_k0559.jpg",
+  "team": "red",
+  "badge": [
+   336,
+   1392
+  ],
+  "cls": "giant",
+  "box": [
+   342,
+   1418,
+   146,
+   180
+  ],
+  "score": 26584776,
+  "runner": "balloon",
+  "margin": 0.398
+ },
+ {
+  "name": "A_k0559.jpg",
+  "team": "red",
+  "badge": [
+   630,
+   1624
+  ],
+  "cls": "black_knight",
+  "box": [
+   526,
+   1614,
+   140,
+   122
+  ],
+  "score": 20638276,
+  "runner": "firecracker_dl",
+  "margin": 0.268
+ },
+ {
+  "name": "A_k0559.jpg",
+  "team": "red",
+  "badge": [
+   217,
+   1104
+  ],
+  "cls": "balloon",
+  "box": [
+   120,
+   1080,
+   144,
+   136
+  ],
+  "score": 17401140,
+  "runner": "black_knight",
+  "margin": 0.258
+ },
+ {
+  "name": "A_k0559.jpg",
+  "team": "red",
+  "badge": [
+   650,
+   1522
+  ],
+  "cls": "black_knight",
+  "box": [
+   542,
+   1592,
+   140,
+   122
+  ],
+  "score": 14150520,
+  "runner": "electro_wizard",
+  "margin": 0.259
+ },
+ {
+  "name": "A_k0559.jpg",
+  "team": "red",
+  "badge": [
+   752,
+   1647
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   690,
+   1625,
+   100,
+   112
+  ],
+  "score": 9575196,
+  "runner": "black_knight",
+  "margin": 0.173
+ },
+ {
+  "name": "A_k0559.jpg",
+  "team": "red",
+  "badge": [
+   690,
+   1580
+  ],
+  "cls": "black_knight",
+  "box": [
+   560,
+   1558,
+   182,
+   166
+  ],
+  "score": 8758768,
+  "runner": "bats",
+  "margin": 0.16
+ },
+ {
+  "name": "A_k0559.jpg",
+  "team": "red",
+  "badge": [
+   711,
+   1540
+  ],
+  "cls": "dark_witch",
+  "box": [
+   707,
+   1526,
+   90,
+   208
+  ],
+  "score": 8297316,
+  "runner": "black_knight",
+  "margin": 0.055
+ },
+ {
+  "name": "B_k0008.jpg",
+  "team": "red",
+  "badge": [
+   572,
+   1072
+  ],
+  "cls": "dark_witch",
+  "box": [
+   498,
+   1048,
+   108,
+   250
+  ],
+  "score": 41335256,
+  "runner": "black_knight",
+  "margin": 0.048
+ },
+ {
+  "name": "B_k0008.jpg",
+  "team": "red",
+  "badge": [
+   165,
+   1160
+  ],
+  "cls": "giant",
+  "box": [
+   136,
+   1174,
+   198,
+   188
+  ],
+  "score": 34885736,
+  "runner": "dark_witch",
+  "margin": 0.429
+ },
+ {
+  "name": "B_k0008.jpg",
+  "team": "blue",
+  "badge": [
+   703,
+   1116
+  ],
+  "cls": "snowman",
+  "box": [
+   691,
+   1146,
+   108,
+   122
+  ],
+  "score": 24567136,
+  "runner": "ice_spirits",
+  "margin": 0.448
+ },
+ {
+  "name": "B_k0008.jpg",
+  "team": "red",
+  "badge": [
+   233,
+   973
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   214,
+   987,
+   84,
+   86
+  ],
+  "score": 4055854,
+  "runner": "giant",
+  "margin": 0.129
+ },
+ {
+  "name": "B_k0013.jpg",
+  "team": "red",
+  "badge": [
+   160,
+   1325
+  ],
+  "cls": "giant",
+  "box": [
+   118,
+   1405,
+   228,
+   228
+  ],
+  "score": 68513056,
+  "runner": "dark_witch",
+  "margin": 0.051
+ },
+ {
+  "name": "B_k0013.jpg",
+  "team": "red",
+  "badge": [
+   909,
+   970
+  ],
+  "cls": "black_knight",
+  "box": [
+   843,
+   966,
+   114,
+   186
+  ],
+  "score": 18625964,
+  "runner": "dark_witch",
+  "margin": 0.077
+ },
+ {
+  "name": "B_k0013.jpg",
+  "team": "blue",
+  "badge": [
+   859,
+   877
+  ],
+  "cls": "witch",
+  "box": [
+   841,
+   927,
+   112,
+   116
+  ],
+  "score": 15847848,
+  "runner": "building_inferno_tower",
+  "margin": 0.076
+ },
+ {
+  "name": "B_k0013.jpg",
+  "team": "red",
+  "badge": [
+   187,
+   1167
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   196,
+   1181,
+   86,
+   100
+  ],
+  "score": 5981946,
+  "runner": "bats",
+  "margin": 0.011
+ },
+ {
+  "name": "B_k0023.jpg",
+  "team": "red",
+  "badge": [
+   1041,
+   789
+  ],
+  "cls": "balloon",
+  "box": [
+   977,
+   807,
+   164,
+   152
+  ],
+  "score": 42520548,
+  "runner": "bats",
+  "margin": 0.989
+ },
+ {
+  "name": "B_k0023.jpg",
+  "team": "red",
+  "badge": [
+   503,
+   1355
+  ],
+  "cls": "giant",
+  "box": [
+   439,
+   1435,
+   190,
+   224
+  ],
+  "score": 32014656,
+  "runner": "dark_witch",
+  "margin": 0.114
+ },
+ {
+  "name": "B_k0023.jpg",
+  "team": "blue",
+  "badge": [
+   431,
+   1427
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   417,
+   1445,
+   156,
+   250
+  ],
+  "score": 22810384,
+  "runner": "witch",
+  "margin": 0.486
+ },
+ {
+  "name": "B_k0029.jpg",
+  "team": "blue",
+  "badge": [
+   431,
+   1427
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   417,
+   1445,
+   156,
+   250
+  ],
+  "score": 57887624,
+  "runner": "witch",
+  "margin": 0.787
+ },
+ {
+  "name": "B_k0029.jpg",
+  "team": "blue",
+  "badge": [
+   901,
+   916
+  ],
+  "cls": "witch",
+  "box": [
+   875,
+   914,
+   134,
+   192
+  ],
+  "score": 33663868,
+  "runner": "building_inferno_tower",
+  "margin": 0.377
+ },
+ {
+  "name": "B_k0029.jpg",
+  "team": "red",
+  "badge": [
+   744,
+   387
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   732,
+   399,
+   92,
+   110
+  ],
+  "score": 17075258,
+  "runner": "black_knight",
+  "margin": 0.204
+ },
+ {
+  "name": "B_k0043.jpg",
+  "team": "blue",
+  "badge": [
+   773,
+   673
+  ],
+  "cls": "witch",
+  "box": [
+   787,
+   713,
+   132,
+   142
+  ],
+  "score": 14670622,
+  "runner": "skeleton",
+  "margin": 0.356
+ },
+ {
+  "name": "B_k0043.jpg",
+  "team": "red",
+  "badge": [
+   231,
+   1121
+  ],
+  "cls": "bats",
+  "box": [
+   298,
+   1151,
+   108,
+   66
+  ],
+  "score": 13771738,
+  "runner": "giant",
+  "margin": 0.238
+ },
+ {
+  "name": "B_k0043.jpg",
+  "team": "red",
+  "badge": [
+   357,
+   466
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   341,
+   480,
+   90,
+   108
+  ],
+  "score": 12277762,
+  "runner": "bats",
+  "margin": 0.144
+ },
+ {
+  "name": "B_k0048.jpg",
+  "team": "red",
+  "badge": [
+   274,
+   1425
+  ],
+  "cls": "giant",
+  "box": [
+   176,
+   1425,
+   204,
+   226
+  ],
+  "score": 49814376,
+  "runner": "black_knight",
+  "margin": 0.199
+ },
+ {
+  "name": "B_k0048.jpg",
+  "team": "red",
+  "badge": [
+   257,
+   1395
+  ],
+  "cls": "giant",
+  "box": [
+   190,
+   1393,
+   118,
+   218
+  ],
+  "score": 48875896,
+  "runner": "black_knight",
+  "margin": 0.213
+ },
+ {
+  "name": "B_k0048.jpg",
+  "team": "red",
+  "badge": [
+   581,
+   1289
+  ],
+  "cls": "giant",
+  "box": [
+   563,
+   1311,
+   168,
+   174
+  ],
+  "score": 41141304,
+  "runner": "black_knight",
+  "margin": 0.513
+ },
+ {
+  "name": "B_k0048.jpg",
+  "team": "red",
+  "badge": [
+   405,
+   1539
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   407,
+   1579,
+   92,
+   102
+  ],
+  "score": 11035088,
+  "runner": "bats",
+  "margin": 0.193
+ },
+ {
+  "name": "B_k0048.jpg",
+  "team": "blue",
+  "badge": [
+   743,
+   1577
+  ],
+  "cls": "ice_spirits",
+  "box": [
+   745,
+   1575,
+   68,
+   66
+  ],
+  "score": 2760481,
+  "runner": "skeleton",
+  "margin": 0.134
+ },
+ {
+  "name": "B_k0052.jpg",
+  "team": "red",
+  "badge": [
+   192,
+   1355
+  ],
+  "cls": "giant",
+  "box": [
+   182,
+   1399,
+   118,
+   218
+  ],
+  "score": 55802952,
+  "runner": "black_knight",
+  "margin": 0.384
+ },
+ {
+  "name": "B_k0052.jpg",
+  "team": "blue",
+  "badge": [
+   743,
+   1577
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   729,
+   1595,
+   156,
+   250
+  ],
+  "score": 51377080,
+  "runner": "witch",
+  "margin": 0.963
+ },
+ {
+  "name": "B_k0052.jpg",
+  "team": "red",
+  "badge": [
+   506,
+   1187
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   484,
+   1205,
+   92,
+   108
+  ],
+  "score": 21108862,
+  "runner": "black_knight",
+  "margin": 0.279
+ },
+ {
+  "name": "B_k0055.jpg",
+  "team": "red",
+  "badge": [
+   132,
+   1421
+  ],
+  "cls": "giant",
+  "box": [
+   104,
+   1421,
+   216,
+   216
+  ],
+  "score": 66008752,
+  "runner": "balloon",
+  "margin": 0.478
+ },
+ {
+  "name": "B_k0055.jpg",
+  "team": "red",
+  "badge": [
+   420,
+   1166
+  ],
+  "cls": "giant",
+  "box": [
+   400,
+   1166,
+   128,
+   180
+  ],
+  "score": 37786984,
+  "runner": "firecracker_dl",
+  "margin": 0.181
+ },
+ {
+  "name": "B_k0055.jpg",
+  "team": "blue",
+  "badge": [
+   215,
+   947
+  ],
+  "cls": "snowman",
+  "box": [
+   220,
+   975,
+   116,
+   132
+  ],
+  "score": 16080568,
+  "runner": "ice_spirits",
+  "margin": 0.425
+ },
+ {
+  "name": "B_k0067.jpg",
+  "team": "red",
+  "badge": [
+   559,
+   1344
+  ],
+  "cls": "black_knight",
+  "box": [
+   505,
+   1320,
+   114,
+   228
+  ],
+  "score": 42576096,
+  "runner": "dark_witch",
+  "margin": 0.267
+ },
+ {
+  "name": "B_k0067.jpg",
+  "team": "red",
+  "badge": [
+   664,
+   1367
+  ],
+  "cls": "black_knight",
+  "box": [
+   662,
+   1371,
+   112,
+   204
+  ],
+  "score": 30426152,
+  "runner": "dark_witch",
+  "margin": 0.214
+ },
+ {
+  "name": "B_k0067.jpg",
+  "team": "red",
+  "badge": [
+   500,
+   1426
+  ],
+  "cls": "dark_witch",
+  "box": [
+   482,
+   1402,
+   116,
+   188
+  ],
+  "score": 18981320,
+  "runner": "black_knight",
+  "margin": 0.117
+ },
+ {
+  "name": "B_k0067.jpg",
+  "team": "red",
+  "badge": [
+   899,
+   1162
+  ],
+  "cls": "bats",
+  "box": [
+   883,
+   1216,
+   74,
+   106
+  ],
+  "score": 11776942,
+  "runner": "electro_wizard",
+  "margin": 0.004
+ },
+ {
+  "name": "B_k0091.jpg",
+  "team": "red",
+  "badge": [
+   849,
+   1216
+  ],
+  "cls": "giant",
+  "box": [
+   809,
+   1226,
+   198,
+   188
+  ],
+  "score": 46470320,
+  "runner": "balloon",
+  "margin": 0.39
+ },
+ {
+  "name": "B_k0091.jpg",
+  "team": "red",
+  "badge": [
+   271,
+   603
+  ],
+  "cls": "giant",
+  "box": [
+   203,
+   579,
+   118,
+   218
+  ],
+  "score": 37555648,
+  "runner": "black_knight",
+  "margin": 0.039
+ },
+ {
+  "name": "B_k0091.jpg",
+  "team": "red",
+  "badge": [
+   867,
+   800
+  ],
+  "cls": "dark_witch",
+  "box": [
+   841,
+   864,
+   178,
+   218
+  ],
+  "score": 23668864,
+  "runner": "black_knight",
+  "margin": 0.349
+ },
+ {
+  "name": "B_k0091.jpg",
+  "team": "blue",
+  "badge": [
+   788,
+   1155
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   814,
+   1231,
+   166,
+   266
+  ],
+  "score": 16014976,
+  "runner": "building_xbow",
+  "margin": 0.046
+ },
+ {
+  "name": "B_k0091.jpg",
+  "team": "red",
+  "badge": [
+   844,
+   962
+  ],
+  "cls": "bats",
+  "box": [
+   850,
+   982,
+   74,
+   104
+  ],
+  "score": 13999036,
+  "runner": "electro_wizard",
+  "margin": 0.001
+ },
+ {
+  "name": "B_k0094.jpg",
+  "team": "red",
+  "badge": [
+   254,
+   742
+  ],
+  "cls": "dark_witch",
+  "box": [
+   204,
+   722,
+   102,
+   230
+  ],
+  "score": 36215188,
+  "runner": "black_knight",
+  "margin": 0.051
+ },
+ {
+  "name": "B_k0094.jpg",
+  "team": "blue",
+  "badge": [
+   572,
+   1278
+  ],
+  "cls": "witch",
+  "box": [
+   544,
+   1260,
+   116,
+   208
+  ],
+  "score": 31984804,
+  "runner": "building_inferno_tower",
+  "margin": 0.504
+ },
+ {
+  "name": "B_k0094.jpg",
+  "team": "red",
+  "badge": [
+   808,
+   1195
+  ],
+  "cls": "black_knight",
+  "box": [
+   830,
+   1177,
+   108,
+   174
+  ],
+  "score": 20553492,
+  "runner": "electro_wizard",
+  "margin": 0.219
+ },
+ {
+  "name": "B_k0094.jpg",
+  "team": "red",
+  "badge": [
+   838,
+   1116
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   842,
+   1106,
+   114,
+   140
+  ],
+  "score": 17411404,
+  "runner": "black_knight",
+  "margin": 0.108
+ },
+ {
+  "name": "B_k0094.jpg",
+  "team": "red",
+  "badge": [
+   969,
+   1403
+  ],
+  "cls": "bats",
+  "box": [
+   899,
+   1443,
+   62,
+   84
+  ],
+  "score": 7319203,
+  "runner": "firecracker_dl",
+  "margin": 0.402
+ },
+ {
+  "name": "B_k0094.jpg",
+  "team": "red",
+  "badge": [
+   849,
+   1320
+  ],
+  "cls": "bats",
+  "box": [
+   853,
+   1296,
+   108,
+   66
+  ],
+  "score": 6175429,
+  "runner": "electro_wizard",
+  "margin": 0.223
+ },
+ {
+  "name": "B_k0100.jpg",
+  "team": "blue",
+  "badge": [
+   618,
+   1228
+  ],
+  "cls": "elixir_golem",
+  "box": [
+   626,
+   1254,
+   126,
+   192
+  ],
+  "score": 62824096,
+  "runner": "building_inferno_tower",
+  "margin": 0.114
+ },
+ {
+  "name": "B_k0100.jpg",
+  "team": "red",
+  "badge": [
+   912,
+   1262
+  ],
+  "cls": "balloon",
+  "box": [
+   882,
+   1280,
+   164,
+   152
+  ],
+  "score": 60589568,
+  "runner": "giant",
+  "margin": 0.715
+ },
+ {
+  "name": "B_k0100.jpg",
+  "team": "red",
+  "badge": [
+   959,
+   1086
+  ],
+  "cls": "giant",
+  "box": [
+   907,
+   1078,
+   158,
+   186
+  ],
+  "score": 21206040,
+  "runner": "black_knight",
+  "margin": 0.082
+ },
+ {
+  "name": "B_k0114.jpg",
+  "team": "blue",
+  "badge": [
+   239,
+   1085
+  ],
+  "cls": "snowman",
+  "box": [
+   218,
+   1113,
+   124,
+   140
+  ],
+  "score": 43664872,
+  "runner": "elixir_golem",
+  "margin": 0.39
+ },
+ {
+  "name": "B_k0114.jpg",
+  "team": "red",
+  "badge": [
+   1011,
+   943
+  ],
+  "cls": "balloon",
+  "box": [
+   949,
+   959,
+   164,
+   152
+  ],
+  "score": 34082564,
+  "runner": "black_knight",
+  "margin": 0.879
+ },
+ {
+  "name": "B_k0114.jpg",
+  "team": "red",
+  "badge": [
+   157,
+   1059
+  ],
+  "cls": "giant",
+  "box": [
+   94,
+   1101,
+   168,
+   154
+  ],
+  "score": 16575092,
+  "runner": "dark_witch",
+  "margin": 0.109
+ },
+ {
+  "name": "B_k0118.jpg",
+  "team": "red",
+  "badge": [
+   741,
+   1457
+  ],
+  "cls": "giant",
+  "box": [
+   741,
+   1451,
+   220,
+   210
+  ],
+  "score": 41329416,
+  "runner": "black_knight",
+  "margin": 0.342
+ },
+ {
+  "name": "B_k0118.jpg",
+  "team": "blue",
+  "badge": [
+   607,
+   1251
+  ],
+  "cls": "witch",
+  "box": [
+   615,
+   1289,
+   108,
+   136
+  ],
+  "score": 31427540,
+  "runner": "building_xbow",
+  "margin": 0.329
+ },
+ {
+  "name": "B_k0118.jpg",
+  "team": "red",
+  "badge": [
+   625,
+   928
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   617,
+   952,
+   86,
+   100
+  ],
+  "score": 10403885,
+  "runner": "bats",
+  "margin": 0.601
+ },
+ {
+  "name": "B_k0123.jpg",
+  "team": "red",
+  "badge": [
+   637,
+   1061
+  ],
+  "cls": "giant",
+  "box": [
+   521,
+   1141,
+   186,
+   176
+  ],
+  "score": 94681488,
+  "runner": "balloon",
+  "margin": 0.397
+ },
+ {
+  "name": "B_k0123.jpg",
+  "team": "blue",
+  "badge": [
+   264,
+   1277
+  ],
+  "cls": "snowman",
+  "box": [
+   240,
+   1299,
+   124,
+   140
+  ],
+  "score": 26214324,
+  "runner": "ice_spirits",
+  "margin": 0.494
+ },
+ {
+  "name": "B_k0123.jpg",
+  "team": "red",
+  "badge": [
+   605,
+   1218
+  ],
+  "cls": "giant",
+  "box": [
+   531,
+   1194,
+   174,
+   164
+  ],
+  "score": 25251416,
+  "runner": "black_knight",
+  "margin": 0.275
+ },
+ {
+  "name": "B_k0123.jpg",
+  "team": "red",
+  "badge": [
+   318,
+   597
+  ],
+  "cls": "dark_witch",
+  "box": [
+   278,
+   583,
+   92,
+   206
+  ],
+  "score": 9991324,
+  "runner": "bats",
+  "margin": 0.083
+ },
+ {
+  "name": "B_k0123.jpg",
+  "team": "red",
+  "badge": [
+   256,
+   1039
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   232,
+   1055,
+   86,
+   102
+  ],
+  "score": 8525648,
+  "runner": "bats",
+  "margin": 0.095
+ },
+ {
+  "name": "B_k0123.jpg",
+  "team": "red",
+  "badge": [
+   255,
+   677
+  ],
+  "cls": "bats",
+  "box": [
+   308,
+   653,
+   62,
+   84
+  ],
+  "score": 7855552,
+  "runner": "electro_wizard",
+  "margin": 0.204
+ },
+ {
+  "name": "B_k0123.jpg",
+  "team": "red",
+  "badge": [
+   336,
+   1021
+  ],
+  "cls": "bats",
+  "box": [
+   296,
+   1021,
+   82,
+   54
+  ],
+  "score": 6113401,
+  "runner": "firecracker_dl",
+  "margin": 0.454
+ },
+ {
+  "name": "B_k0123.jpg",
+  "team": "red",
+  "badge": [
+   404,
+   735
+  ],
+  "cls": "bats",
+  "box": [
+   398,
+   735,
+   46,
+   48
+  ],
+  "score": 2749750,
+  "runner": "firecracker_dl",
+  "margin": 1.788
+ },
+ {
+  "name": "B_k0126.jpg",
+  "team": "red",
+  "badge": [
+   796,
+   1246
+  ],
+  "cls": "giant",
+  "box": [
+   758,
+   1252,
+   198,
+   188
+  ],
+  "score": 42936000,
+  "runner": "black_knight",
+  "margin": 0.229
+ },
+ {
+  "name": "B_k0126.jpg",
+  "team": "red",
+  "badge": [
+   975,
+   1122
+  ],
+  "cls": "black_knight",
+  "box": [
+   925,
+   1098,
+   110,
+   216
+  ],
+  "score": 40761580,
+  "runner": "dark_witch",
+  "margin": 0.398
+ },
+ {
+  "name": "B_k0126.jpg",
+  "team": "red",
+  "badge": [
+   164,
+   1165
+  ],
+  "cls": "dark_witch",
+  "box": [
+   212,
+   1141,
+   84,
+   190
+  ],
+  "score": 12119206,
+  "runner": "black_knight",
+  "margin": 0.266
+ },
+ {
+  "name": "B_k0126.jpg",
+  "team": "red",
+  "badge": [
+   907,
+   866
+  ],
+  "cls": "bats",
+  "box": [
+   885,
+   844,
+   108,
+   66
+  ],
+  "score": 9639514,
+  "runner": "electro_wizard",
+  "margin": 0.095
+ },
+ {
+  "name": "B_k0126.jpg",
+  "team": "red",
+  "badge": [
+   346,
+   1170
+  ],
+  "cls": "bats",
+  "box": [
+   336,
+   1164,
+   50,
+   50
+  ],
+  "score": 8138047,
+  "runner": "firecracker_dl",
+  "margin": 1.341
+ },
+ {
+  "name": "B_k0129.jpg",
+  "team": "red",
+  "badge": [
+   840,
+   1407
+  ],
+  "cls": "giant",
+  "box": [
+   774,
+   1405,
+   216,
+   236
+  ],
+  "score": 75812224,
+  "runner": "black_knight",
+  "margin": 0.223
+ },
+ {
+  "name": "B_k0129.jpg",
+  "team": "red",
+  "badge": [
+   680,
+   1531
+  ],
+  "cls": "giant",
+  "box": [
+   658,
+   1551,
+   198,
+   192
+  ],
+  "score": 27515444,
+  "runner": "black_knight",
+  "margin": 0.507
+ },
+ {
+  "name": "B_k0129.jpg",
+  "team": "red",
+  "badge": [
+   946,
+   747
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   960,
+   723,
+   92,
+   110
+  ],
+  "score": 17660560,
+  "runner": "bats",
+  "margin": 0.234
+ },
+ {
+  "name": "B_k0129.jpg",
+  "team": "blue",
+  "badge": [
+   231,
+   1047
+  ],
+  "cls": "witch",
+  "box": [
+   224,
+   1049,
+   114,
+   166
+  ],
+  "score": 13160292,
+  "runner": "skeleton",
+  "margin": 0.59
+ },
+ {
+  "name": "B_k0132.jpg",
+  "team": "red",
+  "badge": [
+   163,
+   987
+  ],
+  "cls": "balloon",
+  "box": [
+   128,
+   991,
+   174,
+   162
+  ],
+  "score": 52760648,
+  "runner": "giant",
+  "margin": 0.157
+ },
+ {
+  "name": "B_k0132.jpg",
+  "team": "blue",
+  "badge": [
+   369,
+   1078
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   355,
+   1096,
+   156,
+   250
+  ],
+  "score": 40890056,
+  "runner": "witch",
+  "margin": 0.687
+ },
+ {
+  "name": "B_k0132.jpg",
+  "team": "red",
+  "badge": [
+   900,
+   1093
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   858,
+   1093,
+   100,
+   120
+  ],
+  "score": 14589680,
+  "runner": "dark_witch",
+  "margin": 0.247
+ },
+ {
+  "name": "B_k0132.jpg",
+  "team": "red",
+  "badge": [
+   618,
+   1132
+  ],
+  "cls": "bats",
+  "box": [
+   612,
+   1158,
+   44,
+   48
+  ],
+  "score": 3648076,
+  "runner": "firecracker_dl",
+  "margin": 1.812
+ },
+ {
+  "name": "B_k0135.jpg",
+  "team": "red",
+  "badge": [
+   786,
+   1413
+  ],
+  "cls": "giant",
+  "box": [
+   812,
+   1463,
+   190,
+   176
+  ],
+  "score": 47846592,
+  "runner": "balloon",
+  "margin": 0.534
+ },
+ {
+  "name": "B_k0135.jpg",
+  "team": "red",
+  "badge": [
+   226,
+   1287
+  ],
+  "cls": "black_knight",
+  "box": [
+   220,
+   1297,
+   154,
+   190
+  ],
+  "score": 30514944,
+  "runner": "giant",
+  "margin": 0.108
+ },
+ {
+  "name": "B_k0135.jpg",
+  "team": "red",
+  "badge": [
+   310,
+   1371
+  ],
+  "cls": "black_knight",
+  "box": [
+   298,
+   1377,
+   108,
+   174
+  ],
+  "score": 28959212,
+  "runner": "electro_wizard",
+  "margin": 0.256
+ },
+ {
+  "name": "B_k0139.jpg",
+  "team": "red",
+  "badge": [
+   600,
+   1262
+  ],
+  "cls": "balloon",
+  "box": [
+   538,
+   1278,
+   164,
+   152
+  ],
+  "score": 84509864,
+  "runner": "giant",
+  "margin": 0.663
+ },
+ {
+  "name": "B_k0139.jpg",
+  "team": "red",
+  "badge": [
+   275,
+   1385
+  ],
+  "cls": "giant",
+  "box": [
+   177,
+   1421,
+   216,
+   236
+  ],
+  "score": 81397632,
+  "runner": "black_knight",
+  "margin": 0.36
+ },
+ {
+  "name": "B_k0139.jpg",
+  "team": "red",
+  "badge": [
+   621,
+   1556
+  ],
+  "cls": "black_knight",
+  "box": [
+   529,
+   1532,
+   128,
+   184
+  ],
+  "score": 29210832,
+  "runner": "firecracker_dl",
+  "margin": 0.188
+ },
+ {
+  "name": "B_k0139.jpg",
+  "team": "red",
+  "badge": [
+   529,
+   1585
+  ],
+  "cls": "black_knight",
+  "box": [
+   513,
+   1569,
+   106,
+   154
+  ],
+  "score": 25532684,
+  "runner": "firecracker_dl",
+  "margin": 0.046
+ },
+ {
+  "name": "B_k0139.jpg",
+  "team": "red",
+  "badge": [
+   402,
+   1636
+  ],
+  "cls": "bats",
+  "box": [
+   402,
+   1612,
+   78,
+   84
+  ],
+  "score": 7133298,
+  "runner": "electro_wizard",
+  "margin": 0.191
+ },
+ {
+  "name": "B_k0212.jpg",
+  "team": "red",
+  "badge": [
+   773,
+   380
+  ],
+  "cls": "giant",
+  "box": [
+   683,
+   396,
+   198,
+   192
+  ],
+  "score": 36578088,
+  "runner": "black_knight",
+  "margin": 0.198
+ },
+ {
+  "name": "B_k0212.jpg",
+  "team": "blue",
+  "badge": [
+   830,
+   1320
+  ],
+  "cls": "witch",
+  "box": [
+   824,
+   1322,
+   114,
+   166
+  ],
+  "score": 25030464,
+  "runner": "ice_spirits",
+  "margin": 0.773
+ },
+ {
+  "name": "B_k0212.jpg",
+  "team": "red",
+  "badge": [
+   898,
+   1042
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   878,
+   1080,
+   86,
+   100
+  ],
+  "score": 12066360,
+  "runner": "electro_wizard",
+  "margin": 0.067
+ },
+ {
+  "name": "B_k0215.jpg",
+  "team": "red",
+  "badge": [
+   816,
+   759
+  ],
+  "cls": "giant",
+  "box": [
+   778,
+   765,
+   198,
+   188
+  ],
+  "score": 40651880,
+  "runner": "black_knight",
+  "margin": 0.216
+ },
+ {
+  "name": "B_k0215.jpg",
+  "team": "blue",
+  "badge": [
+   861,
+   904
+  ],
+  "cls": "snowman",
+  "box": [
+   849,
+   922,
+   138,
+   158
+  ],
+  "score": 35292592,
+  "runner": "witch",
+  "margin": 0.377
+ },
+ {
+  "name": "B_k0215.jpg",
+  "team": "blue",
+  "badge": [
+   862,
+   1013
+  ],
+  "cls": "witch",
+  "box": [
+   862,
+   997,
+   128,
+   204
+  ],
+  "score": 25434684,
+  "runner": "building_xbow",
+  "margin": 0.568
+ },
+ {
+  "name": "B_k0215.jpg",
+  "team": "red",
+  "badge": [
+   680,
+   324
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   684,
+   362,
+   88,
+   114
+  ],
+  "score": 10173928,
+  "runner": "dark_witch",
+  "margin": 0.022
+ },
+ {
+  "name": "B_k0215.jpg",
+  "team": "red",
+  "badge": [
+   547,
+   448
+  ],
+  "cls": "bats",
+  "box": [
+   535,
+   450,
+   54,
+   76
+  ],
+  "score": 8787214,
+  "runner": "firecracker_dl",
+  "margin": 0.411
+ },
+ {
+  "name": "B_k0220.jpg",
+  "team": "red",
+  "badge": [
+   980,
+   864
+  ],
+  "cls": "balloon",
+  "box": [
+   918,
+   880,
+   164,
+   152
+  ],
+  "score": 64575352,
+  "runner": "giant",
+  "margin": 0.81
+ },
+ {
+  "name": "B_k0220.jpg",
+  "team": "blue",
+  "badge": [
+   618,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   604,
+   1246,
+   156,
+   250
+  ],
+  "score": 42138264,
+  "runner": "witch",
+  "margin": 0.786
+ },
+ {
+  "name": "B_k0220.jpg",
+  "team": "red",
+  "badge": [
+   998,
+   1186
+  ],
+  "cls": "giant",
+  "box": [
+   1026,
+   1266,
+   150,
+   224
+  ],
+  "score": 35732336,
+  "runner": "bats",
+  "margin": 0.68
+ },
+ {
+  "name": "B_k0220.jpg",
+  "team": "red",
+  "badge": [
+   747,
+   1212
+  ],
+  "cls": "giant",
+  "box": [
+   751,
+   1240,
+   154,
+   216
+  ],
+  "score": 17777912,
+  "runner": "dark_witch",
+  "margin": 0.029
+ },
+ {
+  "name": "B_k0220.jpg",
+  "team": "red",
+  "badge": [
+   865,
+   1126
+  ],
+  "cls": "black_knight",
+  "box": [
+   839,
+   1118,
+   106,
+   190
+  ],
+  "score": 13370964,
+  "runner": "bats",
+  "margin": 0.183
+ },
+ {
+  "name": "B_k0232.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1246,
+   156,
+   250
+  ],
+  "score": 60214424,
+  "runner": "witch",
+  "margin": 0.823
+ },
+ {
+  "name": "B_k0232.jpg",
+  "team": "blue",
+  "badge": [
+   933,
+   998
+  ],
+  "cls": "snowman",
+  "box": [
+   921,
+   1030,
+   116,
+   132
+  ],
+  "score": 42889100,
+  "runner": "ice_spirits",
+  "margin": 0.605
+ },
+ {
+  "name": "B_k0232.jpg",
+  "team": "red",
+  "badge": [
+   764,
+   1176
+  ],
+  "cls": "giant",
+  "box": [
+   780,
+   1176,
+   118,
+   174
+  ],
+  "score": 30948396,
+  "runner": "black_knight",
+  "margin": 0.306
+ },
+ {
+  "name": "B_k0232.jpg",
+  "team": "red",
+  "badge": [
+   864,
+   1044
+  ],
+  "cls": "giant",
+  "box": [
+   764,
+   1124,
+   190,
+   176
+  ],
+  "score": 18966064,
+  "runner": "firecracker_dl",
+  "margin": 0.222
+ },
+ {
+  "name": "B_k0232.jpg",
+  "team": "red",
+  "badge": [
+   279,
+   892
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   239,
+   906,
+   92,
+   108
+  ],
+  "score": 14650820,
+  "runner": "bats",
+  "margin": 0.168
+ },
+ {
+  "name": "B_k0232.jpg",
+  "team": "red",
+  "badge": [
+   911,
+   947
+  ],
+  "cls": "black_knight",
+  "box": [
+   855,
+   1013,
+   140,
+   122
+  ],
+  "score": 13813640,
+  "runner": "dark_witch",
+  "margin": 0.012
+ },
+ {
+  "name": "B_k0232.jpg",
+  "team": "red",
+  "badge": [
+   1017,
+   985
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   939,
+   1005,
+   100,
+   116
+  ],
+  "score": 11243964,
+  "runner": "bats",
+  "margin": 0.312
+ },
+ {
+  "name": "B_k0245.jpg",
+  "team": "blue",
+  "badge": [
+   898,
+   945
+  ],
+  "cls": "snowman",
+  "box": [
+   910,
+   977,
+   116,
+   132
+  ],
+  "score": 21858564,
+  "runner": "ice_spirits",
+  "margin": 0.481
+ },
+ {
+  "name": "B_k0245.jpg",
+  "team": "blue",
+  "badge": [
+   829,
+   1231
+  ],
+  "cls": "witch",
+  "box": [
+   851,
+   1209,
+   132,
+   206
+  ],
+  "score": 18392780,
+  "runner": "building_xbow",
+  "margin": 0.095
+ },
+ {
+  "name": "B_k0245.jpg",
+  "team": "blue",
+  "badge": [
+   836,
+   1109
+  ],
+  "cls": "witch",
+  "box": [
+   824,
+   1177,
+   144,
+   210
+  ],
+  "score": 17932684,
+  "runner": "skeleton",
+  "margin": 0.355
+ },
+ {
+  "name": "B_k0245.jpg",
+  "team": "red",
+  "badge": [
+   740,
+   404
+  ],
+  "cls": "dark_witch",
+  "box": [
+   712,
+   398,
+   84,
+   190
+  ],
+  "score": 12789868,
+  "runner": "electro_wizard",
+  "margin": 0.059
+ },
+ {
+  "name": "B_k0245.jpg",
+  "team": "red",
+  "badge": [
+   839,
+   664
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   823,
+   686,
+   86,
+   100
+  ],
+  "score": 8653685,
+  "runner": "bats",
+  "margin": 0.456
+ },
+ {
+  "name": "B_k0248.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1178
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1196,
+   156,
+   250
+  ],
+  "score": 68039112,
+  "runner": "witch",
+  "margin": 0.722
+ },
+ {
+  "name": "B_k0248.jpg",
+  "team": "red",
+  "badge": [
+   846,
+   1046
+  ],
+  "cls": "giant",
+  "box": [
+   796,
+   1108,
+   216,
+   216
+  ],
+  "score": 53371504,
+  "runner": "balloon",
+  "margin": 0.433
+ },
+ {
+  "name": "B_k0248.jpg",
+  "team": "red",
+  "badge": [
+   868,
+   946
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   844,
+   958,
+   100,
+   120
+  ],
+  "score": 12166590,
+  "runner": "giant",
+  "margin": 0.249
+ },
+ {
+  "name": "B_k0248.jpg",
+  "team": "red",
+  "badge": [
+   869,
+   861
+  ],
+  "cls": "dark_witch",
+  "box": [
+   843,
+   885,
+   86,
+   190
+  ],
+  "score": 10463668,
+  "runner": "giant",
+  "margin": 0.116
+ },
+ {
+  "name": "B_k0252.jpg",
+  "team": "red",
+  "badge": [
+   908,
+   1223
+  ],
+  "cls": "balloon",
+  "box": [
+   880,
+   1241,
+   164,
+   152
+  ],
+  "score": 74487192,
+  "runner": "giant",
+  "margin": 0.659
+ },
+ {
+  "name": "B_k0252.jpg",
+  "team": "red",
+  "badge": [
+   880,
+   929
+  ],
+  "cls": "giant",
+  "box": [
+   864,
+   957,
+   202,
+   238
+  ],
+  "score": 34301904,
+  "runner": "black_knight",
+  "margin": 0.084
+ },
+ {
+  "name": "B_k0252.jpg",
+  "team": "red",
+  "badge": [
+   660,
+   955
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   648,
+   969,
+   90,
+   108
+  ],
+  "score": 18142776,
+  "runner": "electro_wizard",
+  "margin": 0.358
+ },
+ {
+  "name": "B_k0252.jpg",
+  "team": "red",
+  "badge": [
+   796,
+   985
+  ],
+  "cls": "bats",
+  "box": [
+   862,
+   961,
+   108,
+   66
+  ],
+  "score": 17410660,
+  "runner": "firecracker_dl",
+  "margin": 0.205
+ },
+ {
+  "name": "B_k0258.jpg",
+  "team": "blue",
+  "badge": [
+   886,
+   1098
+  ],
+  "cls": "snowman",
+  "box": [
+   880,
+   1118,
+   126,
+   168
+  ],
+  "score": 37138112,
+  "runner": "ice_spirits",
+  "margin": 0.444
+ },
+ {
+  "name": "B_k0258.jpg",
+  "team": "red",
+  "badge": [
+   833,
+   1134
+  ],
+  "cls": "dark_witch",
+  "box": [
+   827,
+   1132,
+   150,
+   142
+  ],
+  "score": 29411420,
+  "runner": "black_knight",
+  "margin": 0.116
+ },
+ {
+  "name": "B_k0258.jpg",
+  "team": "red",
+  "badge": [
+   699,
+   987
+  ],
+  "cls": "black_knight",
+  "box": [
+   615,
+   1067,
+   152,
+   168
+  ],
+  "score": 9940628,
+  "runner": "dark_witch",
+  "margin": 0.277
+ },
+ {
+  "name": "B_k0262.jpg",
+  "team": "red",
+  "badge": [
+   348,
+   1235
+  ],
+  "cls": "balloon",
+  "box": [
+   320,
+   1249,
+   164,
+   152
+  ],
+  "score": 81004400,
+  "runner": "giant",
+  "margin": 0.558
+ },
+ {
+  "name": "B_k0262.jpg",
+  "team": "red",
+  "badge": [
+   574,
+   1270
+  ],
+  "cls": "black_knight",
+  "box": [
+   528,
+   1246,
+   114,
+   230
+  ],
+  "score": 43671680,
+  "runner": "dark_witch",
+  "margin": 0.064
+ },
+ {
+  "name": "B_k0262.jpg",
+  "team": "red",
+  "badge": [
+   336,
+   1392
+  ],
+  "cls": "giant",
+  "box": [
+   322,
+   1368,
+   166,
+   182
+  ],
+  "score": 27478592,
+  "runner": "balloon",
+  "margin": 0.332
+ },
+ {
+  "name": "B_k0262.jpg",
+  "team": "red",
+  "badge": [
+   894,
+   697
+  ],
+  "cls": "dark_witch",
+  "box": [
+   862,
+   751,
+   112,
+   250
+  ],
+  "score": 17154224,
+  "runner": "black_knight",
+  "margin": 0.122
+ },
+ {
+  "name": "B_k0274.jpg",
+  "team": "blue",
+  "badge": [
+   795,
+   1161
+  ],
+  "cls": "witch",
+  "box": [
+   809,
+   1153,
+   78,
+   190
+  ],
+  "score": 30830644,
+  "runner": "building_inferno_tower",
+  "margin": 0.298
+ },
+ {
+  "name": "B_k0274.jpg",
+  "team": "red",
+  "badge": [
+   864,
+   770
+  ],
+  "cls": "dark_witch",
+  "box": [
+   838,
+   750,
+   84,
+   190
+  ],
+  "score": 13690276,
+  "runner": "firecracker_dl",
+  "margin": 0.105
+ },
+ {
+  "name": "B_k0290.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1128
+  ],
+  "cls": "snowman",
+  "box": [
+   570,
+   1208,
+   132,
+   178
+  ],
+  "score": 60585296,
+  "runner": "elixir_golem",
+  "margin": 0.089
+ },
+ {
+  "name": "B_k0290.jpg",
+  "team": "blue",
+  "badge": [
+   695,
+   1099
+  ],
+  "cls": "snowman",
+  "box": [
+   675,
+   1083,
+   132,
+   178
+  ],
+  "score": 33534640,
+  "runner": "ice_spirits",
+  "margin": 0.326
+ },
+ {
+  "name": "B_k0290.jpg",
+  "team": "blue",
+  "badge": [
+   934,
+   1253
+  ],
+  "cls": "witch",
+  "box": [
+   950,
+   1247,
+   78,
+   190
+  ],
+  "score": 27811944,
+  "runner": "building_inferno_tower",
+  "margin": 0.538
+ },
+ {
+  "name": "B_k0290.jpg",
+  "team": "red",
+  "badge": [
+   571,
+   972
+  ],
+  "cls": "giant",
+  "box": [
+   433,
+   1052,
+   206,
+   226
+  ],
+  "score": 17820928,
+  "runner": "dark_witch",
+  "margin": 0.703
+ },
+ {
+  "name": "B_k0290.jpg",
+  "team": "red",
+  "badge": [
+   615,
+   1041
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   575,
+   1091,
+   84,
+   110
+  ],
+  "score": 17630412,
+  "runner": "giant",
+  "margin": 0.115
+ },
+ {
+  "name": "B_k0290.jpg",
+  "team": "red",
+  "badge": [
+   871,
+   931
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   795,
+   989,
+   106,
+   108
+  ],
+  "score": 14792976,
+  "runner": "bats",
+  "margin": 0.441
+ },
+ {
+  "name": "B_k0290.jpg",
+  "team": "red",
+  "badge": [
+   795,
+   1047
+  ],
+  "cls": "dark_witch",
+  "box": [
+   717,
+   1113,
+   150,
+   142
+  ],
+  "score": 11277128,
+  "runner": "giant",
+  "margin": 0.304
+ },
+ {
+  "name": "B_k0290.jpg",
+  "team": "red",
+  "badge": [
+   834,
+   606
+  ],
+  "cls": "bats",
+  "box": [
+   828,
+   634,
+   62,
+   84
+  ],
+  "score": 10470270,
+  "runner": "electro_wizard",
+  "margin": 0.058
+ },
+ {
+  "name": "B_k0290.jpg",
+  "team": "red",
+  "badge": [
+   891,
+   700
+  ],
+  "cls": "bats",
+  "box": [
+   837,
+   676,
+   96,
+   58
+  ],
+  "score": 4019993,
+  "runner": "electro_wizard",
+  "margin": 0.935
+ },
+ {
+  "name": "B_k0290.jpg",
+  "team": "red",
+  "badge": [
+   755,
+   756
+  ],
+  "cls": "giant",
+  "box": [
+   801,
+   836,
+   150,
+   224
+  ],
+  "score": 3571840,
+  "runner": "bats",
+  "margin": 0.569
+ },
+ {
+  "name": "B_k0293.jpg",
+  "team": "blue",
+  "badge": [
+   928,
+   1080
+  ],
+  "cls": "witch",
+  "box": [
+   912,
+   1092,
+   118,
+   170
+  ],
+  "score": 27333888,
+  "runner": "building_inferno_tower",
+  "margin": 0.239
+ },
+ {
+  "name": "B_k0293.jpg",
+  "team": "red",
+  "badge": [
+   942,
+   609
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   900,
+   605,
+   116,
+   108
+  ],
+  "score": 21210976,
+  "runner": "black_knight",
+  "margin": 0.141
+ },
+ {
+  "name": "B_k0293.jpg",
+  "team": "red",
+  "badge": [
+   900,
+   699
+  ],
+  "cls": "black_knight",
+  "box": [
+   830,
+   729,
+   142,
+   158
+  ],
+  "score": 9034740,
+  "runner": "bats",
+  "margin": 0.048
+ },
+ {
+  "name": "B_k0293.jpg",
+  "team": "red",
+  "badge": [
+   803,
+   836
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   849,
+   872,
+   80,
+   94
+  ],
+  "score": 8277592,
+  "runner": "bats",
+  "margin": 0.097
+ },
+ {
+  "name": "B_k0293.jpg",
+  "team": "red",
+  "badge": [
+   818,
+   784
+  ],
+  "cls": "bats",
+  "box": [
+   878,
+   792,
+   62,
+   82
+  ],
+  "score": 7436794,
+  "runner": "firecracker_dl",
+  "margin": 0.16
+ },
+ {
+  "name": "B_k0293.jpg",
+  "team": "red",
+  "badge": [
+   1002,
+   758
+  ],
+  "cls": "bats",
+  "box": [
+   998,
+   734,
+   54,
+   74
+  ],
+  "score": 6058936,
+  "runner": "firecracker_dl",
+  "margin": 0.268
+ },
+ {
+  "name": "B_k0293.jpg",
+  "team": "red",
+  "badge": [
+   571,
+   972
+  ],
+  "cls": "bats",
+  "box": [
+   577,
+   956,
+   86,
+   50
+  ],
+  "score": 3331573,
+  "runner": "firecracker_dl",
+  "margin": 0.046
+ },
+ {
+  "name": "B_k0303.jpg",
+  "team": "blue",
+  "badge": [
+   860,
+   945
+  ],
+  "cls": "building_xbow",
+  "box": [
+   858,
+   977,
+   164,
+   188
+  ],
+  "score": 49386848,
+  "runner": "building_inferno_tower",
+  "margin": 0.119
+ },
+ {
+  "name": "B_k0303.jpg",
+  "team": "red",
+  "badge": [
+   674,
+   676
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   658,
+   696,
+   90,
+   108
+  ],
+  "score": 26540834,
+  "runner": "electro_wizard",
+  "margin": 0.543
+ },
+ {
+  "name": "B_k0315.jpg",
+  "team": "red",
+  "badge": [
+   806,
+   1042
+  ],
+  "cls": "black_knight",
+  "box": [
+   798,
+   1058,
+   218,
+   198
+  ],
+  "score": 40362376,
+  "runner": "dark_witch",
+  "margin": 0.181
+ },
+ {
+  "name": "B_k0315.jpg",
+  "team": "blue",
+  "badge": [
+   830,
+   1323
+  ],
+  "cls": "witch",
+  "box": [
+   820,
+   1313,
+   94,
+   192
+  ],
+  "score": 22493872,
+  "runner": "building_inferno_tower",
+  "margin": 0.564
+ },
+ {
+  "name": "B_k0315.jpg",
+  "team": "red",
+  "badge": [
+   869,
+   933
+  ],
+  "cls": "dark_witch",
+  "box": [
+   825,
+   995,
+   168,
+   238
+  ],
+  "score": 21303404,
+  "runner": "black_knight",
+  "margin": 0.442
+ },
+ {
+  "name": "B_k0315.jpg",
+  "team": "red",
+  "badge": [
+   866,
+   747
+  ],
+  "cls": "black_knight",
+  "box": [
+   830,
+   779,
+   114,
+   204
+  ],
+  "score": 16957340,
+  "runner": "dark_witch",
+  "margin": 0.051
+ },
+ {
+  "name": "B_k0315.jpg",
+  "team": "red",
+  "badge": [
+   283,
+   1008
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   215,
+   984,
+   104,
+   122
+  ],
+  "score": 14462534,
+  "runner": "black_knight",
+  "margin": 0.052
+ },
+ {
+  "name": "B_k0320.jpg",
+  "team": "red",
+  "badge": [
+   536,
+   529
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   532,
+   551,
+   100,
+   108
+  ],
+  "score": 46311792,
+  "runner": "giant",
+  "margin": 0.038
+ },
+ {
+  "name": "B_k0320.jpg",
+  "team": "red",
+  "badge": [
+   257,
+   786
+  ],
+  "cls": "bats",
+  "box": [
+   184,
+   762,
+   102,
+   62
+  ],
+  "score": 12524256,
+  "runner": "firecracker_dl",
+  "margin": 0.368
+ },
+ {
+  "name": "B_k0320.jpg",
+  "team": "red",
+  "badge": [
+   178,
+   1069
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   124,
+   1091,
+   114,
+   108
+  ],
+  "score": 10528686,
+  "runner": "giant",
+  "margin": 0.031
+ },
+ {
+  "name": "B_k0324.jpg",
+  "team": "red",
+  "badge": [
+   962,
+   958
+  ],
+  "cls": "balloon",
+  "box": [
+   902,
+   972,
+   164,
+   152
+  ],
+  "score": 78284080,
+  "runner": "giant",
+  "margin": 0.755
+ },
+ {
+  "name": "B_k0324.jpg",
+  "team": "red",
+  "badge": [
+   212,
+   776
+  ],
+  "cls": "black_knight",
+  "box": [
+   202,
+   756,
+   106,
+   190
+  ],
+  "score": 17155456,
+  "runner": "electro_wizard",
+  "margin": 0.041
+ },
+ {
+  "name": "B_k0324.jpg",
+  "team": "red",
+  "badge": [
+   438,
+   682
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   416,
+   700,
+   86,
+   102
+  ],
+  "score": 9390006,
+  "runner": "bats",
+  "margin": 0.346
+ },
+ {
+  "name": "B_k0374.jpg",
+  "team": "red",
+  "badge": [
+   732,
+   372
+  ],
+  "cls": "dark_witch",
+  "box": [
+   714,
+   390,
+   86,
+   196
+  ],
+  "score": 19321008,
+  "runner": "black_knight",
+  "margin": 0.142
+ },
+ {
+  "name": "B_k0374.jpg",
+  "team": "red",
+  "badge": [
+   756,
+   502
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   702,
+   478,
+   94,
+   108
+  ],
+  "score": 17033654,
+  "runner": "bats",
+  "margin": 0.289
+ },
+ {
+  "name": "B_k0374.jpg",
+  "team": "red",
+  "badge": [
+   515,
+   573
+  ],
+  "cls": "bats",
+  "box": [
+   507,
+   567,
+   46,
+   48
+  ],
+  "score": 3887846,
+  "runner": "electro_wizard",
+  "margin": 0.89
+ },
+ {
+  "name": "B_k0377.jpg",
+  "team": "red",
+  "badge": [
+   869,
+   864
+  ],
+  "cls": "black_knight",
+  "box": [
+   825,
+   914,
+   112,
+   186
+  ],
+  "score": 24144484,
+  "runner": "dark_witch",
+  "margin": 0.044
+ },
+ {
+  "name": "B_k0377.jpg",
+  "team": "blue",
+  "badge": [
+   817,
+   1338
+  ],
+  "cls": "witch",
+  "box": [
+   807,
+   1350,
+   118,
+   170
+  ],
+  "score": 18205004,
+  "runner": "building_xbow",
+  "margin": 0.101
+ },
+ {
+  "name": "B_k0377.jpg",
+  "team": "red",
+  "badge": [
+   945,
+   946
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   857,
+   952,
+   100,
+   112
+  ],
+  "score": 13636352,
+  "runner": "black_knight",
+  "margin": 0.108
+ },
+ {
+  "name": "B_k0377.jpg",
+  "team": "red",
+  "badge": [
+   818,
+   1072
+  ],
+  "cls": "bats",
+  "box": [
+   864,
+   1056,
+   86,
+   50
+  ],
+  "score": 2689612,
+  "runner": "firecracker_dl",
+  "margin": 1.308
+ },
+ {
+  "name": "B_k0385.jpg",
+  "team": "red",
+  "badge": [
+   907,
+   953
+  ],
+  "cls": "balloon",
+  "box": [
+   847,
+   969,
+   164,
+   152
+  ],
+  "score": 71354032,
+  "runner": "black_knight",
+  "margin": 0.728
+ },
+ {
+  "name": "B_k0385.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1178
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1196,
+   156,
+   250
+  ],
+  "score": 56040392,
+  "runner": "witch",
+  "margin": 0.703
+ },
+ {
+  "name": "B_k0385.jpg",
+  "team": "red",
+  "badge": [
+   855,
+   1091
+  ],
+  "cls": "dark_witch",
+  "box": [
+   829,
+   1171,
+   110,
+   248
+  ],
+  "score": 32241468,
+  "runner": "black_knight",
+  "margin": 0.073
+ },
+ {
+  "name": "B_k0385.jpg",
+  "team": "red",
+  "badge": [
+   833,
+   1309
+  ],
+  "cls": "black_knight",
+  "box": [
+   829,
+   1285,
+   112,
+   186
+  ],
+  "score": 28906736,
+  "runner": "dark_witch",
+  "margin": 0.021
+ },
+ {
+  "name": "B_k0385.jpg",
+  "team": "blue",
+  "badge": [
+   802,
+   1399
+  ],
+  "cls": "snowman",
+  "box": [
+   802,
+   1431,
+   108,
+   122
+  ],
+  "score": 10772962,
+  "runner": "ice_spirits",
+  "margin": 0.369
+ },
+ {
+  "name": "B_k0398.jpg",
+  "team": "blue",
+  "badge": [
+   953,
+   1157
+  ],
+  "cls": "snowman",
+  "box": [
+   937,
+   1173,
+   138,
+   158
+  ],
+  "score": 58452936,
+  "runner": "golemite",
+  "margin": 0.548
+ },
+ {
+  "name": "B_k0398.jpg",
+  "team": "red",
+  "badge": [
+   882,
+   1151
+  ],
+  "cls": "giant",
+  "box": [
+   882,
+   1141,
+   156,
+   196
+  ],
+  "score": 23690552,
+  "runner": "firecracker_dl",
+  "margin": 0.311
+ },
+ {
+  "name": "B_k0398.jpg",
+  "team": "red",
+  "badge": [
+   913,
+   1327
+  ],
+  "cls": "giant",
+  "box": [
+   929,
+   1349,
+   128,
+   180
+  ],
+  "score": 20451216,
+  "runner": "firecracker_dl",
+  "margin": 0.492
+ },
+ {
+  "name": "B_k0398.jpg",
+  "team": "blue",
+  "badge": [
+   586,
+   1446
+  ],
+  "cls": "witch",
+  "box": [
+   592,
+   1440,
+   72,
+   178
+  ],
+  "score": 15658744,
+  "runner": "skeleton",
+  "margin": 0.871
+ },
+ {
+  "name": "B_k0398.jpg",
+  "team": "red",
+  "badge": [
+   554,
+   762
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   496,
+   780,
+   92,
+   108
+  ],
+  "score": 10484418,
+  "runner": "bats",
+  "margin": 0.221
+ },
+ {
+  "name": "B_k0401.jpg",
+  "team": "blue",
+  "badge": [
+   833,
+   1133
+  ],
+  "cls": "witch",
+  "box": [
+   805,
+   1123,
+   134,
+   192
+  ],
+  "score": 28740744,
+  "runner": "building_inferno_tower",
+  "margin": 0.506
+ },
+ {
+  "name": "B_k0401.jpg",
+  "team": "blue",
+  "badge": [
+   904,
+   791
+  ],
+  "cls": "snowman",
+  "box": [
+   904,
+   823,
+   108,
+   122
+  ],
+  "score": 20142824,
+  "runner": "ice_spirits",
+  "margin": 0.624
+ },
+ {
+  "name": "B_k0401.jpg",
+  "team": "red",
+  "badge": [
+   249,
+   1148
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   208,
+   1168,
+   80,
+   94
+  ],
+  "score": 6030598,
+  "runner": "bats",
+  "margin": 0.163
+ },
+ {
+  "name": "B_k0412.jpg",
+  "team": "red",
+  "badge": [
+   788,
+   1121
+  ],
+  "cls": "bats",
+  "box": [
+   724,
+   1153,
+   108,
+   66
+  ],
+  "score": 18249082,
+  "runner": "black_knight",
+  "margin": 0.139
+ },
+ {
+  "name": "B_k0412.jpg",
+  "team": "red",
+  "badge": [
+   465,
+   1188
+  ],
+  "cls": "bats",
+  "box": [
+   493,
+   1164,
+   82,
+   54
+  ],
+  "score": 15677974,
+  "runner": "firecracker_dl",
+  "margin": 0.205
+ },
+ {
+  "name": "B_k0412.jpg",
+  "team": "red",
+  "badge": [
+   852,
+   647
+  ],
+  "cls": "bats",
+  "box": [
+   846,
+   681,
+   82,
+   54
+  ],
+  "score": 4461118,
+  "runner": "dark_witch",
+  "margin": 0.253
+ },
+ {
+  "name": "B_k0412.jpg",
+  "team": "red",
+  "badge": [
+   891,
+   789
+  ],
+  "cls": "bats",
+  "box": [
+   861,
+   799,
+   82,
+   54
+  ],
+  "score": 4187486,
+  "runner": "electro_wizard",
+  "margin": 0.229
+ },
+ {
+  "name": "B_k0412.jpg",
+  "team": "red",
+  "badge": [
+   762,
+   846
+  ],
+  "cls": "bats",
+  "box": [
+   754,
+   846,
+   46,
+   48
+  ],
+  "score": 1560502,
+  "runner": "firecracker_dl",
+  "margin": 2.109
+ },
+ {
+  "name": "B_k0416.jpg",
+  "team": "blue",
+  "badge": [
+   895,
+   1019
+  ],
+  "cls": "snowman",
+  "box": [
+   893,
+   1043,
+   122,
+   140
+  ],
+  "score": 32123784,
+  "runner": "ice_spirits",
+  "margin": 0.443
+ },
+ {
+  "name": "B_k0416.jpg",
+  "team": "red",
+  "badge": [
+   661,
+   1228
+  ],
+  "cls": "giant",
+  "box": [
+   627,
+   1250,
+   174,
+   164
+  ],
+  "score": 25158304,
+  "runner": "dark_witch",
+  "margin": 0.05
+ },
+ {
+  "name": "B_k0416.jpg",
+  "team": "red",
+  "badge": [
+   806,
+   1122
+  ],
+  "cls": "black_knight",
+  "box": [
+   708,
+   1110,
+   218,
+   198
+  ],
+  "score": 21341736,
+  "runner": "electro_wizard",
+  "margin": 0.01
+ },
+ {
+  "name": "B_k0416.jpg",
+  "team": "red",
+  "badge": [
+   546,
+   917
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   514,
+   933,
+   80,
+   98
+  ],
+  "score": 5549445,
+  "runner": "bats",
+  "margin": 0.261
+ },
+ {
+  "name": "B_k0420.jpg",
+  "team": "red",
+  "badge": [
+   782,
+   1018
+  ],
+  "cls": "balloon",
+  "box": [
+   754,
+   1038,
+   184,
+   170
+  ],
+  "score": 113708832,
+  "runner": "giant",
+  "margin": 0.231
+ },
+ {
+  "name": "B_k0420.jpg",
+  "team": "blue",
+  "badge": [
+   618,
+   1178
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   604,
+   1196,
+   156,
+   250
+  ],
+  "score": 58859720,
+  "runner": "witch",
+  "margin": 0.723
+ },
+ {
+  "name": "B_k0423.jpg",
+  "team": "red",
+  "badge": [
+   596,
+   1216
+  ],
+  "cls": "balloon",
+  "box": [
+   550,
+   1258,
+   144,
+   136
+  ],
+  "score": 26651432,
+  "runner": "giant",
+  "margin": 0.1
+ },
+ {
+  "name": "B_k0423.jpg",
+  "team": "blue",
+  "badge": [
+   408,
+   1173
+  ],
+  "cls": "snowman",
+  "box": [
+   408,
+   1207,
+   108,
+   122
+  ],
+  "score": 18200876,
+  "runner": "ice_spirits",
+  "margin": 0.38
+ },
+ {
+  "name": "B_k0423.jpg",
+  "team": "red",
+  "badge": [
+   166,
+   1044
+  ],
+  "cls": "giant",
+  "box": [
+   86,
+   1074,
+   212,
+   198
+  ],
+  "score": 18195608,
+  "runner": "bats",
+  "margin": 0.735
+ },
+ {
+  "name": "B_k0430.jpg",
+  "team": "red",
+  "badge": [
+   962,
+   1141
+  ],
+  "cls": "balloon",
+  "box": [
+   932,
+   1159,
+   164,
+   152
+  ],
+  "score": 65564840,
+  "runner": "giant",
+  "margin": 0.43
+ },
+ {
+  "name": "B_k0430.jpg",
+  "team": "red",
+  "badge": [
+   175,
+   1039
+  ],
+  "cls": "black_knight",
+  "box": [
+   164,
+   1037,
+   108,
+   174
+  ],
+  "score": 32411364,
+  "runner": "dark_witch",
+  "margin": 0.447
+ },
+ {
+  "name": "B_k0430.jpg",
+  "team": "red",
+  "badge": [
+   917,
+   972
+  ],
+  "cls": "giant",
+  "box": [
+   957,
+   1052,
+   126,
+   188
+  ],
+  "score": 24775824,
+  "runner": "balloon",
+  "margin": 0.181
+ },
+ {
+  "name": "B_k0430.jpg",
+  "team": "blue",
+  "badge": [
+   993,
+   1276
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   979,
+   1294,
+   156,
+   250
+  ],
+  "score": 17118208,
+  "runner": "building_xbow",
+  "margin": 0.575
+ },
+ {
+  "name": "B_k0438.jpg",
+  "team": "red",
+  "badge": [
+   961,
+   854
+  ],
+  "cls": "balloon",
+  "box": [
+   969,
+   856,
+   164,
+   152
+  ],
+  "score": 78191896,
+  "runner": "giant",
+  "margin": 0.775
+ },
+ {
+  "name": "B_k0438.jpg",
+  "team": "red",
+  "badge": [
+   899,
+   1133
+  ],
+  "cls": "giant",
+  "box": [
+   839,
+   1139,
+   210,
+   198
+  ],
+  "score": 63968896,
+  "runner": "dark_witch",
+  "margin": 0.595
+ },
+ {
+  "name": "B_k0438.jpg",
+  "team": "red",
+  "badge": [
+   868,
+   818
+  ],
+  "cls": "giant",
+  "box": [
+   882,
+   818,
+   212,
+   198
+  ],
+  "score": 30905112,
+  "runner": "dark_witch",
+  "margin": 0.294
+ },
+ {
+  "name": "B_k0438.jpg",
+  "team": "red",
+  "badge": [
+   775,
+   856
+  ],
+  "cls": "black_knight",
+  "box": [
+   831,
+   868,
+   100,
+   164
+  ],
+  "score": 23422324,
+  "runner": "dark_witch",
+  "margin": 0.065
+ },
+ {
+  "name": "B_k0438.jpg",
+  "team": "blue",
+  "badge": [
+   213,
+   910
+  ],
+  "cls": "snowman",
+  "box": [
+   204,
+   936,
+   124,
+   140
+  ],
+  "score": 23391464,
+  "runner": "witch",
+  "margin": 0.393
+ },
+ {
+  "name": "B_k0438.jpg",
+  "team": "red",
+  "badge": [
+   314,
+   960
+  ],
+  "cls": "bats",
+  "box": [
+   242,
+   936,
+   68,
+   44
+  ],
+  "score": 7282444,
+  "runner": "firecracker_dl",
+  "margin": 0.305
+ },
+ {
+  "name": "B_k0442.jpg",
+  "team": "blue",
+  "badge": [
+   217,
+   931
+  ],
+  "cls": "witch",
+  "box": [
+   232,
+   925,
+   80,
+   200
+  ],
+  "score": 34263992,
+  "runner": "building_inferno_tower",
+  "margin": 0.405
+ },
+ {
+  "name": "B_k0442.jpg",
+  "team": "red",
+  "badge": [
+   827,
+   1253
+  ],
+  "cls": "dark_witch",
+  "box": [
+   841,
+   1229,
+   88,
+   198
+  ],
+  "score": 32018392,
+  "runner": "black_knight",
+  "margin": 0.334
+ },
+ {
+  "name": "B_k0442.jpg",
+  "team": "red",
+  "badge": [
+   768,
+   1292
+  ],
+  "cls": "dark_witch",
+  "box": [
+   830,
+   1268,
+   84,
+   190
+  ],
+  "score": 17904712,
+  "runner": "electro_wizard",
+  "margin": 0.002
+ },
+ {
+  "name": "B_k0442.jpg",
+  "team": "red",
+  "badge": [
+   954,
+   1279
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   1018,
+   1357,
+   114,
+   108
+  ],
+  "score": 16871712,
+  "runner": "giant",
+  "margin": 0.032
+ },
+ {
+  "name": "B_k0442.jpg",
+  "team": "red",
+  "badge": [
+   183,
+   609
+  ],
+  "cls": "black_knight",
+  "box": [
+   170,
+   591,
+   108,
+   174
+  ],
+  "score": 13973332,
+  "runner": "electro_wizard",
+  "margin": 0.09
+ },
+ {
+  "name": "B_k0475.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1228
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1246,
+   156,
+   250
+  ],
+  "score": 59365960,
+  "runner": "building_xbow",
+  "margin": 0.633
+ },
+ {
+  "name": "B_k0475.jpg",
+  "team": "red",
+  "badge": [
+   918,
+   978
+  ],
+  "cls": "giant",
+  "box": [
+   796,
+   1046,
+   192,
+   200
+  ],
+  "score": 54128968,
+  "runner": "dark_witch",
+  "margin": 0.347
+ },
+ {
+  "name": "B_k0475.jpg",
+  "team": "red",
+  "badge": [
+   180,
+   1138
+  ],
+  "cls": "black_knight",
+  "box": [
+   168,
+   1114,
+   110,
+   216
+  ],
+  "score": 11282676,
+  "runner": "firecracker_dl",
+  "margin": 0.31
+ },
+ {
+  "name": "B_k0483.jpg",
+  "team": "blue",
+  "badge": [
+   304,
+   1262
+  ],
+  "cls": "witch",
+  "box": [
+   286,
+   1242,
+   130,
+   206
+  ],
+  "score": 44388276,
+  "runner": "building_inferno_tower",
+  "margin": 0.759
+ },
+ {
+  "name": "B_k0483.jpg",
+  "team": "red",
+  "badge": [
+   868,
+   1199
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   864,
+   1251,
+   92,
+   112
+  ],
+  "score": 18399408,
+  "runner": "black_knight",
+  "margin": 0.241
+ },
+ {
+  "name": "B_k0490.jpg",
+  "team": "red",
+  "badge": [
+   329,
+   1120
+  ],
+  "cls": "black_knight",
+  "box": [
+   295,
+   1098,
+   106,
+   214
+  ],
+  "score": 32907160,
+  "runner": "dark_witch",
+  "margin": 0.373
+ },
+ {
+  "name": "B_k0490.jpg",
+  "team": "red",
+  "badge": [
+   157,
+   1103
+  ],
+  "cls": "giant",
+  "box": [
+   124,
+   1109,
+   198,
+   188
+  ],
+  "score": 31580496,
+  "runner": "firecracker_dl",
+  "margin": 0.592
+ },
+ {
+  "name": "B_k0490.jpg",
+  "team": "red",
+  "badge": [
+   140,
+   964
+  ],
+  "cls": "black_knight",
+  "box": [
+   92,
+   1026,
+   106,
+   190
+  ],
+  "score": 8867468,
+  "runner": "bats",
+  "margin": 0.249
+ },
+ {
+  "name": "B_k0494.jpg",
+  "team": "red",
+  "badge": [
+   316,
+   1309
+  ],
+  "cls": "giant",
+  "box": [
+   240,
+   1353,
+   198,
+   188
+  ],
+  "score": 34471064,
+  "runner": "black_knight",
+  "margin": 0.602
+ },
+ {
+  "name": "B_k0494.jpg",
+  "team": "red",
+  "badge": [
+   326,
+   1419
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   282,
+   1413,
+   110,
+   102
+  ],
+  "score": 9599378,
+  "runner": "black_knight",
+  "margin": 0.039
+ },
+ {
+  "name": "B_k0494.jpg",
+  "team": "red",
+  "badge": [
+   417,
+   1395
+  ],
+  "cls": "giant",
+  "box": [
+   305,
+   1371,
+   146,
+   180
+  ],
+  "score": 7629240,
+  "runner": "electro_wizard",
+  "margin": 0.131
+ },
+ {
+  "name": "B_k0494.jpg",
+  "team": "red",
+  "badge": [
+   262,
+   1109
+  ],
+  "cls": "bats",
+  "box": [
+   280,
+   1123,
+   56,
+   100
+  ],
+  "score": 3901251,
+  "runner": "firecracker_dl",
+  "margin": 0.466
+ },
+ {
+  "name": "B_k0508.jpg",
+  "team": "red",
+  "badge": [
+   440,
+   323
+  ],
+  "cls": "dark_witch",
+  "box": [
+   402,
+   337,
+   108,
+   244
+  ],
+  "score": 30309580,
+  "runner": "black_knight",
+  "margin": 0.115
+ },
+ {
+  "name": "B_k0508.jpg",
+  "team": "red",
+  "badge": [
+   168,
+   897
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   130,
+   977,
+   108,
+   100
+  ],
+  "score": 28788080,
+  "runner": "giant",
+  "margin": 0.103
+ },
+ {
+  "name": "B_k0511.jpg",
+  "team": "red",
+  "badge": [
+   232,
+   601
+  ],
+  "cls": "giant",
+  "box": [
+   202,
+   597,
+   210,
+   204
+  ],
+  "score": 38902088,
+  "runner": "black_knight",
+  "margin": 0.457
+ },
+ {
+  "name": "B_k0511.jpg",
+  "team": "blue",
+  "badge": [
+   202,
+   698
+  ],
+  "cls": "snowman",
+  "box": [
+   200,
+   718,
+   122,
+   140
+  ],
+  "score": 31446728,
+  "runner": "ice_spirits",
+  "margin": 0.251
+ },
+ {
+  "name": "B_k0511.jpg",
+  "team": "blue",
+  "badge": [
+   220,
+   1002
+  ],
+  "cls": "witch",
+  "box": [
+   196,
+   984,
+   144,
+   210
+  ],
+  "score": 23019144,
+  "runner": "skeleton",
+  "margin": 0.732
+ },
+ {
+  "name": "B_k0511.jpg",
+  "team": "red",
+  "badge": [
+   353,
+   663
+  ],
+  "cls": "black_knight",
+  "box": [
+   241,
+   677,
+   152,
+   130
+  ],
+  "score": 21740932,
+  "runner": "giant",
+  "margin": 0.079
+ },
+ {
+  "name": "B_k0511.jpg",
+  "team": "red",
+  "badge": [
+   385,
+   679
+  ],
+  "cls": "black_knight",
+  "box": [
+   279,
+   657,
+   136,
+   160
+  ],
+  "score": 19427244,
+  "runner": "giant",
+  "margin": 0.317
+ },
+ {
+  "name": "B_k0511.jpg",
+  "team": "red",
+  "badge": [
+   542,
+   525
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   528,
+   547,
+   80,
+   94
+  ],
+  "score": 9989910,
+  "runner": "bats",
+  "margin": 0.293
+ },
+ {
+  "name": "B_k0511.jpg",
+  "team": "red",
+  "badge": [
+   55,
+   543
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   8,
+   539,
+   108,
+   132
+  ],
+  "score": 7449706,
+  "runner": "dark_witch",
+  "margin": 0.095
+ },
+ {
+  "name": "B_k0514.jpg",
+  "team": "red",
+  "badge": [
+   298,
+   1223
+  ],
+  "cls": "balloon",
+  "box": [
+   296,
+   1247,
+   156,
+   144
+  ],
+  "score": 46342240,
+  "runner": "giant",
+  "margin": 0.193
+ },
+ {
+  "name": "B_k0514.jpg",
+  "team": "red",
+  "badge": [
+   245,
+   926
+  ],
+  "cls": "giant",
+  "box": [
+   178,
+   974,
+   198,
+   188
+  ],
+  "score": 29296008,
+  "runner": "dark_witch",
+  "margin": 0.208
+ },
+ {
+  "name": "B_k0514.jpg",
+  "team": "red",
+  "badge": [
+   198,
+   1133
+  ],
+  "cls": "black_knight",
+  "box": [
+   232,
+   1127,
+   136,
+   182
+  ],
+  "score": 22542332,
+  "runner": "electro_wizard",
+  "margin": 0.031
+ },
+ {
+  "name": "B_k0514.jpg",
+  "team": "red",
+  "badge": [
+   362,
+   992
+  ],
+  "cls": "black_knight",
+  "box": [
+   214,
+   1072,
+   218,
+   198
+  ],
+  "score": 17135232,
+  "runner": "giant",
+  "margin": 0.227
+ },
+ {
+  "name": "B_k0514.jpg",
+  "team": "red",
+  "badge": [
+   153,
+   844
+  ],
+  "cls": "giant",
+  "box": [
+   158,
+   916,
+   98,
+   180
+  ],
+  "score": 15874112,
+  "runner": "electro_wizard",
+  "margin": 0.477
+ },
+ {
+  "name": "B_k0514.jpg",
+  "team": "red",
+  "badge": [
+   432,
+   783
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   424,
+   797,
+   80,
+   94
+  ],
+  "score": 6068543,
+  "runner": "bats",
+  "margin": 0.278
+ },
+ {
+  "name": "B_k0518.jpg",
+  "team": "red",
+  "badge": [
+   601,
+   1230
+  ],
+  "cls": "balloon",
+  "box": [
+   539,
+   1244,
+   164,
+   152
+  ],
+  "score": 74894240,
+  "runner": "giant",
+  "margin": 0.763
+ },
+ {
+  "name": "B_k0518.jpg",
+  "team": "red",
+  "badge": [
+   245,
+   1382
+  ],
+  "cls": "giant",
+  "box": [
+   190,
+   1436,
+   214,
+   198
+  ],
+  "score": 71552336,
+  "runner": "black_knight",
+  "margin": 0.173
+ },
+ {
+  "name": "B_k0518.jpg",
+  "team": "red",
+  "badge": [
+   275,
+   1293
+  ],
+  "cls": "dark_witch",
+  "box": [
+   207,
+   1365,
+   178,
+   252
+  ],
+  "score": 44966280,
+  "runner": "black_knight",
+  "margin": 0.053
+ },
+ {
+  "name": "B_k0518.jpg",
+  "team": "red",
+  "badge": [
+   379,
+   1521
+  ],
+  "cls": "black_knight",
+  "box": [
+   231,
+   1497,
+   218,
+   198
+  ],
+  "score": 28956320,
+  "runner": "dark_witch",
+  "margin": 0.011
+ },
+ {
+  "name": "B_k0518.jpg",
+  "team": "red",
+  "badge": [
+   459,
+   1590
+  ],
+  "cls": "giant",
+  "box": [
+   353,
+   1566,
+   174,
+   164
+  ],
+  "score": 13204912,
+  "runner": "firecracker_dl",
+  "margin": 0.209
+ },
+ {
+  "name": "B_k0518.jpg",
+  "team": "red",
+  "badge": [
+   446,
+   1638
+  ],
+  "cls": "bats",
+  "box": [
+   530,
+   1614,
+   74,
+   106
+  ],
+  "score": 10074192,
+  "runner": "black_knight",
+  "margin": 0.016
+ },
+ {
+  "name": "B_k0540.jpg",
+  "team": "red",
+  "badge": [
+   271,
+   609
+  ],
+  "cls": "giant",
+  "box": [
+   129,
+   587,
+   236,
+   228
+  ],
+  "score": 27252576,
+  "runner": "dark_witch",
+  "margin": 0.321
+ },
+ {
+  "name": "B_k0540.jpg",
+  "team": "blue",
+  "badge": [
+   187,
+   1030
+  ],
+  "cls": "snowman",
+  "box": [
+   186,
+   1056,
+   116,
+   132
+  ],
+  "score": 20936324,
+  "runner": "ice_spirits",
+  "margin": 0.399
+ },
+ {
+  "name": "B_k0540.jpg",
+  "team": "red",
+  "badge": [
+   197,
+   972
+  ],
+  "cls": "bats",
+  "box": [
+   186,
+   1024,
+   108,
+   66
+  ],
+  "score": 7247258,
+  "runner": "firecracker_dl",
+  "margin": 0.278
+ },
+ {
+  "name": "B_k0544.jpg",
+  "team": "blue",
+  "badge": [
+   493,
+   1278
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   479,
+   1296,
+   156,
+   250
+  ],
+  "score": 50912664,
+  "runner": "witch",
+  "margin": 0.679
+ },
+ {
+  "name": "B_k0544.jpg",
+  "team": "red",
+  "badge": [
+   201,
+   1135
+  ],
+  "cls": "giant",
+  "box": [
+   166,
+   1137,
+   192,
+   200
+  ],
+  "score": 49392464,
+  "runner": "black_knight",
+  "margin": 0.616
+ },
+ {
+  "name": "B_k0554.jpg",
+  "team": "red",
+  "badge": [
+   375,
+   406
+  ],
+  "cls": "dark_witch",
+  "box": [
+   327,
+   396,
+   90,
+   208
+  ],
+  "score": 25383976,
+  "runner": "black_knight",
+  "margin": 0.03
+ },
+ {
+  "name": "B_k0554.jpg",
+  "team": "red",
+  "badge": [
+   381,
+   597
+  ],
+  "cls": "bats",
+  "box": [
+   373,
+   611,
+   56,
+   58
+  ],
+  "score": 4090567,
+  "runner": "firecracker_dl",
+  "margin": 0.452
+ },
+ {
+  "name": "B_k0554.jpg",
+  "team": "red",
+  "badge": [
+   656,
+   667
+  ],
+  "cls": "bats",
+  "box": [
+   652,
+   669,
+   46,
+   48
+  ],
+  "score": 3274613,
+  "runner": "firecracker_dl",
+  "margin": 0.807
+ },
+ {
+  "name": "B_k0557.jpg",
+  "team": "red",
+  "badge": [
+   155,
+   1062
+  ],
+  "cls": "dark_witch",
+  "box": [
+   98,
+   1106,
+   178,
+   218
+  ],
+  "score": 20818364,
+  "runner": "black_knight",
+  "margin": 0.041
+ },
+ {
+  "name": "B_k0557.jpg",
+  "team": "blue",
+  "badge": [
+   251,
+   1310
+  ],
+  "cls": "witch",
+  "box": [
+   244,
+   1300,
+   98,
+   194
+  ],
+  "score": 19696668,
+  "runner": "ice_spirits",
+  "margin": 0.738
+ },
+ {
+  "name": "B_k0557.jpg",
+  "team": "red",
+  "badge": [
+   278,
+   914
+  ],
+  "cls": "dark_witch",
+  "box": [
+   234,
+   896,
+   102,
+   230
+  ],
+  "score": 9709380,
+  "runner": "bats",
+  "margin": 0.341
+ },
+ {
+  "name": "B_k0557.jpg",
+  "team": "red",
+  "badge": [
+   282,
+   1027
+  ],
+  "cls": "bats",
+  "box": [
+   232,
+   1033,
+   62,
+   82
+  ],
+  "score": 4833082,
+  "runner": "black_knight",
+  "margin": 0.091
+ },
+ {
+  "name": "B_k0560.jpg",
+  "team": "red",
+  "badge": [
+   511,
+   589
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   473,
+   611,
+   86,
+   102
+  ],
+  "score": 25816294,
+  "runner": "electro_wizard",
+  "margin": 0.523
+ },
+ {
+  "name": "B_k0560.jpg",
+  "team": "blue",
+  "badge": [
+   248,
+   1260
+  ],
+  "cls": "witch",
+  "box": [
+   262,
+   1272,
+   94,
+   182
+  ],
+  "score": 25041416,
+  "runner": "building_inferno_tower",
+  "margin": 0.399
+ },
+ {
+  "name": "B_k0560.jpg",
+  "team": "red",
+  "badge": [
+   306,
+   894
+  ],
+  "cls": "black_knight",
+  "box": [
+   200,
+   880,
+   136,
+   182
+  ],
+  "score": 24127144,
+  "runner": "dark_witch",
+  "margin": 0.091
+ },
+ {
+  "name": "B_k0560.jpg",
+  "team": "red",
+  "badge": [
+   289,
+   956
+  ],
+  "cls": "black_knight",
+  "box": [
+   291,
+   962,
+   98,
+   146
+  ],
+  "score": 17616952,
+  "runner": "firecracker_dl",
+  "margin": 0.231
+ },
+ {
+  "name": "B_k0560.jpg",
+  "team": "blue",
+  "badge": [
+   180,
+   937
+  ],
+  "cls": "witch",
+  "box": [
+   164,
+   913,
+   120,
+   108
+  ],
+  "score": 10618856,
+  "runner": "building_xbow",
+  "margin": 0.067
+ },
+ {
+  "name": "B_k0560.jpg",
+  "team": "red",
+  "badge": [
+   319,
+   1062
+  ],
+  "cls": "black_knight",
+  "box": [
+   247,
+   1038,
+   112,
+   132
+  ],
+  "score": 9618428,
+  "runner": "bats",
+  "margin": 0.179
+ },
+ {
+  "name": "B_k0565.jpg",
+  "team": "red",
+  "badge": [
+   249,
+   1073
+  ],
+  "cls": "balloon",
+  "box": [
+   244,
+   1073,
+   184,
+   170
+  ],
+  "score": 58624888,
+  "runner": "giant",
+  "margin": 0.108
+ },
+ {
+  "name": "B_k0565.jpg",
+  "team": "red",
+  "badge": [
+   178,
+   874
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   184,
+   878,
+   100,
+   120
+  ],
+  "score": 10358788,
+  "runner": "dark_witch",
+  "margin": 0.125
+ },
+ {
+  "name": "B_k0565.jpg",
+  "team": "red",
+  "badge": [
+   357,
+   849
+  ],
+  "cls": "bats",
+  "box": [
+   359,
+   875,
+   36,
+   92
+  ],
+  "score": 3655299,
+  "runner": "electro_wizard",
+  "margin": 0.46
+ },
+ {
+  "name": "B_k0576.jpg",
+  "team": "red",
+  "badge": [
+   243,
+   932
+  ],
+  "cls": "giant",
+  "box": [
+   160,
+   932,
+   198,
+   188
+  ],
+  "score": 42590496,
+  "runner": "black_knight",
+  "margin": 0.38
+ },
+ {
+  "name": "B_k0576.jpg",
+  "team": "red",
+  "badge": [
+   148,
+   690
+  ],
+  "cls": "black_knight",
+  "box": [
+   136,
+   770,
+   122,
+   244
+  ],
+  "score": 34534792,
+  "runner": "giant",
+  "margin": 0.169
+ },
+ {
+  "name": "B_k0576.jpg",
+  "team": "red",
+  "badge": [
+   247,
+   745
+  ],
+  "cls": "black_knight",
+  "box": [
+   140,
+   813,
+   182,
+   156
+  ],
+  "score": 34353752,
+  "runner": "giant",
+  "margin": 0.031
+ },
+ {
+  "name": "B_k0576.jpg",
+  "team": "red",
+  "badge": [
+   153,
+   814
+  ],
+  "cls": "giant",
+  "box": [
+   138,
+   894,
+   136,
+   200
+  ],
+  "score": 30885640,
+  "runner": "black_knight",
+  "margin": 0.042
+ },
+ {
+  "name": "B_k0576.jpg",
+  "team": "red",
+  "badge": [
+   151,
+   1026
+  ],
+  "cls": "bats",
+  "box": [
+   220,
+   1004,
+   82,
+   54
+  ],
+  "score": 10965126,
+  "runner": "firecracker_dl",
+  "margin": 0.034
+ },
+ {
+  "name": "B_k0580.jpg",
+  "team": "red",
+  "badge": [
+   104,
+   954
+  ],
+  "cls": "balloon",
+  "box": [
+   76,
+   966,
+   164,
+   152
+  ],
+  "score": 78187280,
+  "runner": "giant",
+  "margin": 0.717
+ },
+ {
+  "name": "B_k0580.jpg",
+  "team": "blue",
+  "badge": [
+   378,
+   1247
+  ],
+  "cls": "witch",
+  "box": [
+   378,
+   1235,
+   116,
+   208
+  ],
+  "score": 31211544,
+  "runner": "ice_spirits",
+  "margin": 0.48
+ },
+ {
+  "name": "B_k0580.jpg",
+  "team": "red",
+  "badge": [
+   231,
+   1059
+  ],
+  "cls": "balloon",
+  "box": [
+   110,
+   1035,
+   164,
+   152
+  ],
+  "score": 22348056,
+  "runner": "dark_witch",
+  "margin": 0.5
+ },
+ {
+  "name": "B_k0580.jpg",
+  "team": "red",
+  "badge": [
+   420,
+   978
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   400,
+   992,
+   84,
+   86
+  ],
+  "score": 5718543,
+  "runner": "bats",
+  "margin": 0.133
+ },
+ {
+  "name": "B_k0623.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1278
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1296,
+   156,
+   250
+  ],
+  "score": 67056256,
+  "runner": "witch",
+  "margin": 0.817
+ },
+ {
+  "name": "B_k0623.jpg",
+  "team": "red",
+  "badge": [
+   769,
+   1193
+  ],
+  "cls": "giant",
+  "box": [
+   735,
+   1179,
+   186,
+   176
+  ],
+  "score": 51904824,
+  "runner": "black_knight",
+  "margin": 0.47
+ },
+ {
+  "name": "B_k0623.jpg",
+  "team": "red",
+  "badge": [
+   918,
+   1124
+  ],
+  "cls": "giant",
+  "box": [
+   914,
+   1124,
+   180,
+   178
+  ],
+  "score": 30919152,
+  "runner": "firecracker_dl",
+  "margin": 0.304
+ },
+ {
+  "name": "B_k0637.jpg",
+  "team": "red",
+  "badge": [
+   196,
+   661
+  ],
+  "cls": "giant",
+  "box": [
+   104,
+   671,
+   228,
+   228
+  ],
+  "score": 71296640,
+  "runner": "balloon",
+  "margin": 0.5
+ },
+ {
+  "name": "B_k0637.jpg",
+  "team": "red",
+  "badge": [
+   868,
+   785
+  ],
+  "cls": "giant",
+  "box": [
+   786,
+   793,
+   198,
+   188
+  ],
+  "score": 45468872,
+  "runner": "black_knight",
+  "margin": 0.357
+ },
+ {
+  "name": "B_k0637.jpg",
+  "team": "red",
+  "badge": [
+   475,
+   614
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   431,
+   626,
+   92,
+   110
+  ],
+  "score": 13836024,
+  "runner": "bats",
+  "margin": 0.312
+ },
+ {
+  "name": "B_k0640.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1278
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1296,
+   156,
+   250
+  ],
+  "score": 70369608,
+  "runner": "witch",
+  "margin": 0.733
+ },
+ {
+  "name": "B_k0640.jpg",
+  "team": "red",
+  "badge": [
+   702,
+   1148
+  ],
+  "cls": "giant",
+  "box": [
+   680,
+   1150,
+   198,
+   192
+  ],
+  "score": 60903712,
+  "runner": "balloon",
+  "margin": 0.059
+ },
+ {
+  "name": "B_k0640.jpg",
+  "team": "red",
+  "badge": [
+   889,
+   991
+  ],
+  "cls": "balloon",
+  "box": [
+   827,
+   1001,
+   164,
+   152
+  ],
+  "score": 51854616,
+  "runner": "giant",
+  "margin": 0.536
+ },
+ {
+  "name": "B_k0640.jpg",
+  "team": "red",
+  "badge": [
+   182,
+   802
+  ],
+  "cls": "dark_witch",
+  "box": [
+   136,
+   790,
+   98,
+   220
+  ],
+  "score": 26800108,
+  "runner": "black_knight",
+  "margin": 0.028
+ },
+ {
+  "name": "B_k0640.jpg",
+  "team": "red",
+  "badge": [
+   94,
+   862
+  ],
+  "cls": "black_knight",
+  "box": [
+   144,
+   852,
+   100,
+   164
+  ],
+  "score": 21124064,
+  "runner": "electro_wizard",
+  "margin": 0.208
+ },
+ {
+  "name": "B_k0640.jpg",
+  "team": "red",
+  "badge": [
+   858,
+   847
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   848,
+   861,
+   90,
+   108
+  ],
+  "score": 15221548,
+  "runner": "black_knight",
+  "margin": 0.215
+ },
+ {
+  "name": "B_k0640.jpg",
+  "team": "red",
+  "badge": [
+   275,
+   857
+  ],
+  "cls": "dark_witch",
+  "box": [
+   165,
+   833,
+   148,
+   182
+  ],
+  "score": 14458476,
+  "runner": "black_knight",
+  "margin": 0.34
+ },
+ {
+  "name": "B_k0640.jpg",
+  "team": "red",
+  "badge": [
+   232,
+   1132
+  ],
+  "cls": "dark_witch",
+  "box": [
+   238,
+   1212,
+   90,
+   208
+  ],
+  "score": 3496842,
+  "runner": "bats",
+  "margin": 0.379
+ },
+ {
+  "name": "B_k0640.jpg",
+  "team": "red",
+  "badge": [
+   189,
+   1098
+  ],
+  "cls": "bats",
+  "box": [
+   228,
+   1150,
+   50,
+   48
+  ],
+  "score": 2312784,
+  "runner": "firecracker_dl",
+  "margin": 1.605
+ },
+ {
+  "name": "B_k0640.jpg",
+  "team": "red",
+  "badge": [
+   230,
+   1047
+  ],
+  "cls": "bats",
+  "box": [
+   284,
+   1089,
+   52,
+   54
+  ],
+  "score": 1877498,
+  "runner": "firecracker_dl",
+  "margin": 1.525
+ },
+ {
+  "name": "B_k0643.jpg",
+  "team": "blue",
+  "badge": [
+   556,
+   1278
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   542,
+   1296,
+   156,
+   250
+  ],
+  "score": 42047288,
+  "runner": "building_xbow",
+  "margin": 0.644
+ },
+ {
+  "name": "B_k0643.jpg",
+  "team": "red",
+  "badge": [
+   938,
+   1049
+  ],
+  "cls": "black_knight",
+  "box": [
+   914,
+   1033,
+   182,
+   156
+  ],
+  "score": 21708432,
+  "runner": "dark_witch",
+  "margin": 0.057
+ },
+ {
+  "name": "B_k0643.jpg",
+  "team": "red",
+  "badge": [
+   846,
+   1033
+  ],
+  "cls": "dark_witch",
+  "box": [
+   886,
+   1065,
+   104,
+   236
+  ],
+  "score": 20927528,
+  "runner": "black_knight",
+  "margin": 0.122
+ },
+ {
+  "name": "B_k0643.jpg",
+  "team": "red",
+  "badge": [
+   180,
+   1333
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   182,
+   1341,
+   100,
+   108
+  ],
+  "score": 11842300,
+  "runner": "electro_wizard",
+  "margin": 0.07
+ },
+ {
+  "name": "B_k0650.jpg",
+  "team": "red",
+  "badge": [
+   898,
+   1326
+  ],
+  "cls": "giant",
+  "box": [
+   856,
+   1386,
+   150,
+   224
+  ],
+  "score": 55490200,
+  "runner": "dark_witch",
+  "margin": 0.655
+ },
+ {
+  "name": "B_k0650.jpg",
+  "team": "red",
+  "badge": [
+   666,
+   1522
+  ],
+  "cls": "giant",
+  "box": [
+   656,
+   1542,
+   186,
+   176
+  ],
+  "score": 20745940,
+  "runner": "black_knight",
+  "margin": 0.575
+ },
+ {
+  "name": "B_k0660.jpg",
+  "team": "red",
+  "badge": [
+   802,
+   1426
+  ],
+  "cls": "giant",
+  "box": [
+   794,
+   1426,
+   216,
+   236
+  ],
+  "score": 61155504,
+  "runner": "balloon",
+  "margin": 0.561
+ },
+ {
+  "name": "B_k0660.jpg",
+  "team": "red",
+  "badge": [
+   833,
+   596
+  ],
+  "cls": "giant",
+  "box": [
+   831,
+   618,
+   204,
+   226
+  ],
+  "score": 38983824,
+  "runner": "firecracker_dl",
+  "margin": 0.596
+ },
+ {
+  "name": "B_k0660.jpg",
+  "team": "blue",
+  "badge": [
+   312,
+   674
+  ],
+  "cls": "witch",
+  "box": [
+   296,
+   674,
+   128,
+   190
+  ],
+  "score": 28103600,
+  "runner": "building_xbow",
+  "margin": 0.55
+ },
+ {
+  "name": "B_k0660.jpg",
+  "team": "red",
+  "badge": [
+   776,
+   403
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   740,
+   425,
+   86,
+   102
+  ],
+  "score": 20076380,
+  "runner": "bats",
+  "margin": 0.267
+ },
+ {
+  "name": "B_k0660.jpg",
+  "team": "red",
+  "badge": [
+   735,
+   1590
+  ],
+  "cls": "giant",
+  "box": [
+   725,
+   1582,
+   156,
+   192
+  ],
+  "score": 9849384,
+  "runner": "electro_wizard",
+  "margin": 0.247
+ },
+ {
+  "name": "B_k0666.jpg",
+  "team": "red",
+  "badge": [
+   580,
+   1281
+  ],
+  "cls": "balloon",
+  "box": [
+   520,
+   1299,
+   164,
+   152
+  ],
+  "score": 90543416,
+  "runner": "giant",
+  "margin": 0.358
+ },
+ {
+  "name": "B_k0666.jpg",
+  "team": "red",
+  "badge": [
+   575,
+   1410
+  ],
+  "cls": "giant",
+  "box": [
+   465,
+   1454,
+   200,
+   238
+  ],
+  "score": 28525464,
+  "runner": "balloon",
+  "margin": 0.556
+ },
+ {
+  "name": "B_k0666.jpg",
+  "team": "blue",
+  "badge": [
+   832,
+   1272
+  ],
+  "cls": "snowman",
+  "box": [
+   832,
+   1298,
+   116,
+   132
+  ],
+  "score": 23479752,
+  "runner": "ice_spirits",
+  "margin": 0.604
+ },
+ {
+  "name": "B_k0666.jpg",
+  "team": "red",
+  "badge": [
+   882,
+   1031
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   880,
+   1049,
+   96,
+   114
+  ],
+  "score": 16807682,
+  "runner": "electro_wizard",
+  "margin": 0.032
+ },
+ {
+  "name": "B_k0666.jpg",
+  "team": "blue",
+  "badge": [
+   431,
+   1427
+  ],
+  "cls": "building_inferno_tower",
+  "box": [
+   417,
+   1445,
+   156,
+   250
+  ],
+  "score": 12257656,
+  "runner": "ice_spirits",
+  "margin": 0.016
+ },
+ {
+  "name": "B_k0709.jpg",
+  "team": "red",
+  "badge": [
+   706,
+   349
+  ],
+  "cls": "dark_witch",
+  "box": [
+   696,
+   341,
+   86,
+   196
+  ],
+  "score": 21184244,
+  "runner": "black_knight",
+  "margin": 0.011
+ },
+ {
+  "name": "B_k0709.jpg",
+  "team": "red",
+  "badge": [
+   748,
+   440
+  ],
+  "cls": "black_knight",
+  "box": [
+   674,
+   416,
+   120,
+   142
+  ],
+  "score": 20519904,
+  "runner": "electro_wizard",
+  "margin": 0.2
+ },
+ {
+  "name": "B_k0709.jpg",
+  "team": "red",
+  "badge": [
+   921,
+   636
+  ],
+  "cls": "black_knight",
+  "box": [
+   845,
+   710,
+   128,
+   150
+  ],
+  "score": 4410644,
+  "runner": "bats",
+  "margin": 0.019
+ },
+ {
+  "name": "B_k0709.jpg",
+  "team": "red",
+  "badge": [
+   531,
+   512
+  ],
+  "cls": "bats",
+  "box": [
+   517,
+   504,
+   52,
+   54
+  ],
+  "score": 4124381,
+  "runner": "electro_wizard",
+  "margin": 1.15
+ },
+ {
+  "name": "B_k0716.jpg",
+  "team": "red",
+  "badge": [
+   691,
+   1199
+  ],
+  "cls": "dark_witch",
+  "box": [
+   735,
+   1231,
+   118,
+   264
+  ],
+  "score": 24413644,
+  "runner": "black_knight",
+  "margin": 0.328
+ },
+ {
+  "name": "B_k0716.jpg",
+  "team": "red",
+  "badge": [
+   739,
+   1326
+  ],
+  "cls": "dark_witch",
+  "box": [
+   749,
+   1302,
+   110,
+   248
+  ],
+  "score": 16120684,
+  "runner": "black_knight",
+  "margin": 0.254
+ },
+ {
+  "name": "B_k0716.jpg",
+  "team": "red",
+  "badge": [
+   934,
+   1185
+  ],
+  "cls": "dark_witch",
+  "box": [
+   860,
+   1163,
+   90,
+   208
+  ],
+  "score": 5747960,
+  "runner": "black_knight",
+  "margin": 0.245
+ },
+ {
+  "name": "B_k0716.jpg",
+  "team": "red",
+  "badge": [
+   961,
+   1401
+  ],
+  "cls": "bats",
+  "box": [
+   951,
+   1391,
+   60,
+   56
+  ],
+  "score": 3595258,
+  "runner": "firecracker_dl",
+  "margin": 0.799
+ },
+ {
+  "name": "B_k0719.jpg",
+  "team": "red",
+  "badge": [
+   816,
+   1473
+  ],
+  "cls": "giant",
+  "box": [
+   820,
+   1463,
+   212,
+   198
+  ],
+  "score": 58932392,
+  "runner": "balloon",
+  "margin": 0.434
+ },
+ {
+  "name": "B_k0719.jpg",
+  "team": "red",
+  "badge": [
+   906,
+   1326
+  ],
+  "cls": "giant",
+  "box": [
+   876,
+   1372,
+   124,
+   230
+  ],
+  "score": 56030384,
+  "runner": "black_knight",
+  "margin": 0.597
+ },
+ {
+  "name": "B_k0719.jpg",
+  "team": "red",
+  "badge": [
+   701,
+   1489
+  ],
+  "cls": "giant",
+  "box": [
+   711,
+   1487,
+   212,
+   198
+  ],
+  "score": 28789280,
+  "runner": "black_knight",
+  "margin": 0.228
+ },
+ {
+  "name": "B_k0719.jpg",
+  "team": "red",
+  "badge": [
+   623,
+   1515
+  ],
+  "cls": "black_knight",
+  "box": [
+   611,
+   1507,
+   160,
+   138
+  ],
+  "score": 24246104,
+  "runner": "giant",
+  "margin": 0.263
+ },
+ {
+  "name": "B_k0719.jpg",
+  "team": "red",
+  "badge": [
+   780,
+   1589
+  ],
+  "cls": "giant",
+  "box": [
+   828,
+   1565,
+   138,
+   194
+  ],
+  "score": 15965788,
+  "runner": "black_knight",
+  "margin": 0.278
+ },
+ {
+  "name": "B_k0719.jpg",
+  "team": "red",
+  "badge": [
+   687,
+   1580
+  ],
+  "cls": "firecracker_dl",
+  "box": [
+   631,
+   1558,
+   100,
+   108
+  ],
+  "score": 13707564,
+  "runner": "electro_wizard",
+  "margin": 0.146
+ },
+ {
+  "name": "B_k0719.jpg",
+  "team": "red",
+  "badge": [
+   747,
+   1642
+  ],
+  "cls": "black_knight",
+  "box": [
+   691,
+   1618,
+   120,
+   148
+  ],
+  "score": 9967632,
+  "runner": "electro_wizard",
+  "margin": 0.439
+ },
+ {
+  "name": "B_k0722.jpg",
+  "team": "red",
+  "badge": [
+   776,
+   1409
+  ],
+  "cls": "giant",
+  "box": [
+   788,
+   1427,
+   216,
+   236
+  ],
+  "score": 80294608,
+  "runner": "black_knight",
+  "margin": 0.26
+ },
+ {
+  "name": "B_k0722.jpg",
+  "team": "red",
+  "badge": [
+   654,
+   1513
+  ],
+  "cls": "giant",
+  "box": [
+   502,
+   1583,
+   228,
+   228
+  ],
+  "score": 73322576,
+  "runner": "black_knight",
+  "margin": 0.511
+ },
+ {
+  "name": "B_k0722.jpg",
+  "team": "red",
+  "badge": [
+   700,
+   1566
+  ],
+  "cls": "giant",
+  "box": [
+   560,
+   1598,
+   202,
+   238
+  ],
+  "score": 49108768,
+  "runner": "black_knight",
+  "margin": 0.133
+ },
+ {
+  "name": "B_k0722.jpg",
+  "team": "red",
+  "badge": [
+   761,
+   1581
+  ],
+  "cls": "black_knight",
+  "box": [
+   641,
+   1589,
+   172,
+   188
+  ],
+  "score": 37503824,
+  "runner": "giant",
+  "margin": 0.125
+ },
+ {
+  "name": "B_k0722.jpg",
+  "team": "red",
+  "badge": [
+   745,
+   1674
+  ],
+  "cls": "black_knight",
+  "box": [
+   637,
+   1650,
+   144,
+   194
+  ],
+  "score": 36074112,
+  "runner": "giant",
+  "margin": 0.296
+ },
+ {
+  "name": "B_k0722.jpg",
+  "team": "red",
+  "badge": [
+   795,
+   1701
+  ],
+  "cls": "electro_wizard",
+  "box": [
+   721,
+   1681,
+   100,
+   112
+  ],
+  "score": 13257854,
+  "runner": "bats",
+  "margin": 0.229
+ }
+]

@@ -1,0 +1,57 @@
+{
+ "_doc": "All pixel geometry below is in the REFERENCE frame (1180x2556, the iPhone recordings the pipeline was built on). A device screen is mapped into it with ref_from_device = [sx, sy, ox, oy]: x_ref = sx * x_dev + ox, y_ref = sy * y_dev + oy. Calibrate once per device from a screenshot (live/README.md). ref_size may be wider than 1180 for wider screens (more side scenery); arena geometry is absolute, so it is unaffected. card_scale = hand card size relative to the iPhone templates.",
+ "ref_size": [
+  1260,
+  2556
+ ],
+ "ref_from_device": [
+  0.9075,
+  0.9075,
+  -63.0,
+  176.0
+ ],
+ "hand_slots": [
+  [
+   344,
+   2245
+  ],
+  [
+   591,
+   2245
+  ],
+  [
+   837,
+   2245
+  ],
+  [
+   1082,
+   2245
+  ]
+ ],
+ "next_card": [
+  59,
+  2406
+ ],
+ "card_box": [
+  200,
+  250
+ ],
+ "elixir_bar": {
+  "x0": 285,
+  "x1": 1200,
+  "rows": [
+   2430,
+   2445,
+   2460
+  ]
+ },
+ "decision_interval": 0.5,
+ "adb_serial": "<windows-ip>:5556",
+ "tap_pause": 0.08,
+ "_device": "BlueStacks 5 on the Windows PC (set adb_serial to its LAN address), portrait 1440x2560, calibrated 2026-11-29 from live/calib/battle0.png",
+ "card_scale": 1.1,
+ "device_size": [
+  1440,
+  2560
+ ]
+}

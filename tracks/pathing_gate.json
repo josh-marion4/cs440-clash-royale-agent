@@ -1,0 +1,22 @@
+{
+ "buildings-only, ground": {
+  "placeholder": 2.18,
+  "fitted": 2.18,
+  "n": 98
+ },
+ "buildings-only, air": {
+  "placeholder": 5.19,
+  "fitted": 3.26,
+  "n": 25
+ },
+ "any-target, ground": {
+  "placeholder": 3.18,
+  "fitted": 3.42,
+  "n": 311
+ },
+ "any-target, air": {
+  "placeholder": 4.3,
+  "fitted": 3.3,
+  "n": 33
+ }
+}

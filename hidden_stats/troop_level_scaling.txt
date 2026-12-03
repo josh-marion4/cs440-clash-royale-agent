@@ -1,0 +1,129 @@
+*** THIS COULD BE OUTDATED SO VERIFY WHEN POSSIBLE ***
+
+Hey, everybody, I am doing something a bit different than the usual card ideas and balance ideas. I am going to teach you on how to calculate leveling in Clash Royale. (Health and Damage only)
+
+First I would like to thank MagmaHound for teaching me this method
+
+
+Contents
+1	Leveling system of the Cards
+1.1	S X M ÷ 100 = Stat of a certain level of a card
+2	Leveling system of the Princess and King's Tower
+2.1	S X M ÷ 100 = Stat of a certain level of a card
+Leveling system of the Cards
+In most cases, the leveling system of this game (Cards) focuses on this table.
+
+Level	M
+1	100
+2	110
+3	121
+4	133
+5	146
+6	160
+7	176
+8	193
+9	212
+10	233
+11	256
+12	281
+13	309
+14	339
+So I made an equation (Which is my version of Magmahound's equation) that will be able to calculate the health and damage for most cards in Clash Royale
+
+S= Stat of that card (Health or damage)
+
+M= the level of a card
+
+S X M ÷ 100 = Stat of a certain level of a card
+This equation only works if you know a 'stat' of a lv 1 card and you are looking to find a stat of a card level that is higher than lv 1
+
+When your answer is a decimal always round down the answer to the lower integer.
+
+This equation can only calculate the stat of one stat at a time so you cannot use this equation to calculate health and damage of a card at the same time.
+
+e.g
+
+Lv 1 Knight Health = 660
+
+Try to find the health of a lv 7 Knight
+
+S X M ÷ 100
+
+660 X 176 ÷ 100 = 1161.6 
+
+Final Answer = 1161
+
+e.g
+
+Lv 1 Mini P.E.K.K.A damage = 340
+
+Try to find the damage of a lv 8 Mini P.E.K.K.A
+
+S X M ÷ 100
+
+340 X 193 ÷ 100 = 656.2
+
+Final Answer = 656
+
+To calculate dps use this equation
+
+Damage ÷ Hit speed = DPS (round down the answer to the lower integer.)
+
+Leveling system of the Princess and King's Tower
+In the leveling system of this game Princess and King's Tower, both focus on the table below respectively. From lv 1 to lv 9 the Princess Tower's stats increase by about 8% while the King's tower stats increase about 7%, after lv 9 the stats of the Princess and King's Tower increases by 10% like how the regular cards do.
+
+Level	King's Tower (M)	Princess Tower (M)
+1	100	100
+2	107	108
+3	114	116
+4	121	125
+5	129	135
+6	138	145
+7	147	156
+8	157	168
+9	167	181
+10	183	199
+11	201	218
+12	221	239
+13	243	262
+14	267	288
+S X M ÷ 100 = Stat of a certain level of a card
+The equation of finding the level of a Princess and King Tower is the same as the equation above except you have to use this table instead to find M
+
+
+
+e.g
+
+Lv 1 Princess Tower Damage = 50
+
+Try to find the damage of a lv 11 Princess Tower
+
+S X M ÷ 100
+
+50 X 218 ÷ 100 = 109 
+
+Final Answer = 109
+
+e.g
+
+Lv 1 King Tower Health = 2400
+
+Try to find the health of a lv 6 King Tower
+
+S X M ÷ 100
+
+2400 X 138 ÷ 100 = 3312
+
+'Final Answer = '3312
+
+When your answer is a decimal always round down the answer to the lower integer.
+
+However, some exceptions with this equations include spells with durations like Rage, Freeze and the damage of a lv 2 Royal Giant.
+
+For 2v2 king's 'tower' the equation and table are the same as the regular King's Tower but the lv 1 2v2 King's tower has 2880 health and 'decimals always rounds down the answer to the higher integer instead of lower.
+
+
+
+Well I hope I explained it well enough for you to understand if you don't then go to Magmahound's version on this thread
+
+Also if I am wrong please tell me nicely and I will try to improve it

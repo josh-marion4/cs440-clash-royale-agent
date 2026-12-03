@@ -1,0 +1,80 @@
+{
+ "giant": {
+  "f": "frames/B/k0472.jpg",
+  "team": "red",
+  "cx": 880,
+  "ty": 631
+ },
+ "balloon": {
+  "f": "frames/B/k0097.jpg",
+  "team": "red",
+  "cx": 1063,
+  "ty": 775
+ },
+ "firecracker_dl": {
+  "f": "frames/B/k0415.jpg",
+  "team": "red",
+  "cx": 545,
+  "ty": 932
+ },
+ "electro_wizard": {
+  "f": "frames/B/k0482.jpg",
+  "team": "red",
+  "cx": 920,
+  "ty": 1179
+ },
+ "dark_witch": {
+  "f": "frames/A/k0557.jpg",
+  "team": "red",
+  "cx": 895,
+  "ty": 984
+ },
+ "black_knight": {
+  "f": "frames/A/k0109.jpg",
+  "team": "red",
+  "cx": 910,
+  "ty": 742
+ },
+ "bats": {
+  "f": "frames/A/k0070.jpg",
+  "team": "red",
+  "cx": 820,
+  "ty": 877
+ },
+ "elixir_golem": {
+  "f": "frames/B/k0291.jpg",
+  "team": "red",
+  "cx": 909,
+  "ty": 810
+ },
+ "witch": {
+  "f": "frames/A/k0528.jpg",
+  "team": "blue",
+  "cx": 860,
+  "ty": 1291
+ },
+ "snowman": {
+  "f": "frames/A/k0264.jpg",
+  "team": "blue",
+  "cx": 937,
+  "ty": 905
+ },
+ "building_inferno_tower": {
+  "f": "frames/B/k0405.jpg",
+  "team": "blue",
+  "cx": 620,
+  "ty": 1214
+ },
+ "skeleton": {
+  "f": "frames/Bfine/t266_031.jpg",
+  "team": "red",
+  "cx": 820,
+  "ty": 1400
+ },
+ "building_mega_bomb": {
+  "f": "frames/A/k0443.jpg",
+  "team": "blue",
+  "cx": 990,
+  "ty": 1379
+ }
+}

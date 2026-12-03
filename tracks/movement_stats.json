@@ -1,0 +1,30 @@
+{
+ "buildings-only, ground": {
+  "tracks": 246,
+  "speed_median": 0.9,
+  "straightness_median": 0.7,
+  "river_crossings": 142,
+  "on_bridge_share": 0.99
+ },
+ "buildings-only, air": {
+  "tracks": 73,
+  "speed_median": 1.16,
+  "straightness_median": 0.83,
+  "river_crossings": 0,
+  "on_bridge_share": null
+ },
+ "any-target, ground": {
+  "tracks": 825,
+  "speed_median": 1.26,
+  "straightness_median": 0.86,
+  "river_crossings": 421,
+  "on_bridge_share": 0.98
+ },
+ "any-target, air": {
+  "tracks": 114,
+  "speed_median": 0.51,
+  "straightness_median": 0.27,
+  "river_crossings": 0,
+  "on_bridge_share": null
+ }
+}

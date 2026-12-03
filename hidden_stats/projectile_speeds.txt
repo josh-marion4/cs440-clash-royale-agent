@@ -1,0 +1,186 @@
+Search
+Sign In
+Create a Free Account
+Explore
+Cards
+Battle
+Gameplay
+Merge Tactics
+Search
+Sign In
+Create a Free Account
+Home
+
+Explore
+Saved
+Progress
+
+History
+Utilities
+Fandom Four
+
+Settings
+
+More
+Skip to content
+Clash Royale Wiki
+Clash Royale Wiki
+2,006
+pages
+Explore
+Cards
+Battle
+Gameplay
+Merge Tactics
+
+
+in: Blog posts
+Hidden card stats: Projectile travel speeds
+AesDragon
+AesDragon • 7 July 2020 • User blog:AesDragon
+5
+Save
+
+Contents
+1	Introduction
+2	What does speed mean?
+2.1	Projectile travel speed table
+2.1.1	Things of note/takeaways
+Introduction
+Hello! This is a little info series detailing stats in Clash Royale that are not easily accessible to the player. Essentially, these are stats that aren't told to the player via the card info screens. Last week, we looked at the collision radius of all units. In this blog post, we will be going over projectile travel speeds. Thanks to GrandWiz05 for suggesting the initial topic of spell travel speeds.
+
+What does speed mean?
+I'm sure I don't have to define what speed is, so let's change the question for this week. If you don't understand what I'm talking about, here's an example. On the Ice Spirit page, the card stats table says that it has a Very Fast (120) speed. But what exactly does the number "120" mean? Is it a somewhat arbitrary number like mass? The answer to that is no. The speed number refers to how many tiles the unit will travel per minute, assuming they don't stop to attack anything. So if we had an arena that was 120 tiles long, the Ice Spirit would take exactly one minute to get to the end.
+
+Now, while GrandWiz05 suggested "spell travel speed", it's actually a bit of a misnomer; the speed of travelling spells  isn't unique. They use the same kind of measurement as troops do, and fall into the category of projectile speeds. Projectile speeds encompass the travelling spells, the projectiles that ranged units use, and a few melee attacks. These speeds are super, super fast; near instant. For example, the Archers' arrows have a projectile speed of 600. This means that if their target is 1 tile away, it's only going to take the arrow a mere tenth of a second to reach it.
+
+Like with most other hidden mechanics, their effects aren't as visible in the big picture as opposed to micro interactions, but they can absolutely have an effect on a match's outcome. Recently, Orange Juice lost a game in his Ice Wizard draft video . He was so close to winning, since both of his opponent's towers were almost completely destroyed. But, because of the Lava Hound's comparably slower projectile attack, it doesn't land the finishing blow on his opponent's left tower and doesn't force a Sudden Death situation before the match ends. If projectile speed was actually instant, OJ would have certainly won the match.
+
+With that being said, here's the hidden speed table!
+
+Projectile travel speed table
+Card	Projectile type	Travel speed (tiles per minute) 
+Arrows	Spell	1100
+Minions	Attack	1000
+Archers	Attack	600
+Fireball	Spell	600
+Musketeer	Attack	1000
+Wall Breakers	Attack	1000
+Baby Dragon	Attack	1000
+Spear Goblins	Attack	500
+Goblin Barrel	Spell	400
+Hunter	Attack	550
+Bomber	Attack	400
+Witch	Attack	600
+Cannon	Attack	1000
+Barbarian Barrel	Spell	200
+Mega Minion	Attack	1000
+Lightning*	Spell	500
+Miner	Burrow	650
+Lava Hound	Attack	400
+Lava Pups	Attack	500
+Fire Spirits	Attack	400
+Wizard	Attack	600
+Magic Archer	Attack	1000
+Mortar	Attack	300
+Rocket	Spell	350
+Flying Machine	Attack	800
+X-Bow	Attack	1400
+The Log	Spell	200
+Royal Giant	Attack	1000
+Mega Knight*	Spawn	1000
+Princess	Attack	600
+Giant Snowball	Spell	800
+Ice Spirit	Attack	400
+Bowler	Attack	170
+Ice Wizard	Attack	700
+Rascal Girls	Attack	800
+Dart Goblin	Attack	800
+Firecracker (rocket)	Attack	400
+Firecracker (shrapnel)	Attack	550
+Heal Spirit	Attack	400
+Bomb Tower	Attack	400
+Cannon Cart	Attack	1000
+Fisherman (hook)	Attack	800
+Ram Rider (rider)	Attack	600
+Electro Dragon	Attack	2000
+Sparky	Attack	1400
+Royal Delivery	Spell	5000
+Skeleton Dragons	Attack	500
+Executioner	Attack	550
+King's Tower	Attack	1000
+Princess Tower	Attack	600
+Things of note/takeaways
+The Miner's burrowing speed isn't a projectile, but I thought I should include it anyways since these are "special" speeds.
+The Log and the Barbarian Barrel have a faster projectile speed upon deployment (when they are still in the air without a hitbox). This is 360 tiles per minute.
+Wall Breakers, Minions, and Mega Minion are the only troops where their regular melee attack is a projectile. If you think about it, Wall Breakers do drop their bombs on the tower, and Minions and Mega Minion used to be ranged troops, so it's not too out of the ordinary.
+What is out of the ordinary are the fact that Mega Knight's spawn and the Lightning have travel speeds (see the * I marked them with?). The Mega Knight definitely doesn't throw his spiked hands, and doesn't the Lightning have the same instant deployment as the Zap? The Mega Knight's spawn attack isn't instant like the Electro Wizard's, so that could be why it has a projectile speed (think of a huge cannonball falling from the sky). As for Lightning... I'm stumped. I had an explanation here before, but it didn't really make sense. If I do find a better answer, I'll be sure to update this part.
+"Why is the Royal Delivery's projectile speed so fast?" I have two possible answers for this.
+The Royal Delivery has an initial cast delay of 2.05 seconds. It doesn't actually spawn until the last 0.95 seconds, so it's super fast either to compensate, or to make the spell look more convincing.
+Or, it's a typo from my source, and the actual travel speed is something like 500. (The above would still hold true.)
+Categories
+Community content is available under CC-BY-SA unless otherwise noted.
+More Fandoms
+Fantasy Clash Royale
+5 Comments
+
+Join the conversation
+Sign in to read what others are saying and share your thoughts.
+SIGN IN
+
+Don't have account? Register now
+
+New to Fandom? Let's make it official.
+Create your free account and dive into the worlds you love with fans who love them too.
+
+Continue with Email
+
+Recent Images
+Giant Evolution P2 4K.png
+Giant/Evolution
+11/15/2026
+IMG 4419.png
+Crown Series
+11/14/2026
+IMG 4417.png
+Crown Series
+11/14/2026
+
+Fandom logo
+Explore properties
+Fandom
+Fanatical
+GameSpot
+Metacritic
+TV Guide
+Honest Entertainment
+Follow Us
+Overview
+What is Fandom?
+Essentials
+About
+Careers
+Press
+Contact
+Terms of Use
+Privacy Policy
+Digital Services Act
+Global Sitemap
+Local Sitemap
+Cookie Preferences
+Your Privacy Choices
+Community
+Community Central
+Support
+Help
+Accessibility Statement
+Advertise
+Media Kit
+Contact
+Fandom Apps
+Take your favorite fandoms with you and never miss a beat.
+Fandom App logo
+Store icon
+Store icon
+Clash Royale Wiki is a Fandom Games Community.
+View Mobile Site

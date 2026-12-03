@@ -1,0 +1,12 @@
+{
+ "_doc": "All pixel geometry below is in the REFERENCE frame (1180x2556, the iPhone recordings the pipeline was built on). A device screen is mapped into it with ref_from_device = [sx, sy, ox, oy]: x_ref = sx * x_dev + ox, y_ref = sy * y_dev + oy. Calibrate once per device from a screenshot (live/README.md).",
+ "ref_size": [1180, 2556],
+ "ref_from_device": [1.0, 1.0, 0.0, 0.0],
+ "hand_slots": [[368, 2270], [590, 2270], [812, 2270], [1034, 2270]],
+ "next_card": [110, 2410],
+ "card_box": [200, 250],
+ "elixir_bar": {"x0": 310, "x1": 1140, "rows": [2435, 2445, 2455]},
+ "decision_interval": 0.5,
+ "adb_serial": "",
+ "tap_pause": 0.08
+}

@@ -1,0 +1,88 @@
+{
+ "_note": "Sprite-to-screen scale per class at 1180-wide frames (atlas sheets are rendered at different resolutions, so one global scale does not fit). sizes.json = scale x median crop height in bodies/. Method: 'fit' = median of badge-anchored template fits (score: how much better the sprite explains the frame than the empty arena), outliers checked by eye; 'ladder' = by eye against a scale ladder; 'sheet' = same atlas sheet as a measured class; 'fallback' = median of measured classes, NOT verified on footage.",
+ "giant": {
+  "scale": 1.4,
+  "method": "fit",
+  "n": 10
+ },
+ "balloon": {
+  "scale": 1.35,
+  "method": "fit",
+  "n": 9
+ },
+ "snowman": {
+  "scale": 1.4,
+  "method": "fit",
+  "n": 7
+ },
+ "electro_wizard": {
+  "scale": 1.45,
+  "method": "fit",
+  "n": 4
+ },
+ "dark_witch": {
+  "scale": 1.3,
+  "method": "fit",
+  "n": 2
+ },
+ "black_knight": {
+  "scale": 1.25,
+  "method": "fit",
+  "n": 6
+ },
+ "building_inferno_tower": {
+  "scale": 1.25,
+  "method": "fit",
+  "n": 6
+ },
+ "witch": {
+  "scale": 1.05,
+  "method": "fit",
+  "n": 10
+ },
+ "firecracker_dl": {
+  "scale": 1.05,
+  "method": "fit",
+  "n": 8
+ },
+ "bats": {
+  "scale": 1.07,
+  "method": "fit",
+  "n": 2
+ },
+ "elixir_golem": {
+  "scale": 0.9,
+  "method": "fit",
+  "n": 3
+ },
+ "golemite": {
+  "scale": 0.9,
+  "method": "sheet",
+  "n": 0
+ },
+ "elixir_blob": {
+  "scale": 0.9,
+  "method": "sheet",
+  "n": 0
+ },
+ "skeleton": {
+  "scale": 1.25,
+  "method": "ladder",
+  "n": 1
+ },
+ "building_mega_bomb": {
+  "scale": 1.15,
+  "method": "ladder",
+  "n": 2
+ },
+ "building_xbow": {
+  "scale": 1.2,
+  "method": "fallback",
+  "n": 0
+ },
+ "ice_spirits": {
+  "scale": 1.2,
+  "method": "fallback",
+  "n": 0
+ }
+}
